@@ -1,37 +1,26 @@
 import Link from 'next/link';
-import { Facebook, Instagram, Mail, MapPin, Phone, ShieldCheck } from 'lucide-react';
+import { Facebook, Instagram, Mail, MapPin, Phone } from 'lucide-react';
 import { BRAND } from '@/data/brand';
 
 export function SiteFooter() {
   return (
-    <footer className="mt-20 border-t border-slate-200 bg-slate-950 text-slate-300">
-      <div className="mx-auto grid max-w-[1440px] gap-10 px-4 py-12 sm:px-6 md:grid-cols-4 lg:px-10">
+    <footer className="mt-16 border-t border-slate-200 bg-slate-950 text-slate-300">
+      <div className="mx-auto grid max-w-[1400px] gap-10 px-4 py-10 sm:px-6 md:grid-cols-4 lg:px-10">
         <div className="md:col-span-2">
-          <div className="flex items-center gap-3">
+          <Link href="/" className="inline-flex items-center rounded-xl bg-white px-3.5 py-2">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src={BRAND.logoUrl}
               alt={BRAND.name}
-              className="h-10 w-auto rounded-lg bg-white p-1 object-contain"
+              className="h-8 w-auto object-contain"
             />
-            <div>
-              <div className="font-display text-base font-bold text-white">
-                {BRAND.name}
-              </div>
-              <div className="text-xs text-lime-400">{BRAND.domain}</div>
-            </div>
-          </div>
+          </Link>
 
           <p className="mt-4 max-w-md text-xs leading-relaxed text-slate-400">
             {BRAND.description}
           </p>
 
-          <div className="mt-4 inline-flex items-center gap-2 rounded-lg border border-lime-500/30 bg-lime-500/10 px-3 py-1.5 text-[11px] font-semibold text-lime-300">
-            <ShieldCheck className="h-3.5 w-3.5 shrink-0" />
-            <span>Safety is always a good investment.</span>
-          </div>
-
-          <div className="mt-5 flex flex-wrap items-center gap-2.5">
+          <div className="mt-4 flex flex-wrap items-center gap-2.5">
             <a
               href={BRAND.facebookUrl}
               target="_blank"
@@ -64,15 +53,17 @@ export function SiteFooter() {
               </Link>
             </li>
             <li>
+              <Link href="/products?discounted=true" className="hover:text-lime-400">
+                Хямдралтай бүтээгдэхүүн
+              </Link>
+            </li>
+            <li>
               <Link href="/products?category=head-eye-face" className="hover:text-lime-400">
                 Толгой, нүд, нүүр & сонсгол
               </Link>
             </li>
             <li>
-              <Link
-                href="/products?category=respiratory-welding"
-                className="hover:text-lime-400"
-              >
+              <Link href="/products?category=respiratory-welding" className="hover:text-lime-400">
                 Амьсгал & Гагнуур
               </Link>
             </li>
@@ -84,16 +75,6 @@ export function SiteFooter() {
             <li>
               <Link href="/products?category=workwear" className="hover:text-lime-400">
                 Ажлын хувцас & Хослол
-              </Link>
-            </li>
-            <li>
-              <Link href="/products?category=tools-storage" className="hover:text-lime-400">
-                Багаж, цүнх & цэвэрлэгээ
-              </Link>
-            </li>
-            <li>
-              <Link href="/about" className="hover:text-lime-400">
-                Хүргэлт & Төлбөрийн нөхцөл
               </Link>
             </li>
           </ul>
@@ -121,7 +102,6 @@ export function SiteFooter() {
               <span>{BRAND.address}</span>
             </li>
           </ul>
-          <p className="mt-3 text-[11px] text-slate-500">{BRAND.workingHours}</p>
         </div>
       </div>
 

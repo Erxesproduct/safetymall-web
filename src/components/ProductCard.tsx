@@ -14,18 +14,19 @@ export function ProductCard({ product }: ProductCardProps) {
   const discount = getDiscountPercent(product);
 
   return (
-    <article className="group flex flex-col overflow-hidden rounded-2xl border border-slate-200/90 bg-white shadow-sm transition-all hover:-translate-y-0.5 hover:border-lime-500 hover:shadow-md">
+    <article className="group flex flex-col overflow-hidden rounded-2xl border border-slate-200/90 bg-white shadow-xs transition-all hover:-translate-y-0.5 hover:border-lime-500 hover:shadow-md">
       <div
         onClick={() => setSelectedProduct(product)}
-        className="relative flex aspect-square cursor-pointer items-center justify-center overflow-hidden bg-gradient-to-b from-slate-50 to-lime-50/30 p-4"
+        className="relative flex h-36 cursor-pointer items-center justify-center overflow-hidden bg-slate-50/70 p-3"
       >
-        <div className="absolute left-3 top-3 z-10 flex flex-wrap gap-1.5">
-          <span className="rounded-full bg-slate-950/90 px-2.5 py-0.5 text-[10px] font-bold tracking-wide text-lime-300">
-            {product.badge}
-          </span>
-          {discount && (
+        <div className="absolute left-2.5 top-2.5 z-10 flex flex-wrap gap-1">
+          {discount ? (
             <span className="rounded-full bg-rose-600 px-2 py-0.5 text-[10px] font-bold text-white">
               -{discount}%
+            </span>
+          ) : (
+            <span className="rounded-full bg-slate-900/90 px-2 py-0.5 text-[10px] font-bold text-white">
+              {product.badge}
             </span>
           )}
         </div>
@@ -34,7 +35,7 @@ export function ProductCard({ product }: ProductCardProps) {
         <img
           src={product.imageUrl}
           alt={product.name}
-          className="h-full w-full object-contain transition-transform duration-300 group-hover:scale-105"
+          className="h-full max-h-28 w-auto max-w-full object-contain transition-transform duration-300 group-hover:scale-105"
           loading="lazy"
         />
 
@@ -44,33 +45,28 @@ export function ProductCard({ product }: ProductCardProps) {
             e.stopPropagation();
             setSelectedProduct(product);
           }}
-          className="absolute bottom-3 right-3 flex h-8 w-8 cursor-pointer items-center justify-center rounded-full bg-white/90 text-slate-700 opacity-0 shadow-sm backdrop-blur transition-opacity group-hover:opacity-100 hover:bg-slate-950 hover:text-lime-400"
+          className="absolute bottom-2 right-2 flex h-7 w-7 cursor-pointer items-center justify-center rounded-full bg-white/95 text-slate-700 opacity-0 shadow-xs transition-opacity group-hover:opacity-100 hover:bg-slate-900 hover:text-white"
           aria-label="Дэлгэрэнгүй харах"
         >
-          <Eye className="h-4 w-4" />
+          <Eye className="h-3.5 w-3.5" />
         </button>
       </div>
 
-      <div className="flex flex-1 flex-col p-4">
-        <div className="flex items-center justify-between text-[11px] font-semibold text-lime-700">
-          <span className="truncate">{product.brand}</span>
-          <span className="shrink-0 text-slate-400">{product.sku}</span>
+      <div className="flex flex-1 flex-col p-3.5">
+        <div className="text-[11px] font-semibold text-lime-700 truncate">
+          {product.brand}
         </div>
 
         <h3
           onClick={() => setSelectedProduct(product)}
-          className="mt-1 line-clamp-2 cursor-pointer font-display text-sm font-bold text-slate-950 transition-colors hover:text-lime-700"
+          className="mt-1 line-clamp-2 cursor-pointer font-display text-xs font-bold leading-snug text-slate-900 transition-colors hover:text-lime-700"
         >
           {product.name}
         </h3>
 
-        <p className="mt-1.5 line-clamp-2 text-xs leading-relaxed text-slate-500">
-          {product.shortDescription}
-        </p>
-
-        <div className="mt-auto flex items-center justify-between gap-2 pt-4">
+        <div className="mt-auto flex items-center justify-between gap-2 pt-3">
           <div>
-            <div className="font-display text-base font-extrabold text-slate-950">
+            <div className="font-display text-sm font-extrabold text-slate-950">
               {formatMNT(product.priceMnt)}
             </div>
             {product.originalPriceMnt && (
@@ -83,9 +79,9 @@ export function ProductCard({ product }: ProductCardProps) {
           <button
             type="button"
             onClick={() => addToCart(product)}
-            className="inline-flex cursor-pointer items-center gap-1.5 rounded-xl bg-slate-950 px-3 py-2 text-xs font-bold text-white transition-colors hover:bg-lime-600"
+            className="inline-flex cursor-pointer items-center gap-1 rounded-lg bg-slate-900 px-2.5 py-1.5 text-[11px] font-bold text-white transition-colors hover:bg-lime-600"
           >
-            <Plus className="h-3.5 w-3.5" />
+            <Plus className="h-3 w-3" />
             <span>Сагслах</span>
           </button>
         </div>

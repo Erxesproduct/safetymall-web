@@ -6,7 +6,7 @@ export const BRAND = {
   tagline: 'Safety is always a good investment — Аюулгүй байдалд хөрөнгө оруулах нь үргэлж зөв шийдэл',
   description:
     'Хөдөлмөр хамгааллын хэрэгсэл, ажлын хувцас, хамгаалалтын гутал, 3M амьсгалын хамгаалалт, Delta Plus болон Arccaptain гагнуурын хэрэгслийн албан ёсны онлайн дэлгүүр. QPay төлбөр болон eBarimt баримттай.',
-  logoUrl: 'https://cdn.zochil.shop/f30992a5-ce3f-43c5-a8ec-0128e5d6d3e0.png',
+  logoUrl: '/logo.png',
   faviconUrl: 'https://cdn.zochil.shop/e524326f-8111-48e5-8c0e-75258357608f_t500.png',
   phone: '8020-8083, 8048-4499',
   phoneRaw: '80208083',

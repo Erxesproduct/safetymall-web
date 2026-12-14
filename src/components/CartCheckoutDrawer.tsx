@@ -216,7 +216,7 @@ export function CartCheckoutDrawer() {
                             <img
                               src={product.imageUrl}
                               alt={product.name}
-                              className="h-16 w-16 shrink-0 rounded-xl bg-slate-50 object-contain p-1"
+                              className="h-12 w-12 shrink-0 rounded-lg bg-slate-50 object-contain p-1"
                             />
                             <div className="min-w-0 flex-1">
                               <div className="line-clamp-2 text-xs font-semibold text-slate-950">

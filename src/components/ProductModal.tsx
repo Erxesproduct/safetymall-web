@@ -33,25 +33,25 @@ export function ProductModal({
       onClick={onClose}
     >
       <div
-        className="relative grid max-h-[90vh] w-full max-w-3xl overflow-y-auto rounded-3xl bg-white shadow-2xl md:grid-cols-2"
+        className="relative grid max-h-[88vh] w-full max-w-2xl overflow-y-auto rounded-3xl bg-white shadow-2xl md:grid-cols-2"
         onClick={(e) => e.stopPropagation()}
       >
         <button
           type="button"
           onClick={onClose}
-          className="absolute right-4 top-4 z-10 flex h-9 w-9 cursor-pointer items-center justify-center rounded-full bg-white/90 text-slate-600 shadow-sm hover:bg-slate-950 hover:text-lime-400"
+          className="absolute right-3.5 top-3.5 z-10 flex h-8 w-8 cursor-pointer items-center justify-center rounded-full bg-white/95 text-slate-600 shadow-xs hover:bg-slate-900 hover:text-white"
           aria-label="Хаах"
         >
           <X className="h-4 w-4" />
         </button>
 
-        <div className="flex flex-col bg-slate-50 p-6">
-          <div className="flex aspect-square items-center justify-center overflow-hidden rounded-2xl bg-white p-4">
+        <div className="flex flex-col bg-slate-50 p-5">
+          <div className="flex h-56 items-center justify-center overflow-hidden rounded-2xl bg-white p-4">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src={currentUrl}
               alt={product.name}
-              className="h-full w-full object-contain"
+              className="h-full max-h-48 w-auto max-w-full object-contain"
             />
           </div>
 
@@ -62,7 +62,7 @@ export function ProductModal({
                   key={url}
                   type="button"
                   onClick={() => setActiveImage(idx)}
-                  className={`h-14 w-14 shrink-0 cursor-pointer overflow-hidden rounded-xl border bg-white p-1 transition-all ${
+                  className={`h-11 w-11 shrink-0 cursor-pointer overflow-hidden rounded-lg border bg-white p-1 transition-all ${
                     idx === activeImage
                       ? 'border-lime-600 ring-2 ring-lime-200'
                       : 'border-slate-200 opacity-75 hover:opacity-100'
@@ -80,9 +80,9 @@ export function ProductModal({
           )}
         </div>
 
-        <div className="flex flex-col p-6">
+        <div className="flex flex-col p-5">
           <div className="flex items-center gap-2">
-            <span className="rounded-full bg-slate-950 px-2.5 py-0.5 text-[11px] font-bold text-lime-300">
+            <span className="rounded-full bg-slate-900 px-2.5 py-0.5 text-[10px] font-bold text-white">
               {product.badge}
             </span>
             <span className="text-xs font-semibold text-slate-400">
@@ -90,26 +90,26 @@ export function ProductModal({
             </span>
           </div>
 
-          <h2 className="mt-3 font-display text-xl font-bold text-slate-950">
+          <h2 className="mt-2.5 font-display text-lg font-bold text-slate-950">
             {product.name}
           </h2>
 
-          <div className="mt-3 flex items-baseline gap-2.5">
-            <span className="font-display text-2xl font-extrabold text-lime-700">
+          <div className="mt-2.5 flex items-baseline gap-2">
+            <span className="font-display text-xl font-extrabold text-lime-700">
               {formatMNT(product.priceMnt)}
             </span>
             {product.originalPriceMnt && (
-              <span className="text-sm text-slate-400 line-through">
+              <span className="text-xs text-slate-400 line-through">
                 {formatMNT(product.originalPriceMnt)}
               </span>
             )}
           </div>
 
-          <p className="mt-3 text-xs leading-relaxed text-slate-600">
+          <p className="mt-2.5 text-xs leading-relaxed text-slate-600">
             {product.shortDescription}
           </p>
 
-          <ul className="mt-4 space-y-2 border-t border-slate-100 pt-4">
+          <ul className="mt-3.5 space-y-1.5 border-t border-slate-100 pt-3.5">
             {product.specs.map((spec) => (
               <li
                 key={spec}
@@ -121,14 +121,14 @@ export function ProductModal({
             ))}
           </ul>
 
-          <div className="mt-auto pt-6">
+          <div className="mt-auto pt-5">
             <button
               type="button"
               onClick={() => {
                 onAddToCart(product);
                 onClose();
               }}
-              className="flex w-full cursor-pointer items-center justify-center gap-2 rounded-xl bg-slate-950 px-5 py-3 text-sm font-bold text-white transition-colors hover:bg-lime-600"
+              className="flex w-full cursor-pointer items-center justify-center gap-2 rounded-xl bg-slate-900 px-4 py-2.5 text-xs font-bold text-white transition-colors hover:bg-lime-600"
             >
               <ShoppingBag className="h-4 w-4" />
               <span>Сагсанд нэмэх · {formatMNT(product.priceMnt)}</span>

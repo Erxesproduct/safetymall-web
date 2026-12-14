@@ -38,30 +38,30 @@ export const CATEGORIES: Category[] = [
     "name": "Бүх бүтээгдэхүүн",
     "shortName": "Бүгд",
     "badgeLabel": "SAFETYMALL",
-    "description": "Хөдөлмөр хамгааллын хэрэгсэл, ажлын хувцас болон багаж хэрэгслийн бүрэн каталог"
+    "description": "Хөдөлмөр хамгааллын хэрэгсэл, ажлын хувцас болон багаж хэрэгсэл"
   },
   {
     "id": "head-eye-face",
     "name": "Толгой, нүд, нүүр & сонсгол",
     "shortName": "Толгой & Нүд",
-    "badgeLabel": "PPE · HEAD",
-    "description": "Хамгаалалтын дуулга, нүдний шил, нүүрний хаалт болон чихний бөглөө",
+    "badgeLabel": "PPE",
+    "description": "Дуулга, нүдний шил, нүүрний хаалт, чихний бөглөө",
     "imageUrl": "https://cdn.zochil.shop/176af248-b234-47c7-9293-8fc60b1b7913.jpg"
   },
   {
     "id": "respiratory-welding",
-    "name": "Амьсгал & Гагнуурын хамгаалалт",
+    "name": "Амьсгал & Гагнуур",
     "shortName": "Амьсгал & Гагнуур",
     "badgeLabel": "3M · ARCCAPTAIN",
-    "description": "3M амны хаалт, шүүлтүүр, гагнуурын баг болон цахилгааны хамгаалалт",
+    "description": "3M амны хаалт, шүүлтүүр, гагнуурын баг",
     "imageUrl": "https://cdn.zochil.shop/599ae490-5f4d-480c-9ce4-e6e092ab0151.png"
   },
   {
     "id": "hand-foot-fall",
-    "name": "Гар, хөл & өндрөөс хамгаалах",
+    "name": "Гутал, бээлий & өндрийн хамгаалалт",
     "shortName": "Гутал & Бээлий",
-    "badgeLabel": "DELTA PLUS · PPE",
-    "description": "Ажлын хамгаалалтын гутал, бээлий, өндрийн бүс болон хамгаалах хэрэгсэл",
+    "badgeLabel": "DELTA PLUS",
+    "description": "Хамгаалалтын гутал, бээлий, өндрийн бүс",
     "imageUrl": "https://cdn.zochil.shop/20374812-de27-4008-878c-ad3c39625d00.png"
   },
   {
@@ -69,47 +69,20 @@ export const CATEGORIES: Category[] = [
     "name": "Ажлын хувцас & Хослол",
     "shortName": "Ажлын хувцас",
     "badgeLabel": "WORKWEAR",
-    "description": "Өвөл зуны ажлын хослол, хантааз, комбинзон, цамц болон подволка",
+    "description": "Өвөл зуны хослол, хантааз, комбинзон, цамц",
     "imageUrl": "https://cdn.zochil.shop/9e122df9-b3f7-48c2-a60e-41eea58879dd.png"
   },
   {
     "id": "tools-storage",
-    "name": "Багаж, цүнх & цэвэрлэгээ",
+    "name": "Багаж & Цүнх",
     "shortName": "Багаж & Цүнх",
-    "badgeLabel": "TOOLS · GEAR",
-    "description": "Хэмжих багаж, агуулах хайрцаг, микрофайбар алчуур болон захиалгат үйлчилгээ",
-    "imageUrl": "https://cdn.zochil.shop/ddace350-3e68-48fa-b7b3-5058059a6536.png"
+    "badgeLabel": "TOOLS",
+    "description": "Хэмжих багаж, агуулах хайрцаг, цүнх",
+    "imageUrl": "https://cdn.zochil.shop/7251823d-397c-47ae-81b3-1931a7a7cec5.jpg"
   }
 ];
 
 export const PRODUCTS: Product[] = [
-  {
-    "id": "sm-918461",
-    "sku": "5888",
-    "name": "Микрофайбар (Microfiber) алчуур",
-    "brand": "SAFETY MALL",
-    "series": "Арчих, цэвэрлэх хэрэгсэл",
-    "categoryId": "tools-storage",
-    "priceMnt": 28500,
-    "badge": "Онцлох",
-    "featured": true,
-    "imageUrl": "https://cdn.zochil.shop/ddace350-3e68-48fa-b7b3-5058059a6536.png",
-    "galleryUrls": [
-      "https://cdn.zochil.shop/ddace350-3e68-48fa-b7b3-5058059a6536.png",
-      "https://cdn.zochil.shop/fc7ae367-259a-4ba1-b1f4-4e77779e4fc8.png",
-      "https://cdn.zochil.shop/08127b2d-f242-494b-a8a0-dfffed577b27.png",
-      "https://cdn.zochil.shop/cad48e4e-9764-43b6-b39d-c13ece8adec6.png",
-      "https://cdn.zochil.shop/b9e418d2-e3e5-43e3-8d1e-0d15dc7c4639.png",
-      "https://cdn.zochil.shop/fa8eb675-f012-4438-82ca-b15ac55f9b0d.png"
-    ],
-    "shortDescription": "Микрофайбар (Microfiber) алчуурны давуу талууд Микрофайбар алчуур нь ердийн даавуун алчууртай харьцуулахад цэвэрлэгээ болон арчилгааны ажилд асар их давуу талыг олгодог дэвшилтэ...",
-    "specs": [
-      "Ангилал: Арчих, цэвэрлэх хэрэгсэл",
-      "Брэнд: SAFETY MALL",
-      "Үлдэгдэл: Бэлэн (10 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
-    ]
-  },
   {
     "id": "sm-914999",
     "sku": "013478",
@@ -118,20 +91,21 @@ export const PRODUCTS: Product[] = [
     "series": "Нүд хамгаалах хэрэгсэл",
     "categoryId": "head-eye-face",
     "priceMnt": 25000,
-    "badge": "Онцлох",
+    "badge": "Хямдрал",
     "featured": true,
     "imageUrl": "https://cdn.zochil.shop/176af248-b234-47c7-9293-8fc60b1b7913.jpg",
     "galleryUrls": [
       "https://cdn.zochil.shop/176af248-b234-47c7-9293-8fc60b1b7913.jpg",
       "https://cdn.zochil.shop/479a0b58-6a01-4259-b260-39ca0493ccb5.jpg"
     ],
-    "shortDescription": "Safety Jogger - YALA SUN хамгаалалтын нарны шил Нарны хэт ягаан (UV) туяа болон механик аюулаас нүдийг бүрэн хамгаалах Extra Large хэмжээтэй хамгаалалтын шил ирлээ! Тунгалаг бол...",
+    "shortDescription": "Safety Jogger - YALA SUN хамгаалалтын нарны шил Нарны хэт ягаан (UV) туяа болон механик аюулаас нүдийг бүрэн хамгаалах Extra Large хэмжээ...",
     "specs": [
       "Ангилал: Нүд хамгаалах хэрэгсэл",
       "Брэнд: SAFETY JOGGER",
       "Үлдэгдэл: Бэлэн (10 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
-    ]
+      "Албан ёсны чанарын баталгаа · eBarimt"
+    ],
+    "originalPriceMnt": 30000
   },
   {
     "id": "sm-912110",
@@ -141,46 +115,20 @@ export const PRODUCTS: Product[] = [
     "series": "Хөл хамгаалах гутал",
     "categoryId": "hand-foot-fall",
     "priceMnt": 110000,
-    "badge": "Онцлох",
+    "badge": "Хямдрал",
     "featured": true,
     "imageUrl": "https://cdn.zochil.shop/20374812-de27-4008-878c-ad3c39625d00.png",
     "galleryUrls": [
       "https://cdn.zochil.shop/20374812-de27-4008-878c-ad3c39625d00.png"
     ],
-    "shortDescription": "Тайлбар: EN ISO 20345 нь хөдөлмөрийн аюулгүй гутлын Европын нэгдсэн стандарт юм. S5S ангилал нь усанд тэсвэртэй ПВC/полимер биетэй, диэлектрик шинж чанартай, металл бус (Кевлар)...",
+    "shortDescription": "Тайлбар: EN ISO 20345 нь хөдөлмөрийн аюулгүй гутлын Европын нэгдсэн стандарт юм. S5S ангилал нь усанд тэсвэртэй ПВC/полимер биетэй, диэле...",
     "specs": [
       "Ангилал: Хөл хамгаалах гутал",
       "Брэнд: SAFETY MALL",
       "Үлдэгдэл: Бэлэн (10 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
-    ]
-  },
-  {
-    "id": "sm-910596",
-    "sku": "780703",
-    "name": "Harden өвдгөвч",
-    "brand": "SAFETYMALL",
-    "series": "Хамгаалах хэрэгсэл",
-    "categoryId": "hand-foot-fall",
-    "priceMnt": 59000,
-    "badge": "Онцлох",
-    "featured": true,
-    "imageUrl": "https://cdn.zochil.shop/f430b76c-07d9-4827-8cbb-c8869c8aa814.jpg",
-    "galleryUrls": [
-      "https://cdn.zochil.shop/f430b76c-07d9-4827-8cbb-c8869c8aa814.jpg",
-      "https://cdn.zochil.shop/3d653564-e43a-4870-8856-db3376763fde.jpg",
-      "https://cdn.zochil.shop/e5fd65a3-4a1e-4929-9a8c-e1a9773cfff4.jpg",
-      "https://cdn.zochil.shop/c527e2b0-caf8-42da-8fbe-8f3af5be8c2c.jpg",
-      "https://cdn.zochil.shop/08204b8c-b694-4a24-b988-2ae6e76c0227.jpg",
-      "https://cdn.zochil.shop/2010ab45-a2ad-4af9-a3da-6befaf37b085.jpg"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ],
-    "shortDescription": "Өвдгөвч",
-    "specs": [
-      "Ангилал: Хамгаалах хэрэгсэл",
-      "Брэнд: SAFETYMALL",
-      "Үлдэгдэл: Бэлэн (5 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
-    ]
+    "originalPriceMnt": 138000
   },
   {
     "id": "sm-910471",
@@ -190,19 +138,20 @@ export const PRODUCTS: Product[] = [
     "series": "Комбинзон & Ковералл",
     "categoryId": "workwear",
     "priceMnt": 180000,
-    "badge": "Онцлох",
+    "badge": "Хямдрал",
     "featured": true,
     "imageUrl": "https://cdn.zochil.shop/9e122df9-b3f7-48c2-a60e-41eea58879dd.png",
     "galleryUrls": [
       "https://cdn.zochil.shop/9e122df9-b3f7-48c2-a60e-41eea58879dd.png"
     ],
-    "shortDescription": "Мэргэжлийн ажлын хувцас: Чанар, Аюулгүй байдал Химийн бодис болон статик цахилгаанаас найдвартай хамгаалж, тав тухыг хангана. Иж бүрэн хамгаалалт: Хүчил, шүлт болон химийн хорт...",
+    "shortDescription": "Мэргэжлийн ажлын хувцас: Чанар, Аюулгүй байдал Химийн бодис болон статик цахилгаанаас найдвартай хамгаалж, тав тухыг хангана. Иж бүрэн ха...",
     "specs": [
       "Ангилал: Комбинзон & Ковералл",
       "Брэнд: SAFETYMALL",
       "Үлдэгдэл: Бэлэн (20 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
-    ]
+      "Албан ёсны чанарын баталгаа · eBarimt"
+    ],
+    "originalPriceMnt": 205000
   },
   {
     "id": "sm-910361",
@@ -212,7 +161,7 @@ export const PRODUCTS: Product[] = [
     "series": "Цүнх, агуулах сав, хайрцаг",
     "categoryId": "tools-storage",
     "priceMnt": 60000,
-    "badge": "Онцлох",
+    "badge": "Хямдрал",
     "featured": true,
     "imageUrl": "https://cdn.zochil.shop/7251823d-397c-47ae-81b3-1931a7a7cec5.jpg",
     "galleryUrls": [
@@ -221,13 +170,14 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/b1cc1fa4-c260-4d0b-ad22-cdd4123e7c2b.jpg",
       "https://cdn.zochil.shop/eb60d02a-6de7-401a-9a06-7bf9945efd82.jpg"
     ],
-    "shortDescription": "Мэргэжлийн Хүмүүст Зориулсан Багажны Цүнх Хайж буй багажаа цаг алдалгүй, шууд олоорой! Arccaptain гагнуурчин болон цахилгаанчны багажны цүнх нь хамгийн хүнд нөхцөлд ч багаж төхө...",
+    "shortDescription": "Мэргэжлийн Хүмүүст Зориулсан Багажны Цүнх Хайж буй багажаа цаг алдалгүй, шууд олоорой! Arccaptain гагнуурчин болон цахилгаанчны багажны ц...",
     "specs": [
       "Ангилал: Цүнх, агуулах сав, хайрцаг",
       "Брэнд: Arccaptain",
       "Үлдэгдэл: Бэлэн (10 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
-    ]
+      "Албан ёсны чанарын баталгаа · eBarimt"
+    ],
+    "originalPriceMnt": 74000
   },
   {
     "id": "sm-910349",
@@ -237,7 +187,7 @@ export const PRODUCTS: Product[] = [
     "series": "Гар хамгаалах хэрэгсэл",
     "categoryId": "hand-foot-fall",
     "priceMnt": 58000,
-    "badge": "Онцлох",
+    "badge": "Хямдрал",
     "featured": true,
     "imageUrl": "https://cdn.zochil.shop/eb2989d2-293e-40ad-823d-bff38b3a1ede.webp",
     "galleryUrls": [
@@ -247,61 +197,14 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/ca403d5d-7bfb-42a3-9176-ab9c9120efeb.webp",
       "https://cdn.zochil.shop/45a8e836-50e0-4d2e-bf02-64648f808635.webp"
     ],
-    "shortDescription": "ARCCAPTAIN 35cm TIG Гагнуурын Бээлий Дээд зэргийн мэдрэмж, найдвартай хамгаалалт. Зөөлөн ямааны арьс: Гар уян хатан хөдөлж, нарийн TIG гагнуур хийхэд дээд зэргийн мэдрэмж өгнө....",
+    "shortDescription": "ARCCAPTAIN 35cm TIG Гагнуурын Бээлий Дээд зэргийн мэдрэмж, найдвартай хамгаалалт. Зөөлөн ямааны арьс: Гар уян хатан хөдөлж, нарийн TIG га...",
     "specs": [
       "Ангилал: Гар хамгаалах хэрэгсэл",
       "Брэнд: Arccaptain",
       "Үлдэгдэл: Бэлэн (10 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
-    ]
-  },
-  {
-    "id": "sm-909432",
-    "sku": "1225",
-    "name": "Хамгаалалтын Шил YALA",
-    "brand": "SAFETY JOGGER",
-    "series": "Хамгаалах хэрэгсэл",
-    "categoryId": "hand-foot-fall",
-    "priceMnt": 25000,
-    "badge": "Онцлох",
-    "featured": true,
-    "imageUrl": "https://cdn.zochil.shop/611de472-8b98-4ec1-801f-f074b2627f51.jpg",
-    "galleryUrls": [
-      "https://cdn.zochil.shop/611de472-8b98-4ec1-801f-f074b2627f51.jpg",
-      "https://cdn.zochil.shop/457db869-3bc3-48be-9c7d-ee684d91de19.png",
-      "https://cdn.zochil.shop/297ac048-09b2-4951-8896-d4a5b49ff3ef.png"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ],
-    "shortDescription": "Safety Jogger YALA – Хамгаалалтын Шил Өргөн харагдац, дээд зэргийн хамгаалалт. Safety Jogger YALA загвар нь том хэмжээтэй рам болон линзтэй тул таны нүдийг гадны нөлөө болон хэт...",
-    "specs": [
-      "Ангилал: Хамгаалах хэрэгсэл",
-      "Брэнд: SAFETY JOGGER",
-      "Үлдэгдэл: Бэлэн (20 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
-    ]
-  },
-  {
-    "id": "sm-909429",
-    "sku": "1224",
-    "name": "Нүдний шил YALA SUN",
-    "brand": "SAFETY JOGGER",
-    "series": "Хамгаалах хэрэгсэл",
-    "categoryId": "hand-foot-fall",
-    "priceMnt": 25000,
-    "badge": "Онцлох",
-    "featured": true,
-    "imageUrl": "https://cdn.zochil.shop/68faa58d-aaf4-4c61-8a9c-6776fb4729cb.jpg",
-    "galleryUrls": [
-      "https://cdn.zochil.shop/68faa58d-aaf4-4c61-8a9c-6776fb4729cb.jpg",
-      "https://cdn.zochil.shop/e7924377-4964-4ba5-92b4-89c5453191e4.png",
-      "https://cdn.zochil.shop/1ef693d6-4fa9-475d-ac50-4fcdfe0e27ef.png"
-    ],
-    "shortDescription": "Дээд зэргийн хамгаалалт. Төгс харагдац. Өдрийн турш тухтай. Барилга, уул уурхай болон задгай талбайн хүнд нөхцөлд ажиллахад таны нүдийг нарны хэт ягаан туяа болон гэнэтийн механ...",
-    "specs": [
-      "Ангилал: Хамгаалах хэрэгсэл",
-      "Брэнд: SAFETY JOGGER",
-      "Үлдэгдэл: Бэлэн (20 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
-    ]
+    "originalPriceMnt": 69000
   },
   {
     "id": "sm-908801",
@@ -319,12 +222,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/5db6b760-10d1-4b27-9079-7fb193f9a700.jpg",
       "https://cdn.zochil.shop/f3d91269-3c28-49f9-a3c7-b3cb4ac12b6c.jpg"
     ],
-    "shortDescription": "Энэхүү бүтээгдэхүүний танилцуулга болон техникийн үзүүлэлтийг монгол хэл рүү хөрвүүлбэл: Virunga хамгаалалтын шил нь үйлдвэрлэлийн орчинд хамгийн түгээмэл тохиолддог аюул ослууд...",
+    "shortDescription": "Энэхүү бүтээгдэхүүний танилцуулга болон техникийн үзүүлэлтийг монгол хэл рүү хөрвүүлбэл: Virunga хамгаалалтын шил нь үйлдвэрлэлийн орчинд...",
     "specs": [
       "Ангилал: Нүд хамгаалах хэрэгсэл",
       "Брэнд: SAFETY JOGGER",
       "Үлдэгдэл: Бэлэн (30 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -346,12 +249,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/5e282e1f-ee0e-4e7d-91af-53914437c4ff.png",
       "https://cdn.zochil.shop/99baed83-164b-4617-905f-597301f781db.png"
     ],
-    "shortDescription": "TM1000 нь гагнуурын автомат харлалттай шүүлтүүр, өргөгддөг тунгалаг нүүрний хаалт, албадан агаар цэвэршүүлэх (PAPR) системийг нэг дор нэгтгэсэн гагнуурын хамгаалалтын баг юм. Fr...",
+    "shortDescription": "TM1000 нь гагнуурын автомат харлалттай шүүлтүүр, өргөгддөг тунгалаг нүүрний хаалт, албадан агаар цэвэршүүлэх (PAPR) системийг нэг дор нэг...",
     "specs": [
       "Ангилал: Амьсгал хамгаалах хэрэгсэл",
       "Брэнд: TECMEN",
       "Үлдэгдэл: Бэлэн (1 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -362,7 +265,7 @@ export const PRODUCTS: Product[] = [
     "series": "Амьсгал хамгаалах хэрэгсэл",
     "categoryId": "respiratory-welding",
     "priceMnt": 27000,
-    "badge": "Онцлох",
+    "badge": "Хямдрал",
     "featured": true,
     "imageUrl": "https://cdn.zochil.shop/34e108d6-90e7-45b3-b1d5-79337d723703.jpg",
     "galleryUrls": [
@@ -370,13 +273,14 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/b2d59ee3-3599-4a99-9bdf-548802520d19.png",
       "https://cdn.zochil.shop/62b0cf80-b624-4675-ad01-8560dde9f9e7.jpg"
     ],
-    "shortDescription": "FFP2 Амьсгал хамгаалах маск (10 ширхэгтэй) Ажлын байрны зөвшөөрөгдөх хязгаараас 10 дахин өндөр агууламж бүхий нарийн тоос, тосон мананцар зэрэг хортой хатуу болон шингэн тоосонц...",
+    "shortDescription": "FFP2 Амьсгал хамгаалах маск (10 ширхэгтэй) Ажлын байрны зөвшөөрөгдөх хязгаараас 10 дахин өндөр агууламж бүхий нарийн тоос, тосон мананцар...",
     "specs": [
       "Ангилал: Амьсгал хамгаалах хэрэгсэл",
       "Брэнд: SAFETY JOGGER",
       "Үлдэгдэл: Бэлэн (10 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
-    ]
+      "Албан ёсны чанарын баталгаа · eBarimt"
+    ],
+    "originalPriceMnt": 30000
   },
   {
     "id": "sm-902590",
@@ -386,20 +290,21 @@ export const PRODUCTS: Product[] = [
     "series": "Бусад хослол",
     "categoryId": "workwear",
     "priceMnt": 55000,
-    "badge": "Онцлох",
+    "badge": "Хямдрал",
     "featured": true,
     "imageUrl": "https://cdn.zochil.shop/8b5f9ea4-caa1-4576-ab07-8bc85251948a.png",
     "galleryUrls": [
       "https://cdn.zochil.shop/8b5f9ea4-caa1-4576-ab07-8bc85251948a.png",
       "https://ai-image.zochil.dev/11782/8218082486509_5657a106-8a9a-48e1-9f5b-45fca6853e30.png"
     ],
-    "shortDescription": "Шар өнгийн ус нэвтрүүлдэггүй борооны цув. Материал: полиэстер даавуун дээр PU/ПВХ ус хамгаалалтын бүрээс; Доторлогоо: нимгэн полиэстер даавуу; Өнгө: тод шар; Загвар: малгайтай (...",
+    "shortDescription": "Шар өнгийн ус нэвтрүүлдэггүй борооны цув. Материал: полиэстер даавуун дээр PU/ПВХ ус хамгаалалтын бүрээс; Доторлогоо: нимгэн полиэстер да...",
     "specs": [
       "Ангилал: Бусад хослол",
       "Брэнд: Delta Plus",
       "Үлдэгдэл: Бэлэн (20 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
-    ]
+      "Албан ёсны чанарын баталгаа · eBarimt"
+    ],
+    "originalPriceMnt": 69000
   },
   {
     "id": "sm-205861",
@@ -409,71 +314,20 @@ export const PRODUCTS: Product[] = [
     "series": "Зуны ажлын хослол",
     "categoryId": "workwear",
     "priceMnt": 110000,
-    "badge": "Онцлох",
+    "badge": "Хямдрал",
     "featured": true,
     "imageUrl": "https://cdn.zochil.shop/682c6425-7ede-4fd6-aad9-f4586ad7f0a0.jpg",
     "galleryUrls": [
       "https://cdn.zochil.shop/682c6425-7ede-4fd6-aad9-f4586ad7f0a0.jpg"
     ],
-    "shortDescription": "Зуны ажлын хослол — SAFETY MALL албан ёсны хөдөлмөр хамгааллын бүтээгдэхүүн.",
+    "shortDescription": "Зуны ажлын хослол — SAFETY MALL хөдөлмөр хамгааллын бүтээгдэхүүн.",
     "specs": [
       "Ангилал: Зуны ажлын хослол",
       "Брэнд: SAFETY MALL",
       "Үлдэгдэл: Бэлэн (70 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
-    ]
-  },
-  {
-    "id": "sm-205853",
-    "sku": "SM-205853",
-    "name": "ЗУНЫ ХОСЛОЛ - БАЯЛАГ",
-    "brand": "SAFETYMALL",
-    "series": "Зуны ажлын хослол",
-    "categoryId": "workwear",
-    "priceMnt": 175000,
-    "badge": "Онцлох",
-    "featured": true,
-    "imageUrl": "https://cdn.zochil.shop/5db607ad-0821-449e-994f-7f1a4de3873b.jpg",
-    "galleryUrls": [
-      "https://cdn.zochil.shop/5db607ad-0821-449e-994f-7f1a4de3873b.jpg",
-      "https://cdn.zochil.shop/dea4f7c3-c190-46b6-8485-048933fe07ad.jpg",
-      "https://cdn.zochil.shop/1c8ca4ee-1203-48c5-b015-bed61c4930a9.jpg",
-      "https://cdn.zochil.shop/9d94c4c8-3e14-4a36-a2b6-da398bfbd0b5.jpg",
-      "https://cdn.zochil.shop/21f15d31-5afd-4fb0-bd88-ccc9ffbc5ec6.jpg"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ],
-    "shortDescription": "Зуны ажлын хослол — SAFETYMALL албан ёсны хөдөлмөр хамгааллын бүтээгдэхүүн.",
-    "specs": [
-      "Ангилал: Зуны ажлын хослол",
-      "Брэнд: SAFETYMALL",
-      "Захиалгаар нийлүүлнэ",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
-    ]
-  },
-  {
-    "id": "sm-205778",
-    "sku": "SM-205778",
-    "name": "ЗУНЫ ХОСЛОЛ - ГАВШГАЙ",
-    "brand": "SAFETYMALL",
-    "series": "Зуны ажлын хослол",
-    "categoryId": "workwear",
-    "priceMnt": 95000,
-    "badge": "Онцлох",
-    "featured": true,
-    "imageUrl": "https://cdn.zochil.shop/9e9844c2-a9d1-4533-9c16-000fd19e5ed0.jpg",
-    "galleryUrls": [
-      "https://cdn.zochil.shop/9e9844c2-a9d1-4533-9c16-000fd19e5ed0.jpg",
-      "https://cdn.zochil.shop/9618704c-f2cd-4ff0-8740-cde530c4b542.jpg",
-      "https://cdn.zochil.shop/6fe895db-9ad1-4da4-82ad-ba175a4ed878.jpg",
-      "https://cdn.zochil.shop/114a08b9-9254-4112-b686-3f908ecee314.jpg",
-      "https://cdn.zochil.shop/06fa96af-e261-47e7-9e37-0b27391b58d4.jpg"
-    ],
-    "shortDescription": "Зуны ажлын хослол — SAFETYMALL албан ёсны хөдөлмөр хамгааллын бүтээгдэхүүн.",
-    "specs": [
-      "Ангилал: Зуны ажлын хослол",
-      "Брэнд: SAFETYMALL",
-      "Захиалгаар нийлүүлнэ",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
-    ]
+    "originalPriceMnt": 130000
   },
   {
     "id": "sm-205688",
@@ -491,12 +345,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/d3d775ec-9c9a-472f-a736-d529e2aa0cef.jpg",
       "https://cdn.zochil.shop/95ee819f-e60e-41a0-96cb-308ad59b5682.jpg"
     ],
-    "shortDescription": "Зуны ажлын хослол — SAFETYMALL албан ёсны хөдөлмөр хамгааллын бүтээгдэхүүн.",
+    "shortDescription": "Зуны ажлын хослол — SAFETYMALL хөдөлмөр хамгааллын бүтээгдэхүүн.",
     "specs": [
       "Ангилал: Зуны ажлын хослол",
       "Брэнд: SAFETYMALL",
       "Үлдэгдэл: Бэлэн (20 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -513,12 +367,12 @@ export const PRODUCTS: Product[] = [
     "galleryUrls": [
       "https://cdn.zochil.shop/0b4879cd-5986-45e3-8a75-bc438a0a40b1.jpg"
     ],
-    "shortDescription": "🧥 Дулаахан бөгөөд загварлаг \"Fleece\" (Флис) цахилгаантай цамц 🧥 Намар, өвлийн жиндүү өдрүүдэд танд хамгийн тухтай, дулаан мэдрэмжийг бэлэглэх хос флис цамцыг танилцуулж байна....",
+    "shortDescription": "🧥 Дулаахан бөгөөд загварлаг \"Fleece\" (Флис) цахилгаантай цамц 🧥 Намар, өвлийн жиндүү өдрүүдэд танд хамгийн тухтай, дулаан мэдрэмжийг бэ...",
     "specs": [
       "Ангилал: Ажлын цамц",
       "Брэнд: SAFETYMALL",
       "Үлдэгдэл: Бэлэн (50 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -536,12 +390,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/9076674a-076b-4b39-8ea7-95c06bfcd379.jpg",
       "https://cdn.zochil.shop/a799957f-6c16-4ff0-b001-fa9269225c11.jpg"
     ],
-    "shortDescription": "🍂 Сэрүүн өдрүүдийн хамгийн дулаахан, тухтай сонголт! 🍂 Эрэгтэй эмэгтэй хүний өдөр тутмын чөлөөт хэв маягт төгс зохицох, тод цэнхэр өнгөтэй флис (fleece) цамцыг танилцуулж байн...",
+    "shortDescription": "🍂 Сэрүүн өдрүүдийн хамгийн дулаахан, тухтай сонголт! 🍂 Эрэгтэй эмэгтэй хүний өдөр тутмын чөлөөт хэв маягт төгс зохицох, тод цэнхэр өнгө...",
     "specs": [
       "Ангилал: Өвлийн ажлын хослол",
       "Брэнд: SAFETYMALL",
       "Үлдэгдэл: Бэлэн (40 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -559,12 +413,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/be998f75-da0e-4e03-9b4b-f2cbfb7a4ccc.jpg",
       "https://cdn.zochil.shop/c686c96c-3c1d-4285-8017-2990b0e35841.jpg"
     ],
-    "shortDescription": "Хөдөлмөр хамгаалалтын дулаан флис цамц (Ажлын хүрэм) Барилга, зам, уул уурхай болон гадна талбайн бүхий л төрлийн ажил, бүтээн байгуулалтын салбарт ажиллагсдад зориулсан, ХАБЭА...",
+    "shortDescription": "Хөдөлмөр хамгаалалтын дулаан флис цамц (Ажлын хүрэм) Барилга, зам, уул уурхай болон гадна талбайн бүхий л төрлийн ажил, бүтээн байгуулалт...",
     "specs": [
       "Ангилал: Өвлийн ажлын хослол",
       "Брэнд: SAFETYMALL",
       "Үлдэгдэл: Бэлэн (300 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -581,12 +435,12 @@ export const PRODUCTS: Product[] = [
     "galleryUrls": [
       "https://cdn.zochil.shop/d03fcd47-2a50-4695-b67a-2352bba8b39b.jpg"
     ],
-    "shortDescription": "Энэхүү хүрэм (күртик) нь уул уурхай, үйлдвэрлэлийн салбарын хүнд хэцүү, хүйтэн нөхцөлд ажиллахад зориулагдсан, өндөр хамгаалалттай ажлын өвлийн парка (парка хүрэм) юм. Зургийн д...",
+    "shortDescription": "Энэхүү хүрэм (күртик) нь уул уурхай, үйлдвэрлэлийн салбарын хүнд хэцүү, хүйтэн нөхцөлд ажиллахад зориулагдсан, өндөр хамгаалалттай ажлын...",
     "specs": [
       "Ангилал: Өвлийн ажлын хослол",
       "Брэнд: SAFETYMALL",
       "Үлдэгдэл: Бэлэн (200 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -609,7 +463,7 @@ export const PRODUCTS: Product[] = [
       "Ангилал: Өвлийн ажлын хослол",
       "Брэнд: SAFETYMALL",
       "Үлдэгдэл: Бэлэн (50 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -633,7 +487,7 @@ export const PRODUCTS: Product[] = [
       "Ангилал: Өвлийн ажлын хослол",
       "Брэнд: SAFETYMALL",
       "Үлдэгдэл: Бэлэн (150 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -644,20 +498,21 @@ export const PRODUCTS: Product[] = [
     "series": "Хөл хамгаалах гутал",
     "categoryId": "hand-foot-fall",
     "priceMnt": 165000,
-    "badge": "Хөл",
+    "badge": "Хямдрал",
     "featured": false,
     "imageUrl": "https://cdn.zochil.shop/78589996-b56c-4560-ab51-5f361c911830.jpg",
     "galleryUrls": [
       "https://cdn.zochil.shop/78589996-b56c-4560-ab51-5f361c911830.jpg",
       "https://cdn.zochil.shop/02c991bf-6e54-4424-944c-f28b2229a224.jpg"
     ],
-    "shortDescription": "Композит ултай хамгаалалтын гутал Сансар огторгуй шиг хөнгөн, хад чулуу шиг бат бөх. Энэхүү хөнгөн жинтэй хамгаалалтын гутлыг хамгийн товчоор ингэж тодорхойлж болно. Манай загва...",
+    "shortDescription": "Композит ултай хамгаалалтын гутал Сансар огторгуй шиг хөнгөн, хад чулуу шиг бат бөх. Энэхүү хөнгөн жинтэй хамгаалалтын гутлыг хамгийн тов...",
     "specs": [
       "Ангилал: Хөл хамгаалах гутал",
       "Брэнд: SAFETY JOGGER",
       "Үлдэгдэл: Бэлэн (30 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
-    ]
+      "Албан ёсны чанарын баталгаа · eBarimt"
+    ],
+    "originalPriceMnt": 188000
   },
   {
     "id": "sm-942298",
@@ -673,12 +528,12 @@ export const PRODUCTS: Product[] = [
     "galleryUrls": [
       "https://cdn.zochil.shop/28092fe3-8c2a-4956-b729-eb5eef180f47.png"
     ],
-    "shortDescription": "🍂 ХАВАР • НАМРЫН ЗӨӨЛӨН ДОТОРТОЙ КҮРТИК + ӨМДНИЙ ХОСЛОЛ 🍂 Ажилдаа өмсөхөд цэвэрхэн, дэгжин харагдахын зэрэгцээ аялал зугаалга, хөдөө гадаа гарахад эвтэйхэн, хөдөлгөөнд саад бо...",
+    "shortDescription": "🍂 ХАВАР • НАМРЫН ЗӨӨЛӨН ДОТОРТОЙ КҮРТИК + ӨМДНИЙ ХОСЛОЛ 🍂 Ажилдаа өмсөхөд цэвэрхэн, дэгжин харагдахын зэрэгцээ аялал зугаалга, хөдөө га...",
     "specs": [
       "Ангилал: Ажлын хувцас",
       "Брэнд: SAFETYMALL",
       "Үлдэгдэл: Бэлэн (20 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -695,12 +550,12 @@ export const PRODUCTS: Product[] = [
     "galleryUrls": [
       "https://cdn.zochil.shop/d3e2b38d-4f6b-4e02-bfda-1df9c3b0481d.png"
     ],
-    "shortDescription": "🍃 Хавар, намрын сэрүүнд зориулсан иж бүрдэл Сэрүүн, салхитай хавар намрын өдрүүдэд өдөр тутам болон гадаа ажиллах, аялал зугаалгаар явахад тохиромжтой куртка + өмдний хослол. \ud83e...",
+    "shortDescription": "🍃 Хавар, намрын сэрүүнд зориулсан иж бүрдэл Сэрүүн, салхитай хавар намрын өдрүүдэд өдөр тутам болон гадаа ажиллах, аялал зугаалгаар явах...",
     "specs": [
       "Ангилал: Ажлын хувцас",
       "Брэнд: SAFETYMALL",
       "Үлдэгдэл: Бэлэн (50 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -718,12 +573,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/4131818b-f9cd-46a5-940c-21c6c9bfecb0.png",
       "https://cdn.zochil.shop/c5dcf4e1-3aa8-45f9-9c49-21e4f1f1b155.png"
     ],
-    "shortDescription": "Зуны ажлын хослол — Delta Plus албан ёсны хөдөлмөр хамгааллын бүтээгдэхүүн.",
+    "shortDescription": "Зуны ажлын хослол — Delta Plus хөдөлмөр хамгааллын бүтээгдэхүүн.",
     "specs": [
       "Ангилал: Зуны ажлын хослол",
       "Брэнд: Delta Plus",
       "Үлдэгдэл: Бэлэн (20 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -741,12 +596,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/9e37d95c-5d9b-4009-b299-0cb8f34fef74.jpg",
       "https://cdn.zochil.shop/ce552198-d214-4740-bcfe-42f9d112391a.jpg"
     ],
-    "shortDescription": "Зуны ажлын хослол — Delta Plus албан ёсны хөдөлмөр хамгааллын бүтээгдэхүүн.",
+    "shortDescription": "Зуны ажлын хослол — Delta Plus хөдөлмөр хамгааллын бүтээгдэхүүн.",
     "specs": [
       "Ангилал: Зуны ажлын хослол",
       "Брэнд: Delta Plus",
       "Үлдэгдэл: Бэлэн (50 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -757,7 +612,7 @@ export const PRODUCTS: Product[] = [
     "series": "Гагнуурын хэрэгсэл",
     "categoryId": "respiratory-welding",
     "priceMnt": 199000,
-    "badge": "Гагнуурын",
+    "badge": "Хямдрал",
     "featured": false,
     "imageUrl": "https://cdn.zochil.shop/51112e35-c679-4c90-a369-216ce606d4b0.jpg",
     "galleryUrls": [
@@ -765,37 +620,14 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/0d37bfb2-6783-410c-ba8c-958fd2676f4d.jpg",
       "https://cdn.zochil.shop/d7d1b5f6-0368-4bb3-bcd2-b7345924d628.jpg"
     ],
-    "shortDescription": "Бүтээгдэхүүний нэр: Мэргэжлийн гагнуурчны бат бөх хамгаалалтын хувцас (Хүрэм ба өмдний хослол) Бүтээгдэхүүний танилцуулга: Таны ажлын аюулгүй байдал, тав тухыг бүрэн хангах өндө...",
+    "shortDescription": "Бүтээгдэхүүний нэр: Мэргэжлийн гагнуурчны бат бөх хамгаалалтын хувцас (Хүрэм ба өмдний хослол) Бүтээгдэхүүний танилцуулга: Таны ажлын аюу...",
     "specs": [
       "Ангилал: Гагнуурын хэрэгсэл",
       "Брэнд: SAFETY MALL",
       "Үлдэгдэл: Бэлэн (1 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
-    ]
-  },
-  {
-    "id": "sm-928134",
-    "sku": "HR50",
-    "name": "HR50 Earmuffs Чихэвч",
-    "brand": "TECMEN",
-    "series": "Сонсгол хамгаалах хэрэгсэл",
-    "categoryId": "head-eye-face",
-    "priceMnt": 55000,
-    "badge": "Сонсгол",
-    "featured": false,
-    "imageUrl": "https://cdn.zochil.shop/fe3490ca-fbc9-4c75-9b97-240884bc3279.png",
-    "galleryUrls": [
-      "https://cdn.zochil.shop/fe3490ca-fbc9-4c75-9b97-240884bc3279.png",
-      "https://cdn.zochil.shop/16bd30d1-0801-4ec1-a91b-53a32fd10552.png",
-      "https://cdn.zochil.shop/a3677660-70da-42e3-a589-47c0bfad5009.png"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ],
-    "shortDescription": "TECMEN HR50 Earmuffs TECMEN брэндийн HR50 загварын чихэвч нь дуу чимээ ихтэй, хүний сонсголд сөрөг нөлөө үзүүлэхүйц хэцүү нөхцөл бүхий үйлдвэрлэлийн болон барилгын орчинд ажилла...",
-    "specs": [
-      "Ангилал: Сонсгол хамгаалах хэрэгсэл",
-      "Брэнд: TECMEN",
-      "Захиалгаар нийлүүлнэ",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
-    ]
+    "originalPriceMnt": 243000
   },
   {
     "id": "sm-927559",
@@ -805,7 +637,7 @@ export const PRODUCTS: Product[] = [
     "series": "Гагнуурын хэрэгсэл",
     "categoryId": "respiratory-welding",
     "priceMnt": 140000,
-    "badge": "Гагнуурын",
+    "badge": "Хямдрал",
     "featured": false,
     "imageUrl": "https://cdn.zochil.shop/5808ce09-f9c0-43e8-b70e-732830413642.png",
     "galleryUrls": [
@@ -813,13 +645,14 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/3e43cd71-06a3-40bf-b74a-0220f410d943.png",
       "https://cdn.zochil.shop/be265d23-e555-4fd0-b33b-72f7bc19d071.png"
     ],
-    "shortDescription": "Гагнуурчны ажлын хувцас – Canvas материал Гагнуурчин болон үйлдвэрлэл, засвар үйлчилгээний салбарын ажилтнуудад зориулсан бат бөх, практик ажлын хувцас. Материал: Жинсэн даавуут...",
+    "shortDescription": "Гагнуурчны ажлын хувцас – Canvas материал Гагнуурчин болон үйлдвэрлэл, засвар үйлчилгээний салбарын ажилтнуудад зориулсан бат бөх, практи...",
     "specs": [
       "Ангилал: Гагнуурын хэрэгсэл",
       "Брэнд: SAFETYMALL",
       "Үлдэгдэл: Бэлэн (1 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
-    ]
+      "Албан ёсны чанарын баталгаа · eBarimt"
+    ],
+    "originalPriceMnt": 165000
   },
   {
     "id": "sm-927543",
@@ -838,12 +671,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/0164b402-1abf-42a3-9c81-50111d8c2fe8.jpg",
       "https://cdn.zochil.shop/43c24457-7f1a-4927-8682-c6268e46242a.jpg"
     ],
-    "shortDescription": "Хөл хамгаалах гутал — SAFETY MALL албан ёсны хөдөлмөр хамгааллын бүтээгдэхүүн.",
+    "shortDescription": "Хөл хамгаалах гутал — SAFETY MALL хөдөлмөр хамгааллын бүтээгдэхүүн.",
     "specs": [
       "Ангилал: Хөл хамгаалах гутал",
       "Брэнд: SAFETY MALL",
       "Үлдэгдэл: Бэлэн (77 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -864,12 +697,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/331021a1-e5be-44ad-9bb7-fb630ed0cc47.png",
       "https://cdn.zochil.shop/b15900be-e4bd-4987-9cef-08e21bb160e9.jpg"
     ],
-    "shortDescription": "Амьсгал хамгаалах хэрэгсэл — Shenzhen Minghao gloves Co., Ltd  албан ёсны хөдөлмөр хамгааллын бүтээгдэхүүн.",
+    "shortDescription": "Амьсгал хамгаалах хэрэгсэл — Shenzhen Minghao gloves Co., Ltd  хөдөлмөр хамгааллын бүтээгдэхүүн.",
     "specs": [
       "Ангилал: Амьсгал хамгаалах хэрэгсэл",
       "Брэнд: Shenzhen Minghao gloves Co., Ltd ",
       "Үлдэгдэл: Бэлэн (1 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -880,19 +713,20 @@ export const PRODUCTS: Product[] = [
     "series": "Нүд хамгаалах хэрэгсэл",
     "categoryId": "head-eye-face",
     "priceMnt": 15000,
-    "badge": "Нүд",
+    "badge": "Хямдрал",
     "featured": false,
     "imageUrl": "https://cdn.zochil.shop/6c92bd72-3197-4501-8669-d966b35f8aeb.jpg",
     "galleryUrls": [
       "https://cdn.zochil.shop/6c92bd72-3197-4501-8669-d966b35f8aeb.jpg"
     ],
-    "shortDescription": "UV-аюулгүй байдлын нүдний шил Virunga Cover нь үйлдвэрлэлийн хамгийн түгээмэл эрсдэлүүдээс хамгаалах эвтэйхэн нүдний хамгаалалт юм. Өргөн хүрээтэй загварын ачаар энэхүү хамгаала...",
+    "shortDescription": "UV-аюулгүй байдлын нүдний шил Virunga Cover нь үйлдвэрлэлийн хамгийн түгээмэл эрсдэлүүдээс хамгаалах эвтэйхэн нүдний хамгаалалт юм. Өргөн...",
     "specs": [
       "Ангилал: Нүд хамгаалах хэрэгсэл",
       "Брэнд: SAFETY JOGGER",
       "Үлдэгдэл: Бэлэн (102 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
-    ]
+      "Албан ёсны чанарын баталгаа · eBarimt"
+    ],
+    "originalPriceMnt": 17000
   },
   {
     "id": "sm-926568",
@@ -913,7 +747,7 @@ export const PRODUCTS: Product[] = [
       "Ангилал: Гар хамгаалах хэрэгсэл",
       "Брэнд: Delta Plus",
       "Үлдэгдэл: Бэлэн (244 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -935,12 +769,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/35963f80-1eff-45c1-8e11-741c28ef71d2.png",
       "https://cdn.zochil.shop/96a6297a-8e7b-4119-9379-cb8f3495054a.png"
     ],
-    "shortDescription": "JL брэндийн 21002-1 загварын Өвдөгний хамгаалах (Мэргэжлийн түвшний хамгаалалт) Стандарт: IEC 62321-1:2013, IEC 62321-2:2021 Материал: Нэхмэл бус даавуу, TPE, EVA, GEL (Маш уян...",
+    "shortDescription": "JL брэндийн 21002-1 загварын Өвдөгний хамгаалах (Мэргэжлийн түвшний хамгаалалт) Стандарт: IEC 62321-1:2013, IEC 62321-2:2021 Материал: Нэ...",
     "specs": [
       "Ангилал: Хөл хамгаалах гутал",
       "Брэнд: SAFETY MALL",
       "Үлдэгдэл: Бэлэн (50 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -957,12 +791,12 @@ export const PRODUCTS: Product[] = [
     "galleryUrls": [
       "https://cdn.zochil.shop/2dc392e9-d26e-488a-932b-1d2d89126120.jpg"
     ],
-    "shortDescription": "Portwest-ийн хамгийн их борлуулалттай энэхүү бээлий нь олон төрлийн салбарт ашиглахад нэн тохиромжтой. Хурууны уян хатан байдал (хөдөлгөөн) болон агаар сэлэлт зайлшгүй шаардлага...",
+    "shortDescription": "Portwest-ийн хамгийн их борлуулалттай энэхүү бээлий нь олон төрлийн салбарт ашиглахад нэн тохиромжтой. Хурууны уян хатан байдал (хөдөлгөө...",
     "specs": [
       "Ангилал: Гар хамгаалах хэрэгсэл",
       "Брэнд: PORTWEST",
       "Үлдэгдэл: Бэлэн (27 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -984,12 +818,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/5eae202a-d157-48e2-a6aa-fc26d17ea364.png",
       "https://cdn.zochil.shop/2bb39a3d-f11e-4e6c-9808-330e90fcb853.png"
     ],
-    "shortDescription": "Гагнуурын болон нүдний хамгаалалтын зориулалттай мэргэжлийн нүдний шил Ажлын байрны аюулгүй байдал, тав тухыг дээд зэргээр хангахад зориулагдсан өндөр чанартай энэхүү хамгаалалт...",
+    "shortDescription": "Гагнуурын болон нүдний хамгаалалтын зориулалттай мэргэжлийн нүдний шил Ажлын байрны аюулгүй байдал, тав тухыг дээд зэргээр хангахад зориу...",
     "specs": [
       "Ангилал: Нүд хамгаалах хэрэгсэл",
       "Брэнд: SAFETYMALL",
       "Үлдэгдэл: Бэлэн (10 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -1008,12 +842,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/4994ea49-ee74-4728-b6e7-ef078ea4eb25.png",
       "https://cdn.zochil.shop/737e23a3-566d-453d-a034-950388c9bbc1.png"
     ],
-    "shortDescription": "Усны хамгаалалттай ажлын бээлий Дахин боловсруулсан материалаар хийсэн, ямар ч цаг агаарын нөхцөлд ашиглахад зориулсан оёдолгүй, усны хамгаалалттай ECO PRODRY бээлий. Полиэстер/...",
+    "shortDescription": "Усны хамгаалалттай ажлын бээлий Дахин боловсруулсан материалаар хийсэн, ямар ч цаг агаарын нөхцөлд ашиглахад зориулсан оёдолгүй, усны хам...",
     "specs": [
       "Ангилал: Гар хамгаалах хэрэгсэл",
       "Брэнд: SAFETY JOGGER",
       "Үлдэгдэл: Бэлэн (480 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -1034,12 +868,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/6430acca-165e-498c-81cc-21e901436b7c.png",
       "https://cdn.zochil.shop/f87cf87e-5688-43c9-a7ee-74af11b31e0c.png"
     ],
-    "shortDescription": "BODYGUARD CL028 нь 15G Nylon/Spandex сүлжмэл суурьтай, хөөсөрхөг нитрил бүрэлт бүхий уян хатан хамгаалалтын ажлын бээлий юм Бүрхүүл: Алганы хэсэгт нитрил хөөсөн бүрхүүлтэй, гулс...",
+    "shortDescription": "BODYGUARD CL028 нь 15G Nylon/Spandex сүлжмэл суурьтай, хөөсөрхөг нитрил бүрэлт бүхий уян хатан хамгаалалтын ажлын бээлий юм Бүрхүүл: Алга...",
     "specs": [
       "Ангилал: Гар хамгаалах хэрэгсэл",
       "Брэнд: Bodyguard Workwear",
       "Үлдэгдэл: Бэлэн (10 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -1057,12 +891,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/3a7cf286-72f9-4962-b74f-0ac9ddddeda5.png",
       "https://cdn.zochil.shop/dbe6f1f5-463b-47de-bc48-15720ea67f42.png"
     ],
-    "shortDescription": "Зориулалт: шүүлтүүрийг барьж бэхлэхэд зориулагдсан Материал: Полипропилен Хайрцагтаа: 20 ширхэг Стандарт: NIOSH-оор баталгаажсан (стандартын шаардлага хангасан)",
+    "shortDescription": "Зориулалт: шүүлтүүрийг барьж бэхлэхэд зориулагдсан Материал: Полипропилен Хайрцагтаа: 20 ширхэг Стандарт: NIOSH-оор баталгаажсан (стандар...",
     "specs": [
       "Ангилал: Амьсгал хамгаалах хэрэгсэл",
       "Брэнд: STANLEY",
       "Үлдэгдэл: Бэлэн (416 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -1080,12 +914,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/b89b68c9-e812-4632-ba7a-c497491dcb27.png",
       "https://cdn.zochil.shop/67cb0485-b9f0-4729-8282-71ccf0a2cd56.png"
     ],
-    "shortDescription": "Нүдийг бүх талаас нь иж бүрэн хамгаалах тав тухтай хамгаалалтын шил. Линзийг хүрээлсэн хамгаалалтын жийргэвч нь гадны биет, шингэн эсвэл нарийн ширхэгт бөөмсийг нэвтрэхээс сэрги...",
+    "shortDescription": "Нүдийг бүх талаас нь иж бүрэн хамгаалах тав тухтай хамгаалалтын шил. Линзийг хүрээлсэн хамгаалалтын жийргэвч нь гадны биет, шингэн эсвэл...",
     "specs": [
       "Ангилал: Нүд хамгаалах хэрэгсэл",
       "Брэнд: SAFETY JOGGER",
       "Үлдэгдэл: Бэлэн (9 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -1103,12 +937,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/b247d6a0-25d9-40e6-9b53-f74e511a6399.webp",
       "https://cdn.zochil.shop/df7921b1-d69b-4792-9027-97daeae2596c.jpg"
     ],
-    "shortDescription": "100% Цэвэр хөвөн дотор: Агаар сайн нэвтрүүлдэг, зөөлөн даавуун дотортой тул өдөржин өмсөхөд толгойг сэрүүн, тухтай байлгана. Гагнуурын баг болон каскны дотуур өмсөхөд тохиромжто...",
+    "shortDescription": "100% Цэвэр хөвөн дотор: Агаар сайн нэвтрүүлдэг, зөөлөн даавуун дотортой тул өдөржин өмсөхөд толгойг сэрүүн, тухтай байлгана. Гагнуурын ба...",
     "specs": [
       "Ангилал: Толгойн хамгаалах хэрэгсэл",
       "Брэнд: Arccaptain",
       "Үлдэгдэл: Бэлэн (1 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -1130,12 +964,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/9376feb1-1010-44dc-8525-3e28aeae6326.jpg",
       "https://cdn.zochil.shop/57efb9e1-569b-49ee-ac60-ceb90bb96f47.jpg"
     ],
-    "shortDescription": "Уян хатан ирмэгийн технологи (Elastic edging technology) Ирмэг хэсэгт өндөр уян хатан боолтын технологи ашигласан. Тав тухтай, гоёмсог харагдацтай бөгөөд илүү найдвартай өмсөх б...",
+    "shortDescription": "Уян хатан ирмэгийн технологи (Elastic edging technology) Ирмэг хэсэгт өндөр уян хатан боолтын технологи ашигласан. Тав тухтай, гоёмсог ха...",
     "specs": [
       "Ангилал: Нүүр хамгаалах хэрэгсэл",
       "Брэнд: SAFETY MALL",
       "Үлдэгдэл: Бэлэн (50 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -1152,12 +986,12 @@ export const PRODUCTS: Product[] = [
     "galleryUrls": [
       "https://cdn.zochil.shop/eea66ec6-2d37-4114-8970-57254fb04d35.png"
     ],
-    "shortDescription": "Prospersafe Үзэгдэх Орчны Хамгаалалттай Зуны Цамц Ажлын талбарт хамгийн тод, хамгийн аюулгүй нь бай. Зам тээвэр, барилга, хамгаалалтын салбарынханд зориулсан зуны хөнгөн, агаар...",
+    "shortDescription": "Prospersafe Үзэгдэх Орчны Хамгаалалттай Зуны Цамц Ажлын талбарт хамгийн тод, хамгийн аюулгүй нь бай. Зам тээвэр, барилга, хамгаалалтын са...",
     "specs": [
       "Ангилал: Ажлын цамц",
       "Брэнд: SAFETYMALL",
       "Үлдэгдэл: Бэлэн (20 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -1177,12 +1011,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/220a0044-310f-46bd-affb-3792c1bb5075.png",
       "https://cdn.zochil.shop/f6e3de69-2e13-4dbf-8485-95185412d772.png"
     ],
-    "shortDescription": "Ажлын талбайн зочдод зориулсан шууд хамгаалалт Safety Jogger VISITOR хамгаалалтын углаа гутал нь таны үйлдвэр, ажлын талбайд ирж буй зочид болон шалгалтын багийн аюулгүй байдлыг...",
+    "shortDescription": "Ажлын талбайн зочдод зориулсан шууд хамгаалалт Safety Jogger VISITOR хамгаалалтын углаа гутал нь таны үйлдвэр, ажлын талбайд ирж буй зочи...",
     "specs": [
       "Ангилал: Хөл хамгаалах гутал",
       "Брэнд: SAFETY JOGGER",
       "Үлдэгдэл: Бэлэн (10 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -1201,12 +1035,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/660dcec8-fc66-4d4b-9b15-7f8330c339dc.png",
       "https://cdn.zochil.shop/eb1edee6-4993-476a-b4e3-2caeaad81480.png"
     ],
-    "shortDescription": "Safety Jogger MULTITASK – Ажлын Бээлий Хоёр дахь арьс мэт мэдрэмж: Нарийн ажиллагааны төгс хамгаалалт. Хөдөлгөөний чөлөөт байдал болон аюулгүй байдлыг хамтад нь шийдээрэй. Safet...",
+    "shortDescription": "Safety Jogger MULTITASK – Ажлын Бээлий Хоёр дахь арьс мэт мэдрэмж: Нарийн ажиллагааны төгс хамгаалалт. Хөдөлгөөний чөлөөт байдал болон аю...",
     "specs": [
       "Ангилал: Гар хамгаалах хэрэгсэл",
       "Брэнд: SAFETY JOGGER",
       "Үлдэгдэл: Бэлэн (50 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -1223,12 +1057,12 @@ export const PRODUCTS: Product[] = [
     "galleryUrls": [
       "https://cdn.zochil.shop/4c04c7ff-e539-4e23-a55a-6b659db2bf75.webp"
     ],
-    "shortDescription": "Everpro Para-Aramid Хэт Өндөр Хэмийн Хамгаалалтын Бээлий (HR-601) Бүх талын хамгаалалт – Халуунаас айх аюулгүй ажиллагаа. Металл хайлуулах, гагнуур, шил болон керамик үйлдвэрлэл...",
+    "shortDescription": "Everpro Para-Aramid Хэт Өндөр Хэмийн Хамгаалалтын Бээлий (HR-601) Бүх талын хамгаалалт – Халуунаас айх аюулгүй ажиллагаа. Металл хайлуула...",
     "specs": [
       "Ангилал: Гар хамгаалах хэрэгсэл",
       "Брэнд: SAFETYMALL",
       "Үлдэгдэл: Бэлэн (20 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -1247,12 +1081,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/dfa18aad-db45-470f-964e-877f43523806.jpg",
       "https://cdn.zochil.shop/5dd24b25-53d8-41df-b076-81f05150e2f6.jpg"
     ],
-    "shortDescription": "ARCCAPTAIN FR Балаклава – Гал, очны хамгаалалттай маск Аюулгүй байдлаа нэгдүгээрт тавь. ARCCAPTAIN FR Balaclava нь гагнуурчин болон үйлдвэрийн ажилчдад зориулсан галд тэсвэртэй,...",
+    "shortDescription": "ARCCAPTAIN FR Балаклава – Гал, очны хамгаалалттай маск Аюулгүй байдлаа нэгдүгээрт тавь. ARCCAPTAIN FR Balaclava нь гагнуурчин болон үйлдв...",
     "specs": [
       "Ангилал: Гагнуурын хэрэгсэл",
       "Брэнд: Arccaptain",
       "Үлдэгдэл: Бэлэн (20 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -1273,12 +1107,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/6f48de07-35bc-4b63-bdfb-b038cdb13145.webp",
       "https://cdn.zochil.shop/de520887-8f0c-4e20-b0a8-a915349475ef.webp"
     ],
-    "shortDescription": "ARCCAPTAIN Савхин Гагнуурын Хормогч Оч, дөлнөөс бүрэн хамгаална—Ажилдаа хамгийн дээд зэргээр төвлөр. ARCCAPTAIN Савхин Гагнуурын Хормогч нь гагнуур, зүсэлт, төмөр болон модон эд...",
+    "shortDescription": "ARCCAPTAIN Савхин Гагнуурын Хормогч Оч, дөлнөөс бүрэн хамгаална—Ажилдаа хамгийн дээд зэргээр төвлөр. ARCCAPTAIN Савхин Гагнуурын Хормогч...",
     "specs": [
       "Ангилал: Ажлын хантааз",
       "Брэнд: Arccaptain",
       "Үлдэгдэл: Бэлэн (10 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -1295,12 +1129,12 @@ export const PRODUCTS: Product[] = [
     "galleryUrls": [
       "https://cdn.zochil.shop/539a78de-f453-49ff-8eae-0738003dcd7d.png"
     ],
-    "shortDescription": "DuPont™ Tyvek® 500 Xpert (Model CHF5) — Хамгаалалтын Комбинзон Дээд зэргийн хамгаалалт, Саадгүй хөдөлгөөн. Хөнгөн бөгөөд бат бөх: Жигнэмэг шиг хөнгөн (180г-аас бага) ч урагдалта...",
+    "shortDescription": "DuPont™ Tyvek® 500 Xpert (Model CHF5) — Хамгаалалтын Комбинзон Дээд зэргийн хамгаалалт, Саадгүй хөдөлгөөн. Хөнгөн бөгөөд бат бөх: Жигнэмэ...",
     "specs": [
       "Ангилал: Комбинзон & Ковералл",
       "Брэнд: SAFETYMALL",
       "Үлдэгдэл: Бэлэн (10 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -1321,12 +1155,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/47a447fb-5bb6-429e-9396-9f6f45f9977e.webp",
       "https://cdn.zochil.shop/fdd46001-4f9a-4b81-a220-de4c70889b6f.webp"
     ],
-    "shortDescription": "Arccaptain 60cm.Халуунд Тэсвэртэй Гагнуурын Бээлий Шуугаа бүрэн хамгаалж, түлэгдэхээс найдвартай сэргийлнэ. MIG болон Stick гагнуурын явцад оч, халуунаас айх зүйлгүй ажиллахад т...",
+    "shortDescription": "Arccaptain 60cm.Халуунд Тэсвэртэй Гагнуурын Бээлий Шуугаа бүрэн хамгаалж, түлэгдэхээс найдвартай сэргийлнэ. MIG болон Stick гагнуурын явц...",
     "specs": [
       "Ангилал: Гар хамгаалах хэрэгсэл",
       "Брэнд: Arccaptain",
       "Үлдэгдэл: Бэлэн (10 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -1343,12 +1177,12 @@ export const PRODUCTS: Product[] = [
     "galleryUrls": [
       "https://cdn.zochil.shop/fdcf8824-eebc-4eef-8e16-5f516c6a35d6.webp"
     ],
-    "shortDescription": "Tyvek® Classic Xpert Хамгаалалтын Хувцас Аюулгүй байдал, тав тухыг нэг дор — Tyvek® Classic Xpert-оор өөрийгөө хамгаал. Химийн хортой бодис, биологийн эрсдэл болон нарийн ширхэг...",
+    "shortDescription": "Tyvek® Classic Xpert Хамгаалалтын Хувцас Аюулгүй байдал, тав тухыг нэг дор — Tyvek® Classic Xpert-оор өөрийгөө хамгаал. Химийн хортой бод...",
     "specs": [
       "Ангилал: Комбинзон & Ковералл",
       "Брэнд: SAFETYMALL",
       "Үлдэгдэл: Бэлэн (20 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -1369,12 +1203,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/63dc788a-a2ab-42fc-b515-09b589ef6eee.png",
       "https://cdn.zochil.shop/513b7fa1-3231-4fa2-af0a-319980324c72.png"
     ],
-    "shortDescription": "Delta Plus VISOR-H + VISOR TORIC CLEAR Хүнд үйлдвэрлэл, хими, авто засал болон лабораторийн аюулгүй байдлыг хангах Delta Plus VISOR-H тогтоогч болон VISOR TORIC CLEAR нүүрний ха...",
+    "shortDescription": "Delta Plus VISOR-H + VISOR TORIC CLEAR Хүнд үйлдвэрлэл, хими, авто засал болон лабораторийн аюулгүй байдлыг хангах Delta Plus VISOR-H тог...",
     "specs": [
       "Ангилал: Нүүр хамгаалах хэрэгсэл",
       "Брэнд: Delta Plus",
       "Үлдэгдэл: Бэлэн (20 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -1395,12 +1229,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/42138578-f0a9-408d-b597-910c26c7f6b8.webp",
       "https://cdn.zochil.shop/d75b1e39-6e47-4e69-a12a-3eefe6fcbe55.webp"
     ],
-    "shortDescription": "ARCCAPTAIN 40cm Гагнуурын Бээлий Галаас хамгаалж, гагнуурыг гардан удирд. Мэргэжлийн гагнуурчдад зориулсан энэхүү дээд зэргийн сурхин бээлий нь гар, шууг бүхэлд нь дээд зэргээр...",
+    "shortDescription": "ARCCAPTAIN 40cm Гагнуурын Бээлий Галаас хамгаалж, гагнуурыг гардан удирд. Мэргэжлийн гагнуурчдад зориулсан энэхүү дээд зэргийн сурхин бээ...",
     "specs": [
       "Ангилал: Гар хамгаалах хэрэгсэл",
       "Брэнд: Arccaptain",
       "Үлдэгдэл: Бэлэн (20 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -1419,12 +1253,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/a1b005ae-9fa7-440c-89ba-5d9852838a82.png",
       "https://cdn.zochil.shop/b305d890-c670-4720-85c0-3f643e5165ae.png"
     ],
-    "shortDescription": "VIRUNGA SUN Хамгаалалтын Нарны Шил Нүдээ найдвартай хамгаалж, гадаа орчинд илүү тод, тухтай хараарай. Уул уурхай, барилга, гадаа талбайн хүнд нөхцөлд ажиллахад зориулагдсан Safe...",
+    "shortDescription": "VIRUNGA SUN Хамгаалалтын Нарны Шил Нүдээ найдвартай хамгаалж, гадаа орчинд илүү тод, тухтай хараарай. Уул уурхай, барилга, гадаа талбайн...",
     "specs": [
       "Ангилал: Нүд хамгаалах хэрэгсэл",
       "Брэнд: SAFETY JOGGER",
       "Үлдэгдэл: Бэлэн (20 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -1446,12 +1280,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/cbb736e6-e156-4cb2-9e94-f8dcfc1c9362.png",
       "https://cdn.zochil.shop/da3b15ba-810e-4f40-8427-b264a33a3446.png"
     ],
-    "shortDescription": "TECMEN 5000K цувралын хагас нүүрний амьсгал хамгаалагч Маск нь EN140, AS/NZS1716, GB2890-2022 стандартад нийцсэн Гол давуу талууд: Хурдан салгах механизм — Багаа бүрэн авалгүйгэ...",
+    "shortDescription": "TECMEN 5000K цувралын хагас нүүрний амьсгал хамгаалагч Маск нь EN140, AS/NZS1716, GB2890-2022 стандартад нийцсэн Гол давуу талууд: Хурдан...",
     "specs": [
       "Ангилал: Амьсгал хамгаалах хэрэгсэл",
       "Брэнд: TECMEN",
       "Үлдэгдэл: Бэлэн (1 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -1469,12 +1303,12 @@ export const PRODUCTS: Product[] = [
       "https://ai-image.zochil.dev/11782/8217041153073_3159b990-9a4a-4555-8b89-25ab0c3903dd.png",
       "https://cdn.zochil.shop/3d007a7d-f628-4779-9c42-6d72f7d35e3b.png"
     ],
-    "shortDescription": "Өндөр үзэгдэх чадвартай ажлын цамц, шар болон гүн хөх хоёр өнгийн хоёр өнгөт хослолтой. Материал: ойролцоогоор 65% полиэстр, 35% хөвөн хольц (хатуу даавуун бүтцэт), өнгө: шар (д...",
+    "shortDescription": "Өндөр үзэгдэх чадвартай ажлын цамц, шар болон гүн хөх хоёр өнгийн хоёр өнгөт хослолтой. Материал: ойролцоогоор 65% полиэстр, 35% хөвөн хо...",
     "specs": [
       "Ангилал: Ажлын цамц",
       "Брэнд: SAFETY MALL",
       "Үлдэгдэл: Бэлэн (1 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -1494,12 +1328,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/6232bf05-4897-464c-8dff-0f1f7a57bfc2.png",
       "https://cdn.zochil.shop/c55a1bc1-0876-4888-82a3-4d46110528e9.png"
     ],
-    "shortDescription": "SAMANTHA OB Эмэгтэй Ажлын Гутал Өдөржинжих тав тух, халтиргаанаас хамгаалсан дээд зэргийн аюулгүй байдал. Эмнэлэг, хоол үйлдвэрлэл, үйлчилгээний салбарын эмэгтэйчүүдэд зориулсан...",
+    "shortDescription": "SAMANTHA OB Эмэгтэй Ажлын Гутал Өдөржинжих тав тух, халтиргаанаас хамгаалсан дээд зэргийн аюулгүй байдал. Эмнэлэг, хоол үйлдвэрлэл, үйлчи...",
     "specs": [
       "Ангилал: Хөл хамгаалах гутал",
       "Брэнд: SAFETY JOGGER",
       "Үлдэгдэл: Бэлэн (10 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -1519,12 +1353,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/18bf4415-7156-4e65-bb54-73af9b3143c5.jpg",
       "https://cdn.zochil.shop/500e22d6-c1b9-4eaf-9246-f95868b7ff8e.jpg"
     ],
-    "shortDescription": "Stanley ST6108 Ажлын Хормойтой Аюулгүйн Гат Спортын Гутал Хөнгөн, эвтэйхэн атлаа дээд зэргийн хамгаалалт. Барилга, уул уурхай, хүнд үйлдвэрийн салбарт зориулагдсан Stanley ST610...",
+    "shortDescription": "Stanley ST6108 Ажлын Хормойтой Аюулгүйн Гат Спортын Гутал Хөнгөн, эвтэйхэн атлаа дээд зэргийн хамгаалалт. Барилга, уул уурхай, хүнд үйлдв...",
     "specs": [
       "Ангилал: Хөл хамгаалах гутал",
       "Брэнд: STANLEY",
       "Үлдэгдэл: Бэлэн (10 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -1546,12 +1380,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/19c9caa1-590f-4a78-8e19-a83c0c8869c6.jpg",
       "https://cdn.zochil.shop/453ec3ed-04de-4d53-b09c-40d621bc41c7.jpg"
     ],
-    "shortDescription": "Stanley ST6208 Ажлын Гутал Пүүз шиг хөнгөн, хуяг шиг бат бөх. Хүнд гуталнаас салж, өдрийн турш ядрахгүй хөдөл. Stanley ST6208 нь хөнгөн спорт загварыг үйлдвэрлэлийн дээд хамгаал...",
+    "shortDescription": "Stanley ST6208 Ажлын Гутал Пүүз шиг хөнгөн, хуяг шиг бат бөх. Хүнд гуталнаас салж, өдрийн турш ядрахгүй хөдөл. Stanley ST6208 нь хөнгөн с...",
     "specs": [
       "Ангилал: Хөл хамгаалах гутал",
       "Брэнд: STANLEY",
       "Үлдэгдэл: Бэлэн (10 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -1573,12 +1407,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/1b673ecf-3e5d-4565-9065-19a563c2ac38.webp",
       "https://cdn.zochil.shop/44a2e2b0-33ae-474c-bb1b-6cbd576a4591.png"
     ],
-    "shortDescription": "AVONO Хөдөлмөр Хамгааллын Гутал (S3) Ажлын урт өдрийн турш дээд зэргийн хамгаалалт, тухтай байдлыг мэдэр. Барилга, логистик болон хүнд үйлдвэрийн салбарт зориулагдсан Parade Avo...",
+    "shortDescription": "AVONO Хөдөлмөр Хамгааллын Гутал (S3) Ажлын урт өдрийн турш дээд зэргийн хамгаалалт, тухтай байдлыг мэдэр. Барилга, логистик болон хүнд үй...",
     "specs": [
       "Ангилал: Хөл хамгаалах гутал",
       "Брэнд: Parade Protection",
       "Үлдэгдэл: Бэлэн (10 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -1600,12 +1434,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/b062c7a2-0796-4b92-82f8-994921a558e3.jpg",
       "https://cdn.zochil.shop/db09b4fc-9b8b-4ac7-a174-3048181045b2.jpg"
     ],
-    "shortDescription": "RANGOR 7844: Хөнгөн, Найдвартай Хамгаалалт Ложистик, үйлдвэрлэл, барилгын салбарт зориулсан спорт загварын хөнгөн, амьсгалдаг Parade RANGOR 7844 өндөр түрийтэй хамгаалалтын гута...",
+    "shortDescription": "RANGOR 7844: Хөнгөн, Найдвартай Хамгаалалт Ложистик, үйлдвэрлэл, барилгын салбарт зориулсан спорт загварын хөнгөн, амьсгалдаг Parade RANG...",
     "specs": [
       "Ангилал: Хөл хамгаалах гутал",
       "Брэнд: Parade Protection",
       "Үлдэгдэл: Бэлэн (10 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -1627,12 +1461,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/91d911d4-4922-45f3-a299-ad9647df46ea.webp",
       "https://cdn.zochil.shop/2d585942-8021-4bac-ba50-bcf97b4c1583.webp"
     ],
-    "shortDescription": "RAFFA S3 Хамгаалалтын Гутал (Parade брэнд) Дээд зэргийн хамгаалалт, өдрийн турших тухтай байдал. Барилга, уул уурхай, логистик болон хүнд үйлдвэрлэлийн салбарт зориулагдсан Para...",
+    "shortDescription": "RAFFA S3 Хамгаалалтын Гутал (Parade брэнд) Дээд зэргийн хамгаалалт, өдрийн турших тухтай байдал. Барилга, уул уурхай, логистик болон хүнд...",
     "specs": [
       "Ангилал: Хөл хамгаалах гутал",
       "Брэнд: Parade Protection",
       "Үлдэгдэл: Бэлэн (10 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -1651,12 +1485,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/68b9a055-a3c7-4513-96f6-57514d91657a.png",
       "https://cdn.zochil.shop/4a94f862-2445-41fc-81cb-76212663da38.png"
     ],
-    "shortDescription": "Delta Plus MIAMI S1P SRC – Хэт Хөнгөн Ажлын Гутал Ядаргааг мартаж, хөнгөн бөгөөд аюулгүй алхаарай! Delta Plus MIAMI S1P SRC нь логистик, тээвэр, авто засвар, хөнгөн үйлдвэрийн с...",
+    "shortDescription": "Delta Plus MIAMI S1P SRC – Хэт Хөнгөн Ажлын Гутал Ядаргааг мартаж, хөнгөн бөгөөд аюулгүй алхаарай! Delta Plus MIAMI S1P SRC нь логистик,...",
     "specs": [
       "Ангилал: Хөл хамгаалах гутал",
       "Брэнд: Delta Plus",
       "Үлдэгдэл: Бэлэн (10 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -1678,12 +1512,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/30712fd4-43c4-4e86-84a2-2645b662b319.png",
       "https://cdn.zochil.shop/b17d6af4-319b-446b-af53-f0d32507e8ae.png"
     ],
-    "shortDescription": "Өндөр Хамгаалалт, Төгс Тухтай Байдал – Танд Зориулсан XPLORE S3S Ажлын урт өдрийг ядаргаагүй, аюулгүй өнгөрүүлээрэй. Safety Jogger XPLORE S3S ажлын гутал нь хамгийн хүнд нөхцөлд...",
+    "shortDescription": "Өндөр Хамгаалалт, Төгс Тухтай Байдал – Танд Зориулсан XPLORE S3S Ажлын урт өдрийг ядаргаагүй, аюулгүй өнгөрүүлээрэй. Safety Jogger XPLORE...",
     "specs": [
       "Ангилал: Хөл хамгаалах гутал",
       "Брэнд: SAFETY JOGGER",
       "Үлдэгдэл: Бэлэн (10 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -1705,12 +1539,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/d530cc42-cf8a-4648-bd00-3f2be49fbff6.png",
       "https://cdn.zochil.shop/e051758f-3bf7-412d-b4c9-a2eaa8346d3b.png"
     ],
-    "shortDescription": "Хөнгөн, аюулгүй, хамгийн тухтай ажлын гутал Урт ажлын өдрийн турш хөлийг тань ядраахгүй Safety Jogger ASAMA S3S MID TLS гутлыг танилцуулж байна. Автомашин үйлдвэрлэл, угсралт бо...",
+    "shortDescription": "Хөнгөн, аюулгүй, хамгийн тухтай ажлын гутал Урт ажлын өдрийн турш хөлийг тань ядраахгүй Safety Jogger ASAMA S3S MID TLS гутлыг танилцуулж...",
     "specs": [
       "Ангилал: Хөл хамгаалах гутал",
       "Брэнд: SAFETY JOGGER",
       "Үлдэгдэл: Бэлэн (10 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -1732,12 +1566,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/9752082d-f9f8-4f94-907d-faee31256304.png",
       "https://cdn.zochil.shop/fb3ecfc3-28c5-4d34-84c2-04ec8530ef92.png"
     ],
-    "shortDescription": "Толгойд үзүүлэх дарамтыг бууруулсан тэнцвэртэй уян бүс бүхий энэхүү баг нь хэрэглэгчид тав тухтай байх боломжийг олгоно. Өдөржингөө зүүхэд тохиромжтой бөгөөд олон төрлийн ажлын...",
+    "shortDescription": "Толгойд үзүүлэх дарамтыг бууруулсан тэнцвэртэй уян бүс бүхий энэхүү баг нь хэрэглэгчид тав тухтай байх боломжийг олгоно. Өдөржингөө зүүхэ...",
     "specs": [
       "Ангилал: Амьсгал хамгаалах хэрэгсэл",
       "Брэнд: TECMEN",
       "Үлдэгдэл: Бэлэн (1 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -1759,12 +1593,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/514ad76e-f8b7-48a2-a4b9-c4ca79c93432.png",
       "https://cdn.zochil.shop/5322a11b-38df-4735-8b79-c241e4994d86.png"
     ],
-    "shortDescription": "Safety Jogger GOBI S1P – Хөнгөн, Найдвартай Хамгаалалт Хүнд гуталнаас салж, хөнгөн алхалтыг мэдэр. Автомашин, логистик, үйлдвэрлэл, барилгын салбарт зориулсан Safety Jogger GOBI...",
+    "shortDescription": "Safety Jogger GOBI S1P – Хөнгөн, Найдвартай Хамгаалалт Хүнд гуталнаас салж, хөнгөн алхалтыг мэдэр. Автомашин, логистик, үйлдвэрлэл, барил...",
     "specs": [
       "Ангилал: Хөл хамгаалах гутал",
       "Брэнд: SAFETY JOGGER",
       "Үлдэгдэл: Бэлэн (10 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -1786,12 +1620,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/b5f4db93-a06a-484d-af6c-3ad6b93c85ad.png",
       "https://cdn.zochil.shop/1890bb75-e827-4cfc-b2d5-4d50759c88cb.png"
     ],
-    "shortDescription": "SANDY S3S MID TLS Ажлын Гутал Хөнгөн жинтэй, металлгүй хийцтэй, хөлд эвтэйхэн Twist Lock системтэй ажлын гутал. Логистик, авто угсралт, үйлдвэрлэлийн салбарт зориулагдсан. Өвдөг...",
+    "shortDescription": "SANDY S3S MID TLS Ажлын Гутал Хөнгөн жинтэй, металлгүй хийцтэй, хөлд эвтэйхэн Twist Lock системтэй ажлын гутал. Логистик, авто угсралт, ү...",
     "specs": [
       "Ангилал: Хөл хамгаалах гутал",
       "Брэнд: SAFETY JOGGER",
       "Үлдэгдэл: Бэлэн (10 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -1813,12 +1647,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/15e4632a-4ec0-4292-8fd2-2e32a025e9b1.png",
       "https://cdn.zochil.shop/7d0d80b4-af96-485d-8770-0cb44a0f802f.png"
     ],
-    "shortDescription": "ProQuiet AMB S3E Дуу чимээ тусгаарлагчтай Bluetooth Хамгаалалтын Чихэвч (Каскнаас бэхлэгддэг) Бүтээгдэхүүний тайлбар: ProQuiet AMB S3E нь орчны дуу чимээг мэдрэх болон хүний дуу...",
+    "shortDescription": "ProQuiet AMB S3E Дуу чимээ тусгаарлагчтай Bluetooth Хамгаалалтын Чихэвч (Каскнаас бэхлэгддэг) Бүтээгдэхүүний тайлбар: ProQuiet AMB S3E нь...",
     "specs": [
       "Ангилал: Сонсгол хамгаалах хэрэгсэл",
       "Брэнд: TECMEN",
       "Үлдэгдэл: Бэлэн (1 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -1840,12 +1674,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/28d4123d-1b06-41c7-a493-ed043f9d8257.png",
       "https://cdn.zochil.shop/7ad62306-644e-444f-bdbd-d6dde1724c1c.png"
     ],
-    "shortDescription": "Safety Jogger MODULO S3S MID – Хөнгөн бөгөөд дээд зэргийн хамгаалалт Ажлын урт өдөр хөл ядрахыг мартаарай. Логистик, авто угсралт болон хүнд үйлдвэрлэлийн салбарт зориулагдсан M...",
+    "shortDescription": "Safety Jogger MODULO S3S MID – Хөнгөн бөгөөд дээд зэргийн хамгаалалт Ажлын урт өдөр хөл ядрахыг мартаарай. Логистик, авто угсралт болон х...",
     "specs": [
       "Ангилал: Хөл хамгаалах гутал",
       "Брэнд: SAFETY JOGGER",
       "Үлдэгдэл: Бэлэн (10 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -1867,12 +1701,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/8d9ae184-fe98-4f54-98d1-e5ccd56d03fe.png",
       "https://cdn.zochil.shop/7606f7a8-73e5-457d-b08e-f8b5d126adfa.png"
     ],
-    "shortDescription": "Хөнгөн Хөдөлгөөн, Төгс Хамгаалалт: Ligero2 S1P Mid TLS Хүнд гуталнаас салж, ажлын бүтээмжээ нэмэгдүүл. Логистик, угсралт, автомашины үйлдвэрлэлд зориулсан энэхүү загвар нь таныг...",
+    "shortDescription": "Хөнгөн Хөдөлгөөн, Төгс Хамгаалалт: Ligero2 S1P Mid TLS Хүнд гуталнаас салж, ажлын бүтээмжээ нэмэгдүүл. Логистик, угсралт, автомашины үйлд...",
     "specs": [
       "Ангилал: Хөл хамгаалах гутал",
       "Брэнд: SAFETY JOGGER",
       "Үлдэгдэл: Бэлэн (10 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -1894,12 +1728,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/3512a67e-6c28-4dee-b924-2e6619025f5b.png",
       "https://cdn.zochil.shop/28a4a07b-53b5-407a-9b8f-7de994919b51.png"
     ],
-    "shortDescription": "Хөлд огт мэдрэгдэхгүй мэт хөнгөн Safety Jogger Ligero2 S1P ажлын гутал нь таныг өдрийн турш ядраахгүй, тав тухтай байлгана. Хөнгөн атлаа хамгийн дээд зэргийн хамгаалалтыг нэг до...",
+    "shortDescription": "Хөлд огт мэдрэгдэхгүй мэт хөнгөн Safety Jogger Ligero2 S1P ажлын гутал нь таныг өдрийн турш ядраахгүй, тав тухтай байлгана. Хөнгөн атлаа...",
     "specs": [
       "Ангилал: Хөл хамгаалах гутал",
       "Брэнд: SAFETY JOGGER",
       "Үлдэгдэл: Бэлэн (10 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -1921,12 +1755,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/de3b19f2-69f0-4b2e-ac52-aeef10a4b382.webp",
       "https://cdn.zochil.shop/a4394637-312b-4813-9f05-ff828e04b9fc.webp"
     ],
-    "shortDescription": "Slamer 2011 Ажлын Пүүз Хөнгөн, уян хатан, металлгүй хамгаалалт. Parade Slamer 2011 ажлын пүүз нь гүйлтийн гутал мэт хөнгөн бөгөөд металл илрүүлэгч хаалгаар дохио өгөхгүй нэвтрэх...",
+    "shortDescription": "Slamer 2011 Ажлын Пүүз Хөнгөн, уян хатан, металлгүй хамгаалалт. Parade Slamer 2011 ажлын пүүз нь гүйлтийн гутал мэт хөнгөн бөгөөд металл...",
     "specs": [
       "Ангилал: Хөл хамгаалах гутал",
       "Брэнд: Parade Protection",
       "Үлдэгдэл: Бэлэн (10 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -1948,12 +1782,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/b26af5d8-1152-4f34-b5a5-f25f79783783.png",
       "https://cdn.zochil.shop/6b3d148d-c4ec-42ee-a0cc-217fe6ff0999.png"
     ],
-    "shortDescription": "FREEDOM S1PS LOW TLS – Ажлын гутал Хөлийн хуруугаа чөлөөл. Байгалийн мэт чөлөөтэй хөдөлж, тав тухыг мэдэр. Safety Jogger брэндийн FREEDOM S1PS LOW TLS нь ажлын хамгаалалтыг хөли...",
+    "shortDescription": "FREEDOM S1PS LOW TLS – Ажлын гутал Хөлийн хуруугаа чөлөөл. Байгалийн мэт чөлөөтэй хөдөлж, тав тухыг мэдэр. Safety Jogger брэндийн FREEDOM...",
     "specs": [
       "Ангилал: Хөл хамгаалах гутал",
       "Брэнд: SAFETY JOGGER",
       "Үлдэгдэл: Бэлэн (10 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -1975,12 +1809,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/8ea0927e-a34f-4bbe-8b4d-10c916716764.png",
       "https://cdn.zochil.shop/66364c35-9f46-4452-9a42-13533acc90ff.png"
     ],
-    "shortDescription": "FREEDOM S1PS MID TLS Хөлийн тав тухыг дээд цэгтээ мэдэр. Хөлийн байгалийн хөдөлгөөн, биомеханикийг бүрэн дэмжих Safety Jogger Freedom S1PS Mid TLS ажлын гутал нь хөнгөн бөгөөд х...",
+    "shortDescription": "FREEDOM S1PS MID TLS Хөлийн тав тухыг дээд цэгтээ мэдэр. Хөлийн байгалийн хөдөлгөөн, биомеханикийг бүрэн дэмжих Safety Jogger Freedom S1P...",
     "specs": [
       "Ангилал: Хөл хамгаалах гутал",
       "Брэнд: SAFETY JOGGER",
       "Үлдэгдэл: Бэлэн (10 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -2002,12 +1836,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/f2ce8da5-23c2-4da0-bd64-4e631ec4b553.png",
       "https://cdn.zochil.shop/9ab6dda6-a81a-4ff9-9c1c-2cc4af5f04cd.png"
     ],
-    "shortDescription": "SAFETY JOGGER Balto Ажлын Гутал (Navy) Пүүз шиг хөнгөн, ажлын гутал шиг найдвартай — Өдөржин ядрахгүй, халтиргаанаас бүрэн хамгаалагдана. Ложистик, хөнгөн үйлдвэрлэл болон хөдөл...",
+    "shortDescription": "SAFETY JOGGER Balto Ажлын Гутал (Navy) Пүүз шиг хөнгөн, ажлын гутал шиг найдвартай — Өдөржин ядрахгүй, халтиргаанаас бүрэн хамгаалагдана....",
     "specs": [
       "Ангилал: Хөл хамгаалах гутал",
       "Брэнд: SAFETY JOGGER",
       "Үлдэгдэл: Бэлэн (10 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -2026,12 +1860,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/25545b05-a9fc-4786-824a-c41ea4f6bf8b.png",
       "https://cdn.zochil.shop/5b9f42c5-5dd3-4afc-85d1-642b1eed2f80.png"
     ],
-    "shortDescription": "SAFETY JOGGER Balto Ажлын Гутал (Саарал) Пүүз шиг хөнгөн, ажлын гутал шиг найдвартай — Өдөржин ядрахгүй, халтиргаанаас бүрэн хамгаалагдана. Ложистик, хөнгөн үйлдвэрлэл болон хөд...",
+    "shortDescription": "SAFETY JOGGER Balto Ажлын Гутал (Саарал) Пүүз шиг хөнгөн, ажлын гутал шиг найдвартай — Өдөржин ядрахгүй, халтиргаанаас бүрэн хамгаалагдан...",
     "specs": [
       "Ангилал: Хөл хамгаалах гутал",
       "Брэнд: SAFETY JOGGER",
       "Үлдэгдэл: Бэлэн (10 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -2053,12 +1887,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/d7593590-9dc0-4890-99d9-8bd7e9324a65.webp",
       "https://cdn.zochil.shop/df5931b6-5710-47bc-a7bf-32f2a41b4f70.webp"
     ],
-    "shortDescription": "ELECTA 9824 Цахилгаан Тусгаарлагчтай Гутал Өндөр хүчдэлээс найдвартай хамгаална — Хөнгөн, халтиргаагүй, дээд зэргийн ажлын гутал. Цахилгаан автомашины засвар, батерей үйлдвэрлэл...",
+    "shortDescription": "ELECTA 9824 Цахилгаан Тусгаарлагчтай Гутал Өндөр хүчдэлээс найдвартай хамгаална — Хөнгөн, халтиргаагүй, дээд зэргийн ажлын гутал. Цахилга...",
     "specs": [
       "Ангилал: Хөл хамгаалах гутал",
       "Брэнд: Parade Protection",
       "Үлдэгдэл: Бэлэн (10 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -2080,12 +1914,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/449a9259-f144-4c83-8c03-8f88c108211e.webp",
       "https://cdn.zochil.shop/ff00147c-dc4e-4e94-92da-be8a8bcb2bb0.webp"
     ],
-    "shortDescription": "ELIGHT 1824 — Цахилгааны хамгаалалттай ажлын гутал Аюулгүй байдал, дээд зэргийн тухыг нэг дор. Цахилгаан автомашины засвар, далд шугам сүлжээ болон техникийн үйлчилгээний мэргэж...",
+    "shortDescription": "ELIGHT 1824 — Цахилгааны хамгаалалттай ажлын гутал Аюулгүй байдал, дээд зэргийн тухыг нэг дор. Цахилгаан автомашины засвар, далд шугам сү...",
     "specs": [
       "Ангилал: Хөл хамгаалах гутал",
       "Брэнд: Parade Protection",
       "Үлдэгдэл: Бэлэн (10 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -2107,12 +1941,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/62576069-7875-43eb-b8e3-c869f962323d.png",
       "https://cdn.zochil.shop/3da8474c-901c-4630-83e1-7b38cf37b0b1.png"
     ],
-    "shortDescription": "Хамгийн хөнгөн, хамгийн бат бөх: Аюулгүй байдлыг дээд зэргээр хангах тактикийн гутал. Цэрэг, цагдаа, хамгаалалтын алба болон тусгай үүрэг гүйцэтгэгчдэд зориулсан Safety Jogger T...",
+    "shortDescription": "Хамгийн хөнгөн, хамгийн бат бөх: Аюулгүй байдлыг дээд зэргээр хангах тактикийн гутал. Цэрэг, цагдаа, хамгаалалтын алба болон тусгай үүрэг...",
     "specs": [
       "Ангилал: Хөл хамгаалах гутал",
       "Брэнд: SAFETY JOGGER",
       "Үлдэгдэл: Бэлэн (10 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -2134,12 +1968,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/828b1eb1-217d-4870-889a-5db8d2840cb3.png",
       "https://cdn.zochil.shop/d161db41-882d-4dae-8328-6f84c489bf1a.png"
     ],
-    "shortDescription": "Барилга, уул уурхайн хамгийн хүнд нөхцөлд зориулагдсан Safety Jogger брэндийн CONSTRUBOY EW S3 MID загвар нь тав тух, аюулгүй байдлыг төгс хослуулсан өргөн загвартай, цэвэр арьс...",
+    "shortDescription": "Барилга, уул уурхайн хамгийн хүнд нөхцөлд зориулагдсан Safety Jogger брэндийн CONSTRUBOY EW S3 MID загвар нь тав тух, аюулгүй байдлыг төг...",
     "specs": [
       "Ангилал: Хөл хамгаалах гутал",
       "Брэнд: SAFETY JOGGER",
       "Үлдэгдэл: Бэлэн (10 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -2161,12 +1995,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/512bb687-3799-4256-84ec-cf53ef668b12.png",
       "https://cdn.zochil.shop/63578a5c-0ed8-4d27-b797-053eb0101781.png"
     ],
-    "shortDescription": "Safety Jogger брэндийн Jackman ган хошуутай Челси ажлын гутал нь хөдөлмөр хамгааллын дээд зэргийн аюулгүй байдал, орчин үеийн загварлаг хэв маягийг төгс хослуулсан бөгөөд хүнд н...",
+    "shortDescription": "Safety Jogger брэндийн Jackman ган хошуутай Челси ажлын гутал нь хөдөлмөр хамгааллын дээд зэргийн аюулгүй байдал, орчин үеийн загварлаг х...",
     "specs": [
       "Ангилал: Хөл хамгаалах гутал",
       "Брэнд: SAFETY JOGGER",
       "Үлдэгдэл: Бэлэн (10 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -2188,12 +2022,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/f3a1f9aa-4e3a-4224-9ef6-99a17b51807d.png",
       "https://cdn.zochil.shop/1c10ed7b-0118-4674-94b3-b76e553b225f.png"
     ],
-    "shortDescription": "Safety Jogger бол барилга, автомашин, газрын тос, хийн үйлдвэрлэл зэрэг хүнд нөхцөлтэй салбаруудад зориулсан, хамгаалалт болон тав тухыг дээд зэргээр хангасан үйлдвэрлэлийн боло...",
+    "shortDescription": "Safety Jogger бол барилга, автомашин, газрын тос, хийн үйлдвэрлэл зэрэг хүнд нөхцөлтэй салбаруудад зориулсан, хамгаалалт болон тав тухыг...",
     "specs": [
       "Ангилал: Хөл хамгаалах гутал",
       "Брэнд: SAFETY JOGGER",
       "Үлдэгдэл: Бэлэн (10 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -2215,12 +2049,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/0e20e17e-8913-4082-9476-04da1f293e04.webp",
       "https://cdn.zochil.shop/cf180318-e872-44dd-bd39-6091199b8d8f.webp"
     ],
-    "shortDescription": "Parade Protection брэндийн Rowing загвар нь жижиглэн худалдаа, логистик, үйлдвэрлэл болон засвар үйлчилгээний салбарынханд зориулсан, эрэгтэй эмэгтэй хэн ч өмсөх боломжтой хөнгө...",
+    "shortDescription": "Parade Protection брэндийн Rowing загвар нь жижиглэн худалдаа, логистик, үйлдвэрлэл болон засвар үйлчилгээний салбарынханд зориулсан, эрэ...",
     "specs": [
       "Ангилал: Хөл хамгаалах гутал",
       "Брэнд: Parade Protection",
       "Үлдэгдэл: Бэлэн (10 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -2242,12 +2076,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/4db45410-6d00-481a-92cb-6fac4c90922a.png",
       "https://cdn.zochil.shop/a9a9b4ad-1802-49ea-8d99-0a4bfa3b1434.png"
     ],
-    "shortDescription": "Safety Jogger Mago S3 Mid нь үйлдвэр, уул уурхай, барилгын хүнд нөхцөлд зориулагдсан, металл ороогүй, хөнгөн жинтэй хамгаалалтын гутал юм. Амьсгалдаг савхин гадаргуутай, тосонд...",
+    "shortDescription": "Safety Jogger Mago S3 Mid нь үйлдвэр, уул уурхай, барилгын хүнд нөхцөлд зориулагдсан, металл ороогүй, хөнгөн жинтэй хамгаалалтын гутал юм...",
     "specs": [
       "Ангилал: Хөл хамгаалах гутал",
       "Брэнд: SAFETY JOGGER",
       "Үлдэгдэл: Бэлэн (10 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -2269,12 +2103,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/f800cf7b-9f4f-437f-8c74-e8ba3170557c.jpg",
       "https://cdn.zochil.shop/1a9825eb-335b-4441-853e-71ff6a5bd349.jpg"
     ],
-    "shortDescription": "Parade брэндийн Self (Загвар 9897) нь эрүүл мэнд, хүнс, нийтийн хоолны салбарынханд зориулсан, өмсөхөд эвтэйхэн, хөнгөн, өргөн хэлбэртэй unisex ажлын гутал юм. Цэвэрлэхэд хялбар...",
+    "shortDescription": "Parade брэндийн Self (Загвар 9897) нь эрүүл мэнд, хүнс, нийтийн хоолны салбарынханд зориулсан, өмсөхөд эвтэйхэн, хөнгөн, өргөн хэлбэртэй...",
     "specs": [
       "Ангилал: Хөл хамгаалах гутал",
       "Брэнд: Parade Protection",
       "Үлдэгдэл: Бэлэн (10 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -2296,12 +2130,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/17a13176-370c-4d89-9cde-0404683641bc.webp",
       "https://cdn.zochil.shop/61fcb6ac-a1ec-4202-816e-ce0f35334acc.webp"
     ],
-    "shortDescription": "Parade брэндийн Self (Загвар 9897) нь эрүүл мэнд, хүнс, нийтийн хоолны салбарынханд зориулсан, өмсөхөд эвтэйхэн, хөнгөн, өргөн хэлбэртэй unisex ажлын гутал юм. Цэвэрлэхэд хялбар...",
+    "shortDescription": "Parade брэндийн Self (Загвар 9897) нь эрүүл мэнд, хүнс, нийтийн хоолны салбарынханд зориулсан, өмсөхөд эвтэйхэн, хөнгөн, өргөн хэлбэртэй...",
     "specs": [
       "Ангилал: Хөл хамгаалах гутал",
       "Брэнд: Parade Protection",
       "Үлдэгдэл: Бэлэн (10 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -2323,12 +2157,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/a6f66270-c1e0-45e3-aad6-002c336a349e.png",
       "https://cdn.zochil.shop/1f59840e-8b07-497a-b2f0-466792273644.png"
     ],
-    "shortDescription": "Safety Jogger CALDERA S7S нь уул уурхай, барилгын хүнд нөхцөлд зориулагдсан, усны хамгаалалттай арьсан ажлын гутал юм. Хөнгөн нано-карбон хошуу, металл ороогүй цооролтоос хамгаа...",
+    "shortDescription": "Safety Jogger CALDERA S7S нь уул уурхай, барилгын хүнд нөхцөлд зориулагдсан, усны хамгаалалттай арьсан ажлын гутал юм. Хөнгөн нано-карбон...",
     "specs": [
       "Ангилал: Хөл хамгаалах гутал",
       "Брэнд: SAFETY JOGGER",
       "Үлдэгдэл: Бэлэн (10 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -2350,12 +2184,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/215bc2b3-93ba-41ed-b4ec-4dd9598e5bc8.png",
       "https://cdn.zochil.shop/5fe0ce82-2919-4a2e-bcc2-b998a2aa9f38.png"
     ],
-    "shortDescription": "Safety Jogger MAYON S3S хамгаалалтын гутал нь хүнд нөхцөлд зориулагдсан, өндөр түвшний хамгаалалттай ажлын гутал юм. Үндсэн зориулалт: Барилга, уул уурхай, газрын тос, хийн салб...",
+    "shortDescription": "Safety Jogger MAYON S3S хамгаалалтын гутал нь хүнд нөхцөлд зориулагдсан, өндөр түвшний хамгаалалттай ажлын гутал юм. Үндсэн зориулалт: Ба...",
     "specs": [
       "Ангилал: Хөл хамгаалах гутал",
       "Брэнд: SAFETY JOGGER",
       "Үлдэгдэл: Бэлэн (10 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -2377,12 +2211,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/3a0d37b7-8369-4f94-9810-1682e68cd000.png",
       "https://cdn.zochil.shop/44e603d7-48ab-47c0-8791-d5abc5891552.png"
     ],
-    "shortDescription": "Safety Jogger BESTBOOT2 нь уул уурхай, барилга, химийн үйлдвэрлэл зэрэг хүнд нөхцөлд зориулагдсан, дулаан доторлогоотой, цэвэр арьсан ажлын гутал юм. Биеийн зөв галбирыг дэмжиж,...",
+    "shortDescription": "Safety Jogger BESTBOOT2 нь уул уурхай, барилга, химийн үйлдвэрлэл зэрэг хүнд нөхцөлд зориулагдсан, дулаан доторлогоотой, цэвэр арьсан ажл...",
     "specs": [
       "Ангилал: Хөл хамгаалах гутал",
       "Брэнд: SAFETY JOGGER",
       "Үлдэгдэл: Бэлэн (10 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -2404,12 +2238,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/1e0ae2e2-100d-4ac6-99b8-6d52731760a1.png",
       "https://cdn.zochil.shop/5cdd096a-6113-443b-bf13-7a1a940c8cfb.png"
     ],
-    "shortDescription": "Хүнд даацын, усны хамгаалалттай PVC материалаар хийгдсэн Safety Jogger Hercules S5 FO ажлын гутал нь барилга, уул уурхай, химийн үйлдвэрлэл зэрэг хүнд нөхцөлтэй орчинд зориулагд...",
+    "shortDescription": "Хүнд даацын, усны хамгаалалттай PVC материалаар хийгдсэн Safety Jogger Hercules S5 FO ажлын гутал нь барилга, уул уурхай, химийн үйлдвэрл...",
     "specs": [
       "Ангилал: Хөл хамгаалах гутал",
       "Брэнд: SAFETY JOGGER",
       "Үлдэгдэл: Бэлэн (10 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -2431,12 +2265,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/9c3ff890-51e6-4e34-9b13-abcfba381552.jpg",
       "https://cdn.zochil.shop/f4dd4894-17fc-47a1-8f57-3bc3e70065bb.jpg"
     ],
-    "shortDescription": "EN ISO 20345 S5 SRC аюулгүй байдлын олон улсын сертификаттай, хүнд нөхцөлд зориулсан ажлын усны гутал. Шавар, устай орчинд хөлийг бүрэн хуурай байлгах 100% усны хамгаалалттай. Д...",
+    "shortDescription": "EN ISO 20345 S5 SRC аюулгүй байдлын олон улсын сертификаттай, хүнд нөхцөлд зориулсан ажлын усны гутал. Шавар, устай орчинд хөлийг бүрэн х...",
     "specs": [
       "Ангилал: Хөл хамгаалах гутал",
       "Брэнд: STANLEY",
       "Үлдэгдэл: Бэлэн (10 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -2454,12 +2288,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/7e6620d0-88a6-45ea-954d-7c51797078c2.jpg",
       "https://cdn.zochil.shop/45effaf1-128b-4188-8448-539dbb54e3ef.jpg"
     ],
-    "shortDescription": "Stanley ST6500 PLUS нь хүнд үйлдвэрлэл, уул уурхай, барилга, зам тээвэр болон хөдөө аж ахуйн салбарын хамгийн хүнд, эрсдэлтэй орчинд ажиллагсдад зориулан тусгайлан бүтээгдсэн, м...",
+    "shortDescription": "Stanley ST6500 PLUS нь хүнд үйлдвэрлэл, уул уурхай, барилга, зам тээвэр болон хөдөө аж ахуйн салбарын хамгийн хүнд, эрсдэлтэй орчинд ажил...",
     "specs": [
       "Ангилал: Хөл хамгаалах гутал",
       "Брэнд: STANLEY",
       "Үлдэгдэл: Бэлэн (10 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -2476,12 +2310,12 @@ export const PRODUCTS: Product[] = [
     "galleryUrls": [
       "https://cdn.zochil.shop/ecd7949c-e3a5-4c4a-b3c9-c52b1c097cc3.webp"
     ],
-    "shortDescription": "Бүтээгдэхүүний нэр: Browguard (Толгойн бэхэлгээ / Нүүрэвчний суурь) Стандартууд: EN ISO 16321, ANSI Z87.1, AS/NZS1337.1, Z94.3 Материал: Цохилтын өндөр тэсвэртэй ABS пластик (Hi...",
+    "shortDescription": "Бүтээгдэхүүний нэр: Browguard (Толгойн бэхэлгээ / Нүүрэвчний суурь) Стандартууд: EN ISO 16321, ANSI Z87.1, AS/NZS1337.1, Z94.3 Материал:...",
     "specs": [
       "Ангилал: Нүүр хамгаалах хэрэгсэл",
       "Брэнд: Blue Eagle",
       "Үлдэгдэл: Бэлэн (10 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -2501,12 +2335,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/61549265-a06d-4a6f-8a6b-1ae928ce0495.webp",
       "https://cdn.zochil.shop/b22cd6ff-d96c-489c-817e-1abeca81941e.webp"
     ],
-    "shortDescription": "Бүтээгдэхүүний нэр: Browguard (Толгойн бэхэлгээ / Нүүрэвчний суурь) Стандартууд: EN ISO 16321, ANSI Z87.1, AS/NZS1337.1, Z94.3 Материал: Цохилтын өндөр тэсвэртэй ABS пластик (Hi...",
+    "shortDescription": "Бүтээгдэхүүний нэр: Browguard (Толгойн бэхэлгээ / Нүүрэвчний суурь) Стандартууд: EN ISO 16321, ANSI Z87.1, AS/NZS1337.1, Z94.3 Материал:...",
     "specs": [
       "Ангилал: Нүүр хамгаалах хэрэгсэл",
       "Брэнд: Blue Eagle",
       "Үлдэгдэл: Бэлэн (10 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -2524,12 +2358,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/526d3c31-5fbe-4bc0-9139-f9371c1e421e.webp",
       "https://cdn.zochil.shop/120148c6-3fdc-4af6-baf8-c92f65f6532c.webp"
     ],
-    "shortDescription": "Бүтээгдэхүүний нэр: FC48T Face Shield Visor (Нүүрний хамгаалалт / Нүүрэвч) Стандартууд: EN ISO 16321, ANSI Z87.1, AS/NZS1337.1, Z94.3 Зузаан: 1.5 мм Хэмжээ: 8″ x 15½” (20 см x 3...",
+    "shortDescription": "Бүтээгдэхүүний нэр: FC48T Face Shield Visor (Нүүрний хамгаалалт / Нүүрэвч) Стандартууд: EN ISO 16321, ANSI Z87.1, AS/NZS1337.1, Z94.3 Зуз...",
     "specs": [
       "Ангилал: Нүүр хамгаалах хэрэгсэл",
       "Брэнд: Blue Eagle",
       "Үлдэгдэл: Бэлэн (10 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -2547,12 +2381,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/0bbf4f99-e2b7-4840-9a32-c7500d19dd9c.webp",
       "https://cdn.zochil.shop/752d6e4e-af80-45dd-8e4b-20b274c66380.webp"
     ],
-    "shortDescription": "Бүтээгдэхүүний нэр: FC48AF Нүүрний хамгаалалт (Нүүрэвч) Стандартууд: EN166, ANSI Z87.1 Зузаан: 1.0 мм Хэмжээ: 8″ x 15½” (20 см x 39 см) Материал: Целлюлоз ацетат (Cellulose Acet...",
+    "shortDescription": "Бүтээгдэхүүний нэр: FC48AF Нүүрний хамгаалалт (Нүүрэвч) Стандартууд: EN166, ANSI Z87.1 Зузаан: 1.0 мм Хэмжээ: 8″ x 15½” (20 см x 39 см) М...",
     "specs": [
       "Ангилал: Нүүр хамгаалах хэрэгсэл",
       "Брэнд: Blue Eagle",
       "Үлдэгдэл: Бэлэн (10 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -2570,12 +2404,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/face028b-eef1-4453-8e09-57fd8894efb9.webp",
       "https://cdn.zochil.shop/ad4b53e1-d61b-4965-bee0-129b75eedcce.webp"
     ],
-    "shortDescription": "FC45 Нүүрний хамгаалалт (Visor) – Бүтээгдэхүүний мэдээлэл Бүтээгдэхүүний нэр (Product Name): FC45 Нүүрний хамгаалалтын халхавч / маск (FC45 Face Shield Visor) Стандартууд (Stand...",
+    "shortDescription": "FC45 Нүүрний хамгаалалт (Visor) – Бүтээгдэхүүний мэдээлэл Бүтээгдэхүүний нэр (Product Name): FC45 Нүүрний хамгаалалтын халхавч / маск (FC...",
     "specs": [
       "Ангилал: Нүүр хамгаалах хэрэгсэл",
       "Брэнд: Blue Eagle",
       "Үлдэгдэл: Бэлэн (10 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -2595,12 +2429,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/fc90960e-8ab4-41ef-9720-ea72872f80cf.png",
       "https://cdn.zochil.shop/12cc51af-813e-4e19-aae4-a7b3ab5ee312.png"
     ],
-    "shortDescription": "Arc Flash цахилгаан нумнаас хамгаалалтын нүүрний бамбай Бүтээгдэхүүний нэр: FCA8 Arc Flash Face Shield (цахилгаан нумын дэлбэрэлтээс хамгаалах нүүрний бамбай) Стандартууд: ANSI...",
+    "shortDescription": "Arc Flash цахилгаан нумнаас хамгаалалтын нүүрний бамбай Бүтээгдэхүүний нэр: FCA8 Arc Flash Face Shield (цахилгаан нумын дэлбэрэлтээс хамг...",
     "specs": [
       "Ангилал: Нүүр хамгаалах хэрэгсэл",
       "Брэнд: Blue Eagle",
       "Үлдэгдэл: Бэлэн (1 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -2618,12 +2452,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/ef7a241b-443f-4b17-802d-f951cfec33b1.png",
       "https://cdn.zochil.shop/b7216f9a-3e19-4f1f-9793-4ce1ee4d3ece.png"
     ],
-    "shortDescription": "QUARTZ I Хамгаалалтын Дуулга: Delta Plus брэндийн QUARTZ I нь үйлдвэрлэл, барилга угсралт, зам тээвэр, хөдөө аж ахуйн салбарын мэргэжилтнүүдэд зориулсан, толгойн хэсгийг найдвар...",
+    "shortDescription": "QUARTZ I Хамгаалалтын Дуулга: Delta Plus брэндийн QUARTZ I нь үйлдвэрлэл, барилга угсралт, зам тээвэр, хөдөө аж ахуйн салбарын мэргэжилтн...",
     "specs": [
       "Ангилал: Толгойн хамгаалах хэрэгсэл",
       "Брэнд: Delta Plus",
       "Үлдэгдэл: Бэлэн (10 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -2640,12 +2474,12 @@ export const PRODUCTS: Product[] = [
     "galleryUrls": [
       "https://cdn.zochil.shop/d94445a1-4c31-4399-96ef-e5a5bb9aba75.jpg"
     ],
-    "shortDescription": "MSA V-Gard® Гэрлийн суурьтай хамгаалалтын каск (Улбар шар)MSA V-Gard® хамгаалалтын каск нь үйлдвэрлэл, уул уурхайн хүнд нөхцөлд дээрээс унах цохилтоос найдвартай хамгаална. Цохи...",
+    "shortDescription": "MSA V-Gard® Гэрлийн суурьтай хамгаалалтын каск (Улбар шар)MSA V-Gard® хамгаалалтын каск нь үйлдвэрлэл, уул уурхайн хүнд нөхцөлд дээрээс у...",
     "specs": [
       "Ангилал: Толгойн хамгаалах хэрэгсэл",
       "Брэнд: SAFETY MALL",
       "Үлдэгдэл: Бэлэн (10 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -2667,12 +2501,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/0892f7bd-485e-49e3-a926-9b7912a5d3a5.jpg",
       "https://cdn.zochil.shop/1f369ea4-a6a7-489f-a118-2c759d9d113c.jpg"
     ],
-    "shortDescription": "Stanley Агааржуулалттай Хамгаалалтын МалгайБарилга болон үйлдвэрлэлийн орчинд зориулагдсан Stanley хамгаалалтын малгай нь толгойг найдвартай хамгаална. Дээд хэсэгтээ агааржуулал...",
+    "shortDescription": "Stanley Агааржуулалттай Хамгаалалтын МалгайБарилга болон үйлдвэрлэлийн орчинд зориулагдсан Stanley хамгаалалтын малгай нь толгойг найдвар...",
     "specs": [
       "Ангилал: Толгойн хамгаалах хэрэгсэл",
       "Брэнд: STANLEY",
       "Үлдэгдэл: Бэлэн (10 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -2694,12 +2528,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/a05be293-37af-4b3e-97c2-65fb483220fd.png",
       "https://cdn.zochil.shop/7715b195-6787-4912-8462-507f763e4c6c.png"
     ],
-    "shortDescription": "Эдэлгээ даах, хөнгөн бөгөөд тухтай хамгаалалтын гутал. Yukonstar бол хөнгөн, загварлаг бөгөөд хөлд хамгийн тухтай байхаар бүтээгдсэн хамгаалалтын гутал юм. Агаар нэвтрүүлдэг мат...",
+    "shortDescription": "Эдэлгээ даах, хөнгөн бөгөөд тухтай хамгаалалтын гутал. Yukonstar бол хөнгөн, загварлаг бөгөөд хөлд хамгийн тухтай байхаар бүтээгдсэн хамг...",
     "specs": [
       "Ангилал: Хөл хамгаалах гутал",
       "Брэнд: SAFETY JOGGER",
       "Үлдэгдэл: Бэлэн (20 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -2716,12 +2550,12 @@ export const PRODUCTS: Product[] = [
     "galleryUrls": [
       "https://cdn.zochil.shop/38a9eb68-47e2-4481-ab3f-36df02461b6a.jpg"
     ],
-    "shortDescription": "Stanley Агааржуулалттай Хамгаалалтын МалгайБарилга болон үйлдвэрлэлийн орчинд зориулагдсан Stanley хамгаалалтын малгай нь толгойг найдвартай хамгаална. Дээд хэсэгтээ агааржуулал...",
+    "shortDescription": "Stanley Агааржуулалттай Хамгаалалтын МалгайБарилга болон үйлдвэрлэлийн орчинд зориулагдсан Stanley хамгаалалтын малгай нь толгойг найдвар...",
     "specs": [
       "Ангилал: Толгойн хамгаалах хэрэгсэл",
       "Брэнд: STANLEY",
       "Үлдэгдэл: Бэлэн (10 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -2738,12 +2572,12 @@ export const PRODUCTS: Product[] = [
     "galleryUrls": [
       "https://cdn.zochil.shop/fef1c6f1-a9a7-4f88-9155-fd39064dfd74.webp"
     ],
-    "shortDescription": "Safety Jogger брэндийн Ajusco агааржуулалттай хамгаалалтын малгай нь барилга, үйлдвэрийн салбарт зориулагдсан бат бөх малгай юм. Цохилтод тэсвэртэй их бие, агааржуулалтын суваг,...",
+    "shortDescription": "Safety Jogger брэндийн Ajusco агааржуулалттай хамгаалалтын малгай нь барилга, үйлдвэрийн салбарт зориулагдсан бат бөх малгай юм. Цохилтод...",
     "specs": [
       "Ангилал: Толгойн хамгаалах хэрэгсэл",
       "Брэнд: SAFETY JOGGER",
       "Үлдэгдэл: Бэлэн (5 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -2760,12 +2594,12 @@ export const PRODUCTS: Product[] = [
     "galleryUrls": [
       "https://cdn.zochil.shop/12682ef8-c063-4e1c-b421-09bed6483887.jpg"
     ],
-    "shortDescription": "Stanley ST7103 Бүтэн Биеийн Хамгаалалтын Бүс Өндрийн ажлын аюулгүй байдлыг хангах зориулалттай Stanley ST7103 бүтэн биеийн хамгаалалтын бүс нь GB6095-2021 стандартын шаардлагыг...",
+    "shortDescription": "Stanley ST7103 Бүтэн Биеийн Хамгаалалтын Бүс Өндрийн ажлын аюулгүй байдлыг хангах зориулалттай Stanley ST7103 бүтэн биеийн хамгаалалтын б...",
     "specs": [
       "Ангилал: Өндрөөс хамгаалах хэрэгсэл",
       "Брэнд: STANLEY",
       "Үлдэгдэл: Бэлэн (10 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -2787,34 +2621,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/70d39fd6-efc3-4086-93ed-aa76f75ab13f.jpg",
       "https://cdn.zochil.shop/d78d3811-35b3-4d25-b580-e7e20108be98.jpg"
     ],
-    "shortDescription": "Stanley 1120 Агааржуулалттай Хамгаалалтын КаскStanley 1120 үйлдвэрлэлийн хамгаалалтын цувралын стандартын дагуу хийгдсэн, өндөр үзэгдэх орчинтой шар өнгийн хамгаалалтын каск. Ба...",
+    "shortDescription": "Stanley 1120 Агааржуулалттай Хамгаалалтын КаскStanley 1120 үйлдвэрлэлийн хамгаалалтын цувралын стандартын дагуу хийгдсэн, өндөр үзэгдэх о...",
     "specs": [
       "Ангилал: Толгойн хамгаалах хэрэгсэл",
       "Брэнд: STANLEY",
       "Үлдэгдэл: Бэлэн (10 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
-    ]
-  },
-  {
-    "id": "sm-904494",
-    "sku": "1313",
-    "name": "Касканд суурилуулдаг чихэвч",
-    "brand": "SAFETY JOGGER",
-    "series": "Сонсгол хамгаалах хэрэгсэл",
-    "categoryId": "head-eye-face",
-    "priceMnt": 41500,
-    "badge": "Сонсгол",
-    "featured": false,
-    "imageUrl": "https://cdn.zochil.shop/0f9032c2-d34e-4bdd-9023-2fe352d507c0.webp",
-    "galleryUrls": [
-      "https://cdn.zochil.shop/0f9032c2-d34e-4bdd-9023-2fe352d507c0.webp"
-    ],
-    "shortDescription": "ETOSHA II DETACHABLE (салдаг) чихэвч нь ажлын байрны олон төрлийн нөхцөлд үүсдэг дунд зэргийн түвшний үйлдвэрлэлийн дуу чимээнээс сонсголыг үр дүнтэй хамгаална. AJUSCO CHINSTRAP...",
-    "specs": [
-      "Ангилал: Сонсгол хамгаалах хэрэгсэл",
-      "Брэнд: SAFETY JOGGER",
-      "Захиалгаар нийлүүлнэ",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -2833,12 +2645,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/b3d6521d-34c5-4743-912e-3fff0217b409.webp",
       "https://cdn.zochil.shop/0659c1f0-e48f-445d-a08f-475d903e84b7.webp"
     ],
-    "shortDescription": "AJUSCO CHINSTRAP аюулгүйн хамгаалалтын дуулга (каск) нь хөнгөн бөгөөд өндөр бат бөх хамгаалалтыг санал болгож байна. Энэхүү дуулга нь агааржуулалтын системтэй ABS гадна бүрхүүл,...",
+    "shortDescription": "AJUSCO CHINSTRAP аюулгүйн хамгаалалтын дуулга (каск) нь хөнгөн бөгөөд өндөр бат бөх хамгаалалтыг санал болгож байна. Энэхүү дуулга нь ага...",
     "specs": [
       "Ангилал: Толгойн хамгаалах хэрэгсэл",
       "Брэнд: SAFETY JOGGER",
       "Үлдэгдэл: Бэлэн (20 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -2855,12 +2667,12 @@ export const PRODUCTS: Product[] = [
     "galleryUrls": [
       "https://cdn.zochil.shop/81ccf1f0-c15c-4759-86d9-906d536d8391.webp"
     ],
-    "shortDescription": "Хэмжээгээ тохируулдаг, торон материалтай аюулгүйн цацруулагч хантааз болон бүс | Замын хөдөлгөөний аюулгүй байдлын цацруулагчтай хантааз Түлхүүр үгсийн задаргаа (Таг хийхэд зори...",
+    "shortDescription": "Хэмжээгээ тохируулдаг, торон материалтай аюулгүйн цацруулагч хантааз болон бүс | Замын хөдөлгөөний аюулгүй байдлын цацруулагчтай хантааз...",
     "specs": [
       "Ангилал: Хамгаалах хэрэгсэл",
       "Брэнд: SAFETY MALL",
       "Үлдэгдэл: Бэлэн (20 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -2877,12 +2689,12 @@ export const PRODUCTS: Product[] = [
     "galleryUrls": [
       "https://cdn.zochil.shop/cd87adec-d79c-45e0-90bd-e4874f3fd060.jpg"
     ],
-    "shortDescription": "Stanley ST23003 Органик уур/Хүчлийн хийн шүүлтүүр (2 ширхэгтэй) Энэхүү Stanley брэндийн 2 ширхэгтэй солигддог шүүлтүүрээр уушгиа хамгаалаарай. Хортой органик уур болон хүчлийн х...",
+    "shortDescription": "Stanley ST23003 Органик уур/Хүчлийн хийн шүүлтүүр (2 ширхэгтэй) Энэхүү Stanley брэндийн 2 ширхэгтэй солигддог шүүлтүүрээр уушгиа хамгаала...",
     "specs": [
       "Ангилал: Амьсгал хамгаалах хэрэгсэл",
       "Брэнд: STANLEY",
       "Үлдэгдэл: Бэлэн (20 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -2904,12 +2716,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/e9ff86ac-d08b-4068-9073-dda6cf3667b0.jpg",
       "https://cdn.zochil.shop/a45d3a19-706e-4ee4-af9c-1e834282f5ad.jpg"
     ],
-    "shortDescription": "Stanley ST2210 Дахин ашиглагдах хагас маскStanley ST2210 хагас маск нь химийн хорт хий, уур сая, нарийн ширхэгт тоосжилтоос амьсгалын замыг найдвартай хамгаална. Олон удаа угааж...",
+    "shortDescription": "Stanley ST2210 Дахин ашиглагдах хагас маскStanley ST2210 хагас маск нь химийн хорт хий, уур сая, нарийн ширхэгт тоосжилтоос амьсгалын зам...",
     "specs": [
       "Ангилал: Амьсгал хамгаалах хэрэгсэл",
       "Брэнд: STANLEY",
       "Үлдэгдэл: Бэлэн (10 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -2926,12 +2738,12 @@ export const PRODUCTS: Product[] = [
     "galleryUrls": [
       "https://cdn.zochil.shop/ea808c1a-323d-4cfc-9e6f-5ab043c724dd.jpg"
     ],
-    "shortDescription": "Амны хэсэгтээ агаар нэвтрүүлдэг торон, мотоциклын балаклава маск | Эрэлт ихтэй, хямд үнэтэй | Эрэгтэй, эмэгтэй өдөр тутам болон спортод зориулсан захиалгат маск Түлхүүр үгсийн з...",
+    "shortDescription": "Амны хэсэгтээ агаар нэвтрүүлдэг торон, мотоциклын балаклава маск | Эрэлт ихтэй, хямд үнэтэй | Эрэгтэй, эмэгтэй өдөр тутам болон спортод з...",
     "specs": [
       "Ангилал: Толгойн хамгаалах хэрэгсэл",
       "Брэнд: SAFETY MALL",
       "Үлдэгдэл: Бэлэн (20 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -2949,12 +2761,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/dbeac49c-1009-497f-aee9-7f058f287e64.jpg",
       "https://cdn.zochil.shop/556f17bd-f505-427e-bc2b-a7edfd3ed753.jpg"
     ],
-    "shortDescription": "Зүсэлтэд тэсвэртэй ажлын хамгаалалтын бээлий | Цохилт болон зүсэлтээс хамгаалсан, мэдрэгчтэй дэлгэц дэмждэг | Усан доорх загасчлал, серфинг болон хавч барихад зориулагдсан механ...",
+    "shortDescription": "Зүсэлтэд тэсвэртэй ажлын хамгаалалтын бээлий | Цохилт болон зүсэлтээс хамгаалсан, мэдрэгчтэй дэлгэц дэмждэг | Усан доорх загасчлал, серфи...",
     "specs": [
       "Ангилал: Гар хамгаалах хэрэгсэл",
       "Брэнд: SAFETY MALL",
       "Үлдэгдэл: Бэлэн (20 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -2975,12 +2787,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/e5415a6f-8f1b-4bfc-a612-df203e46e639.jpg",
       "https://cdn.zochil.shop/de9e9259-5201-4bd1-a727-167500c1a66b.jpg"
     ],
-    "shortDescription": "Stanley ST1820 Хамгаалалтын Шил (10 ширхэгтэй)Ажлын талбар болон засвар үйлчилгээний явцад нүдээ найдвартай хамгаалаарай. Stanley ST1820 загварын хамгаалалтын шил нь цохилтод тэ...",
+    "shortDescription": "Stanley ST1820 Хамгаалалтын Шил (10 ширхэгтэй)Ажлын талбар болон засвар үйлчилгээний явцад нүдээ найдвартай хамгаалаарай. Stanley ST1820...",
     "specs": [
       "Ангилал: Нүд хамгаалах хэрэгсэл",
       "Брэнд: STANLEY",
       "Үлдэгдэл: Бэлэн (20 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -2997,12 +2809,12 @@ export const PRODUCTS: Product[] = [
     "galleryUrls": [
       "https://cdn.zochil.shop/88a99ad7-dc4a-46a4-93f9-07293ecdefc0.webp"
     ],
-    "shortDescription": "Safety Jogger брэндийн оёдолгүй CONSTRUCTO бээлий нь ерөнхий зориулалтын хэрэглээнд бүтээгдсэн. Хөвөн болон полиэстер холимог суурьтай бөгөөд алганы хэсэгтээ ногоон өнгийн латек...",
+    "shortDescription": "Safety Jogger брэндийн оёдолгүй CONSTRUCTO бээлий нь ерөнхий зориулалтын хэрэглээнд бүтээгдсэн. Хөвөн болон полиэстер холимог суурьтай бө...",
     "specs": [
       "Ангилал: Гар хамгаалах хэрэгсэл",
       "Брэнд: SAFETY JOGGER",
       "Үлдэгдэл: Бэлэн (20 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -3021,12 +2833,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/b3473198-97f8-408d-8582-29c5826f4259.jpg",
       "https://cdn.zochil.shop/2a5af38d-2b76-4e40-a098-f6d138ef3ff2.jpg"
     ],
-    "shortDescription": "31 SNR: Сонсгол хамгаалах зориулалттай 31 децибелийн дохио-шуугианы харьцаагаар баталгаажсан. Тохируулж болно: Өөр өөр хэмжээтэй толгойд тохируулан босоо чиглэлд тохируулж болох...",
+    "shortDescription": "31 SNR: Сонсгол хамгаалах зориулалттай 31 децибелийн дохио-шуугианы харьцаагаар баталгаажсан. Тохируулж болно: Өөр өөр хэмжээтэй толгойд...",
     "specs": [
       "Ангилал: Сонсгол хамгаалах хэрэгсэл",
       "Брэнд: STANLEY",
       "Үлдэгдэл: Бэлэн (10 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -3043,12 +2855,12 @@ export const PRODUCTS: Product[] = [
     "galleryUrls": [
       "https://cdn.zochil.shop/8fd02324-2e4f-4cc2-89f6-723438974e55.jpg"
     ],
-    "shortDescription": "HPPE (Өндөр бат бөх полиэтилен) утас Алга болон хурууны хэсгээрээ PU (полиуретан) бүрхүүлтэй. Хөвөн даавуун суурьтай, агаар сайн нэвтрүүлдэг ар тал.",
+    "shortDescription": "HPPE (Өндөр бат бөх полиэтилен) утас Алга болон хурууны хэсгээрээ PU (полиуретан) бүрхүүлтэй. Хөвөн даавуун суурьтай, агаар сайн нэвтрүүл...",
     "specs": [
       "Ангилал: Гар хамгаалах хэрэгсэл",
       "Брэнд: SAFETY JOGGER",
       "Үлдэгдэл: Бэлэн (20 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -3067,12 +2879,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/1f733f5d-ede6-44cb-8afa-16bff235155a.jpg",
       "https://cdn.zochil.shop/984995a9-cf93-41a4-a1f6-1cfac74ee14e.jpg"
     ],
-    "shortDescription": "Stanley ST1610 аюулгүйн чихэвч нь голчлон өндөр дуу чимээтэй үйлдвэрлэлийн орчин, барилгын талбай болон техникийн үзүүлэлтүүдэд зориулагдсан өндөр хүчин чадалтай идэвхгүй сонсго...",
+    "shortDescription": "Stanley ST1610 аюулгүйн чихэвч нь голчлон өндөр дуу чимээтэй үйлдвэрлэлийн орчин, барилгын талбай болон техникийн үзүүлэлтүүдэд зориулагд...",
     "specs": [
       "Ангилал: Сонсгол хамгаалах хэрэгсэл",
       "Брэнд: STANLEY",
       "Үлдэгдэл: Бэлэн (10 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -3092,12 +2904,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/61c9f025-9666-4d01-a5a0-682afe747196.jpg",
       "https://cdn.zochil.shop/d9935160-30e9-480b-ac19-c573558159d7.jpg"
     ],
-    "shortDescription": "Шар өнгийн жижиглэнгийн хайрцагтай Stanley дуулгатай чихэвч (ST1640 загвар). Чихэвч нь сонсголын хамгаалалтын 30 дБ SNR (Дохио-шуугианы харьцаа)-тай. Эдгээрийг үйлдвэрлэлийн бол...",
+    "shortDescription": "Шар өнгийн жижиглэнгийн хайрцагтай Stanley дуулгатай чихэвч (ST1640 загвар). Чихэвч нь сонсголын хамгаалалтын 30 дБ SNR (Дохио-шуугианы х...",
     "specs": [
       "Ангилал: Сонсгол хамгаалах хэрэгсэл",
       "Брэнд: STANLEY",
       "Үлдэгдэл: Бэлэн (10 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -3116,12 +2928,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/00994cca-21c3-4b5e-985b-369ce93a260f.jpg",
       "https://cdn.zochil.shop/c6baf1db-cd17-403a-82a6-a930a4dee744.jpg"
     ],
-    "shortDescription": "Minor customization: Бага зэргийн өөрчлөлт (Бэлэн загвар дээр лого тавих, өнгө солих зэрэг жижиг өөрчлөлт оруулах) Drawing-based customization: Зургийн дагуух захиалга (Харилцаг...",
+    "shortDescription": "Minor customization: Бага зэргийн өөрчлөлт (Бэлэн загвар дээр лого тавих, өнгө солих зэрэг жижиг өөрчлөлт оруулах) Drawing-based customiz...",
     "specs": [
       "Ангилал: Хамгаалах хэрэгсэл",
       "Брэнд: SAFETY MALL",
       "Үлдэгдэл: Бэлэн (20 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -3139,12 +2951,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/70197f97-40a2-4002-bd86-74ba5f2667aa.jpg",
       "https://cdn.zochil.shop/69dd50ab-37d1-4226-8b4f-ea439ef8edfc.jpg"
     ],
-    "shortDescription": "Энэхүү Stanley брэндийн (загвар: ST22117) солигддог шүүлтүүр нь KN95 (GB 2626-2019) стандартын дагуу агаарт байгаа тоос шороо, цавуулаг болон хоргүй нарийн ширхэгт бөөмсийг 95%-...",
+    "shortDescription": "Энэхүү Stanley брэндийн (загвар: ST22117) солигддог шүүлтүүр нь KN95 (GB 2626-2019) стандартын дагуу агаарт байгаа тоос шороо, цавуулаг б...",
     "specs": [
       "Ангилал: Амьсгал хамгаалах хэрэгсэл",
       "Брэнд: STANLEY",
       "Үлдэгдэл: Бэлэн (20 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -3164,12 +2976,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/a4fd1168-e9a5-40d7-975c-053ff2e3ed42.jpg",
       "https://cdn.zochil.shop/468a52c6-d9c7-401d-b281-900076de34e1.jpg"
     ],
-    "shortDescription": "Шүүлтүүртэй STANLEY ST2105 тоосны маск нь барилга, засвар үйлчилгээ, мод боловсруулах болон ахуйн ажлын явцад үүсэх тоос шороо, жижиг хэсгүүдээс амьсгалын замыг найдвартай хамга...",
+    "shortDescription": "Шүүлтүүртэй STANLEY ST2105 тоосны маск нь барилга, засвар үйлчилгээ, мод боловсруулах болон ахуйн ажлын явцад үүсэх тоос шороо, жижиг хэс...",
     "specs": [
       "Ангилал: Амьсгал хамгаалах хэрэгсэл",
       "Брэнд: STANLEY",
       "Үлдэгдэл: Бэлэн (20 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -3187,12 +2999,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/e494978b-59a3-42fe-8be2-ed3dd33ef8e0.png",
       "https://cdn.zochil.shop/ef971be1-b0a6-4ef7-b295-df1fa7faa421.png"
     ],
-    "shortDescription": "3M™ Foam Earplugs 1110 нь зөөлөн, харшил үүсгэдэггүй хөөсөн материалаар хийгдсэн, чихний сувгийн хэлбэрт хялбархан зохицдог нэг удаагийн утастай чихний бөглөө бөгөөд утасны тусл...",
+    "shortDescription": "3M™ Foam Earplugs 1110 нь зөөлөн, харшил үүсгэдэггүй хөөсөн материалаар хийгдсэн, чихний сувгийн хэлбэрт хялбархан зохицдог нэг удаагийн...",
     "specs": [
       "Ангилал: Сонсгол хамгаалах хэрэгсэл",
       "Брэнд: 3M",
       "Үлдэгдэл: Бэлэн (20 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -3214,7 +3026,7 @@ export const PRODUCTS: Product[] = [
       "Ангилал: Гар хамгаалах хэрэгсэл",
       "Брэнд: Delta Plus",
       "Үлдэгдэл: Бэлэн (10 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -3231,12 +3043,12 @@ export const PRODUCTS: Product[] = [
     "galleryUrls": [
       "https://cdn.zochil.shop/5d5c3e96-b6ee-4631-a95b-6b5d459620f1.webp"
     ],
-    "shortDescription": "Safety Jogger Arusha уян утастай нэг удаагийн чихний бөөгнөрүүлэгч нь барилга, үйлдвэрлэл, авто засвар зэрэг өндөр шуугиантай орчинд сонсгол хамгаалах зориулалттай, удаан хэлбэр...",
+    "shortDescription": "Safety Jogger Arusha уян утастай нэг удаагийн чихний бөөгнөрүүлэгч нь барилга, үйлдвэрлэл, авто засвар зэрэг өндөр шуугиантай орчинд сонс...",
     "specs": [
       "Ангилал: Сонсгол хамгаалах хэрэгсэл",
       "Брэнд: SAFETY JOGGER",
       "Үлдэгдэл: Бэлэн (200 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -3254,12 +3066,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/5e33d813-b6b7-449e-9f38-91c04c4de7f9.webp",
       "https://cdn.zochil.shop/89a9d330-70e6-480d-aac8-2aa0ca385f1f.webp"
     ],
-    "shortDescription": "Safety Jogger Arusha нэг удаагийн чихний бөөгнөрүүлэгч нь барилга, үйлдвэрлэл, авто засвар зэрэг өндөр шуугиантай орчинд сонсгол хамгаалах зориулалттай, удаан хэлбэрт ордог поли...",
+    "shortDescription": "Safety Jogger Arusha нэг удаагийн чихний бөөгнөрүүлэгч нь барилга, үйлдвэрлэл, авто засвар зэрэг өндөр шуугиантай орчинд сонсгол хамгаала...",
     "specs": [
       "Ангилал: Сонсгол хамгаалах хэрэгсэл",
       "Брэнд: SAFETY JOGGER",
       "Үлдэгдэл: Бэлэн (200 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -3276,12 +3088,12 @@ export const PRODUCTS: Product[] = [
     "galleryUrls": [
       "https://cdn.zochil.shop/1ec08fcd-4699-46e5-b3d4-63d02f15fbbd.png"
     ],
-    "shortDescription": "Chemical Industry: Химийн аж үйлдвэр / Химийн үйлдвэрлэл Automotive: Автомашины салбар / Авто засвар, үйлчилгээ Petrochemical: Нефть химийн салбар",
+    "shortDescription": "Chemical Industry: Химийн аж үйлдвэр / Химийн үйлдвэрлэл Automotive: Автомашины салбар / Авто засвар, үйлчилгээ Petrochemical: Нефть хими...",
     "specs": [
       "Ангилал: Өндрөөс хамгаалах хэрэгсэл",
       "Брэнд: Delta Plus",
       "Үлдэгдэл: Бэлэн (10 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -3298,12 +3110,12 @@ export const PRODUCTS: Product[] = [
     "galleryUrls": [
       "https://cdn.zochil.shop/0e3a4fef-7918-4c71-998e-332689149b9e.png"
     ],
-    "shortDescription": "Agriculture: Хөдөө аж ахуй Public Works: Нийтийн аж ахуй / Дэд бүтцийн ажил Building: Барилга / Барилга угсралт Finishing Works/Craftsmanship: Засал чимэглэлийн ажил / Нарийн ур...",
+    "shortDescription": "Agriculture: Хөдөө аж ахуй Public Works: Нийтийн аж ахуй / Дэд бүтцийн ажил Building: Барилга / Барилга угсралт Finishing Works/Craftsman...",
     "specs": [
       "Ангилал: Амьсгал хамгаалах хэрэгсэл",
       "Брэнд: Delta Plus",
       "Үлдэгдэл: Бэлэн (20 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -3320,12 +3132,12 @@ export const PRODUCTS: Product[] = [
     "galleryUrls": [
       "https://cdn.zochil.shop/f06dd7f1-9004-4e51-af96-846bef8f9f97.png"
     ],
-    "shortDescription": "Agriculture: Хөдөө аж ахуй Public Works: Нийтийн аж ахуй / Дэд бүтцийн ажил Building: Барилга / Барилга угсралт Light Industry: Хөнгөн үйлдвэр / Хөнгөн үйлдвэрлэл Maintenance: З...",
+    "shortDescription": "Agriculture: Хөдөө аж ахуй Public Works: Нийтийн аж ахуй / Дэд бүтцийн ажил Building: Барилга / Барилга угсралт Light Industry: Хөнгөн үй...",
     "specs": [
       "Ангилал: Амьсгал хамгаалах хэрэгсэл",
       "Брэнд: Delta Plus",
       "Үлдэгдэл: Бэлэн (20 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -3342,12 +3154,12 @@ export const PRODUCTS: Product[] = [
     "galleryUrls": [
       "https://cdn.zochil.shop/af4c5d98-3e29-4b9a-9a80-50e25eae7a9b.png"
     ],
-    "shortDescription": "Public Works: Нийтийн аж ахуй / Дэд бүтцийн ажил Building: Барилга угсралт / Барилга Finishing Works/Craftsmanship: Засал чимэглэлийн ажил / Гар урлал (Ур ухаан шаардсан ажил) F...",
+    "shortDescription": "Public Works: Нийтийн аж ахуй / Дэд бүтцийн ажил Building: Барилга угсралт / Барилга Finishing Works/Craftsmanship: Засал чимэглэлийн ажи...",
     "specs": [
       "Ангилал: Нүд хамгаалах хэрэгсэл",
       "Брэнд: Delta Plus",
       "Үлдэгдэл: Бэлэн (20 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -3365,12 +3177,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/45e212b5-e5da-4ee6-adda-386eb4fb3663.png",
       "https://cdn.zochil.shop/f76c05d1-d756-4022-bf71-9c0aa818c801.png"
     ],
-    "shortDescription": "Гурван давхар хөөсөн зөөлөвч: Барилгын ажлын үед дээд зэргийн тав тухыг хангаж, доргилтыг маш сайн шингээнэ. Өндөр бат бөх гадна бүрхүүл: Ажлын хүнд нөхцөлд элэгдэж гэмтэхээс на...",
+    "shortDescription": "Гурван давхар хөөсөн зөөлөвч: Барилгын ажлын үед дээд зэргийн тав тухыг хангаж, доргилтыг маш сайн шингээнэ. Өндөр бат бөх гадна бүрхүүл:...",
     "specs": [
       "Ангилал: Гагнуурын хэрэгсэл",
       "Брэнд: SAFETY MALL",
       "Үлдэгдэл: Бэлэн (20 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -3387,12 +3199,12 @@ export const PRODUCTS: Product[] = [
     "galleryUrls": [
       "https://cdn.zochil.shop/eeae4f99-6dbb-4e78-92fb-3b9aabd2ac34.jpg"
     ],
-    "shortDescription": "Safety Jogger Etosha II каскны чихэвч нь ажлын талбарын өндөр шуугианаас сонсголыг найдвартай хамгаалах зориулалттай бөгөөд EN 352-3 олон улсын стандартын дагуу 28дБ хүртэлх дуу...",
+    "shortDescription": "Safety Jogger Etosha II каскны чихэвч нь ажлын талбарын өндөр шуугианаас сонсголыг найдвартай хамгаалах зориулалттай бөгөөд EN 352-3 олон...",
     "specs": [
       "Ангилал: Сонсгол хамгаалах хэрэгсэл",
       "Брэнд: SAFETY JOGGER",
       "Үлдэгдэл: Бэлэн (10 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -3410,12 +3222,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/83368733-7329-4ad8-b3bb-da70ce537309.png",
       "https://ai-image.zochil.dev/11782/8217877351714_19c46e5c-2812-4ce0-b238-a666132a436e.png"
     ],
-    "shortDescription": "Safety Jogger Etosha II нь үйлдвэрлэлийн дундаж түвшний болон үе үе чангарах дуу чимээнээс чихийг найдвартай хамгаалах хөнгөн жинтэй, авсаархан чихэвч юм. Чимээ бууруулалт (SNR)...",
+    "shortDescription": "Safety Jogger Etosha II нь үйлдвэрлэлийн дундаж түвшний болон үе үе чангарах дуу чимээнээс чихийг найдвартай хамгаалах хөнгөн жинтэй, авс...",
     "specs": [
       "Ангилал: Сонсгол хамгаалах хэрэгсэл",
       "Брэнд: SAFETY JOGGER",
       "Үлдэгдэл: Бэлэн (10 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -3436,12 +3248,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/d0c6d6e5-5e09-48c2-9f49-a9960edea02d.jpg",
       "https://cdn.zochil.shop/36188071-8e8f-4919-a802-67aefcd8ca4b.jpg"
     ],
-    "shortDescription": "Мэргэжлийн түвшний STANLEY ST2300 бүтэн нүүрний хамгаалалттай амьсгалын баг нь үйлдвэрлэл, барилга, химийн хортой орчинд нүүр болон амьсгалын замыг хорт хий, утаа, тоос шороо, х...",
+    "shortDescription": "Мэргэжлийн түвшний STANLEY ST2300 бүтэн нүүрний хамгаалалттай амьсгалын баг нь үйлдвэрлэл, барилга, химийн хортой орчинд нүүр болон амьсг...",
     "specs": [
       "Ангилал: Амьсгал хамгаалах хэрэгсэл",
       "Брэнд: STANLEY",
       "Үлдэгдэл: Бэлэн (10 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -3458,12 +3270,12 @@ export const PRODUCTS: Product[] = [
     "galleryUrls": [
       "https://cdn.zochil.shop/95ea5a92-9c5f-495a-9e6f-f2558a04d76c.png"
     ],
-    "shortDescription": "3M 5N11 (N95) шүүлтүүр нь тос агуулаагүй хатуу болон шингэн тоосонцроос 95%-иас багагүй найдвартай хамгаалалт үзүүлнэ (NIOSH 42 CFR 84 стандартын гэрчилгээтэй). Будаг шүрших, га...",
+    "shortDescription": "3M 5N11 (N95) шүүлтүүр нь тос агуулаагүй хатуу болон шингэн тоосонцроос 95%-иас багагүй найдвартай хамгаалалт үзүүлнэ (NIOSH 42 CFR 84 ст...",
     "specs": [
       "Ангилал: Амьсгал хамгаалах хэрэгсэл",
       "Брэнд: 3M",
       "Үлдэгдэл: Бэлэн (20 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -3481,12 +3293,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/4df5c7b1-0d64-4ecf-b9b1-357eb5c4d0ac.png",
       "https://cdn.zochil.shop/0f988a61-b491-4a8b-b3cf-79f73c49ba1e.png"
     ],
-    "shortDescription": "3M™ PELTOR™ Optime™ 98 (H9A) чихэвч нь үйлдвэрлэл, барилга угсралт, засвар үйлчилгээний явцад дунд болон өндөр түвшний чимээ шуугианаас (NRR 24 дБ) найдвартай хамгаалах зориулал...",
+    "shortDescription": "3M™ PELTOR™ Optime™ 98 (H9A) чихэвч нь үйлдвэрлэл, барилга угсралт, засвар үйлчилгээний явцад дунд болон өндөр түвшний чимээ шуугианаас (...",
     "specs": [
       "Ангилал: Сонсгол хамгаалах хэрэгсэл",
       "Брэнд: 3M",
       "Үлдэгдэл: Бэлэн (10 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -3503,12 +3315,12 @@ export const PRODUCTS: Product[] = [
     "galleryUrls": [
       "https://cdn.zochil.shop/aa1ff1bc-d6e2-406f-8c3e-4469a8f3f9ba.png"
     ],
-    "shortDescription": "3M™ 6900 (дунд хэмжээтэй) нь амьсгалын зам болон нүдийг найдвартай хамгаалах хөнгөн жинтэй бүтэн нүүрний маск юм. Зөөлөн силикон битүүмжлэл, харах орчин өргөн, цохилтод тэсвэртэ...",
+    "shortDescription": "3M™ 6900 (дунд хэмжээтэй) нь амьсгалын зам болон нүдийг найдвартай хамгаалах хөнгөн жинтэй бүтэн нүүрний маск юм. Зөөлөн силикон битүүмжл...",
     "specs": [
       "Ангилал: Амьсгал хамгаалах хэрэгсэл",
       "Брэнд: 3M",
       "Үлдэгдэл: Бэлэн (10 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -3525,12 +3337,12 @@ export const PRODUCTS: Product[] = [
     "galleryUrls": [
       "https://cdn.zochil.shop/8ad46875-f864-4109-a59a-ca0f497be8e0.jpg"
     ],
-    "shortDescription": "Харагдах орчин болон тэнцвэрийг сайжруулсан, хойш налуу, овор багатай загвар Хөнгөн жинтэй бөгөөд амьсгалахад саад багатай Дөрвний нэг (1/4) эргүүлээд л хурдан бөгөөд хялбар суу...",
+    "shortDescription": "Харагдах орчин болон тэнцвэрийг сайжруулсан, хойш налуу, овор багатай загвар Хөнгөн жинтэй бөгөөд амьсгалахад саад багатай Дөрвний нэг (1...",
     "specs": [
       "Ангилал: Амьсгал хамгаалах хэрэгсэл",
       "Брэнд: STANLEY",
       "Үлдэгдэл: Бэлэн (20 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -3549,12 +3361,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/c92ff233-4ce7-49c6-b6b4-7c3e89ae165f.jpg",
       "https://cdn.zochil.shop/471b1255-7746-4420-af4c-2196629f094e.jpg"
     ],
-    "shortDescription": "Химийн бодист тэсвэртэй хамгаалалтын комбинезон нь өргөн хүрээний органик бус химийн болон биологийн аюулаас 3-B, 4, 5 болон 6-р төрлийн хаалт болох хамгаалалтыг үзүүлэхийн зэрэ...",
+    "shortDescription": "Химийн бодист тэсвэртэй хамгаалалтын комбинезон нь өргөн хүрээний органик бус химийн болон биологийн аюулаас 3-B, 4, 5 болон 6-р төрлийн...",
     "specs": [
       "Ангилал: Амьсгал хамгаалах хэрэгсэл",
       "Брэнд: STANLEY",
       "Үлдэгдэл: Бэлэн (20 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -3571,12 +3383,12 @@ export const PRODUCTS: Product[] = [
     "galleryUrls": [
       "https://cdn.zochil.shop/da328384-9004-4d89-8780-c738b5ad8afa.jpg"
     ],
-    "shortDescription": "Харагдах орчин, тэнцвэрийг сайжруулах зориулалттай, хойш налуу, намхан загвартай Хөнгөн жинтэй бөгөөд амьсгалахад саад багатай Хурдан бөгөөд хялбар суурилуулахын тулд дөрвний нэ...",
+    "shortDescription": "Харагдах орчин, тэнцвэрийг сайжруулах зориулалттай, хойш налуу, намхан загвартай Хөнгөн жинтэй бөгөөд амьсгалахад саад багатай Хурдан бөг...",
     "specs": [
       "Ангилал: Амьсгал хамгаалах хэрэгсэл",
       "Брэнд: STANLEY",
       "Үлдэгдэл: Бэлэн (20 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -3595,12 +3407,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/4d4ac5a9-fe73-4552-80fe-025a48384ed1.jpg",
       "https://cdn.zochil.shop/fd563368-9f6d-4bd5-9368-a1a0e16b7e63.jpg"
     ],
-    "shortDescription": "ST5950 Доргионы эсрэг ажлын бээлий Агаар сайн нэвтрүүлдэг, хөлс сордог, цахилгаанждаггүй чанартай микрофибр материалтай. Гол онцлогууд: Давхар доргио сааруулагч: Ар талын EVA зө...",
+    "shortDescription": "ST5950 Доргионы эсрэг ажлын бээлий Агаар сайн нэвтрүүлдэг, хөлс сордог, цахилгаанждаггүй чанартай микрофибр материалтай. Гол онцлогууд: Д...",
     "specs": [
       "Ангилал: Гар хамгаалах хэрэгсэл",
       "Брэнд: STANLEY",
       "Үлдэгдэл: Бэлэн (20 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -3622,12 +3434,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/5329cbd9-fba5-4be9-bc1a-a20d859a51fe.jpg",
       "https://cdn.zochil.shop/4babfab9-d54c-464c-a8c6-4d00eb829fd1.jpg"
     ],
-    "shortDescription": "шуугианаас хамгаалах салдаг чихэвч Stanley салдаг чихэвч нь ажлын байрны төрөл бүрийн орчинд үүсдэг үйлдвэрлэлийн дунд зэргийн шуугианаас сонсголыг үр дүнтэй хамгаална. AJUSCO C...",
+    "shortDescription": "шуугианаас хамгаалах салдаг чихэвч Stanley салдаг чихэвч нь ажлын байрны төрөл бүрийн орчинд үүсдэг үйлдвэрлэлийн дунд зэргийн шуугианаас...",
     "specs": [
       "Ангилал: Сонсгол хамгаалах хэрэгсэл",
       "Брэнд: STANLEY",
       "Үлдэгдэл: Бэлэн (20 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -3649,12 +3461,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/8104d4be-233c-41dd-a793-d239bc60850d.png",
       "https://cdn.zochil.shop/2e57f087-59e4-4022-a09a-c1b6d09767c9.png"
     ],
-    "shortDescription": "ULTIMA Хагас түрийтэй, хүнд нөхцөлийн гутал Уул уурхай, барилга болон хүнд үйлдвэрлэлийн салбарт зориулагдсан дээд зэрэглэлийн хөдөлмөр хамгааллын загвар. Гол үзүүлэлтүүд: S3 ст...",
+    "shortDescription": "ULTIMA Хагас түрийтэй, хүнд нөхцөлийн гутал Уул уурхай, барилга болон хүнд үйлдвэрлэлийн салбарт зориулагдсан дээд зэрэглэлийн хөдөлмөр х...",
     "specs": [
       "Ангилал: Хөл хамгаалах гутал",
       "Брэнд: SAFETY JOGGER",
       "Үлдэгдэл: Бэлэн (20 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -3676,12 +3488,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/79c3d553-f7bb-4053-a26d-d01471cea8ec.png",
       "https://cdn.zochil.shop/fd8f17ef-1ce2-48ad-85e8-9b95c94c22ef.png"
     ],
-    "shortDescription": "Шууд өмсдөг, хөнгөн алхалтын гутал Сунадаг үдээстэй тул үдээс тайлагдах зовлонгүй, өмсөж тайлахад маш хялбар загвар. Үндсэн шинж: Усны бүрэн хамгаалалттай бөгөөд агаар сайн сэлг...",
+    "shortDescription": "Шууд өмсдөг, хөнгөн алхалтын гутал Сунадаг үдээстэй тул үдээс тайлагдах зовлонгүй, өмсөж тайлахад маш хялбар загвар. Үндсэн шинж: Усны бү...",
     "specs": [
       "Ангилал: Хөл хамгаалах гутал",
       "Брэнд: SAFETY JOGGER",
       "Үлдэгдэл: Бэлэн (20 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -3703,12 +3515,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/0000e7c7-0bd8-4f45-a740-5f859701474f.png",
       "https://cdn.zochil.shop/604833db-f288-411c-bb2a-6e3c2f54997e.png"
     ],
-    "shortDescription": "Усны хамгаалалттай, хөнгөн алхалтын пүүз Хамгийн холын алхалтад ч хөлийг хуурай, дээд зэргээр тухтай байлгах загвар. Үндсэн шинж: Ус нэвтрэхгүй, агаар сайн сэлгэнэ, хэт хөнгөн....",
+    "shortDescription": "Усны хамгаалалттай, хөнгөн алхалтын пүүз Хамгийн холын алхалтад ч хөлийг хуурай, дээд зэргээр тухтай байлгах загвар. Үндсэн шинж: Ус нэвт...",
     "specs": [
       "Ангилал: Хөл хамгаалах гутал",
       "Брэнд: SAFETY JOGGER",
       "Үлдэгдэл: Бэлэн (20 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -3728,12 +3540,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/fd477780-4aa9-40ef-a976-c5aa2f289a69.png",
       "https://cdn.zochil.shop/3b01d10e-1168-4258-94cf-5b92f53538e7.png"
     ],
-    "shortDescription": "Спорт загварын алхалтын пүүз Ямар ч төрлийн зам, гадаргуу дээр алхахад зориулагдсан тав тухтай загвар. Tiger Grip технологи: Улны зууралт дээд зэргээр сайжирсан (хальтирахгүй)....",
+    "shortDescription": "Спорт загварын алхалтын пүүз Ямар ч төрлийн зам, гадаргуу дээр алхахад зориулагдсан тав тухтай загвар. Tiger Grip технологи: Улны зууралт...",
     "specs": [
       "Ангилал: Хөл хамгаалах гутал",
       "Брэнд: SAFETY JOGGER",
       "Үлдэгдэл: Бэлэн (20 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -3755,12 +3567,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/ebea63ef-a3cf-4903-80d4-7770024bd738.png",
       "https://cdn.zochil.shop/8e4ab084-e89c-469d-849a-e7b4a68c3be1.png"
     ],
-    "shortDescription": "ALTAR S3 HIGH Композит хуруувчтай хөдөлмөр хамгааллын гутал Өмсөж тайлахад хялбар хажуугийн цахилгаантай, олон зориулалтын өндөр түрийтэй арьсан гутал. Гол үзүүлэлтүүд: S3 станд...",
+    "shortDescription": "ALTAR S3 HIGH Композит хуруувчтай хөдөлмөр хамгааллын гутал Өмсөж тайлахад хялбар хажуугийн цахилгаантай, олон зориулалтын өндөр түрийтэй...",
     "specs": [
       "Ангилал: Хөл хамгаалах гутал",
       "Брэнд: SAFETY JOGGER",
       "Үлдэгдэл: Бэлэн (20 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -3782,12 +3594,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/1d922665-a0d2-4061-a12d-5294f3e1e09f.png",
       "https://cdn.zochil.shop/81e9f31f-0493-41f8-9aa8-32375984e38d.png"
     ],
-    "shortDescription": "X430EH Өндөр түрийтэй хөдөлмөр хамгааллын гутал Цахилгааны эрсдэлтэй болон цаг уурын хүнд нөхцөлд ажилладаг хүмүүст зориулагдсан ус болон цахилгааны бүрэн хамгаалалттай загвар....",
+    "shortDescription": "X430EH Өндөр түрийтэй хөдөлмөр хамгааллын гутал Цахилгааны эрсдэлтэй болон цаг уурын хүнд нөхцөлд ажилладаг хүмүүст зориулагдсан ус болон...",
     "specs": [
       "Ангилал: Хөл хамгаалах гутал",
       "Брэнд: SAFETY JOGGER",
       "Үлдэгдэл: Бэлэн (20 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -3809,12 +3621,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/0367567e-46cd-48f8-ae54-0633811f1b50.webp",
       "https://cdn.zochil.shop/495b08e1-7648-48c1-9a9b-ff1112880699.png"
     ],
-    "shortDescription": "Runnor (богино) болон Rangor (өндөр түрийтэй) хөдөлмөр хамгааллын гуталӨдөржин зогсож, хөдөлж ажилладаг хүмүүст зориулагдсан S1P стандартын хөнгөн, агаар маш сайн нэвтрүүлдэг гу...",
+    "shortDescription": "Runnor (богино) болон Rangor (өндөр түрийтэй) хөдөлмөр хамгааллын гуталӨдөржин зогсож, хөдөлж ажилладаг хүмүүст зориулагдсан S1P стандарт...",
     "specs": [
       "Ангилал: Хөл хамгаалах гутал",
       "Брэнд: Parade Protection",
       "Үлдэгдэл: Бэлэн (20 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -3836,12 +3648,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/a34df823-7641-45b4-967c-8fbef317a086.png",
       "https://cdn.zochil.shop/d2a1cb87-a814-4886-b926-c50437c9965f.png"
     ],
-    "shortDescription": "Parade Rodger (S3S) — Усны хамгаалалттай, тав тухтай өндөр түрийт ажлын гутал Parade брэндийн Racing цувралын энэхүү загвар нь гадаа болон дотор, тэгш бус, хальтаргаатай гадарга...",
+    "shortDescription": "Parade Rodger (S3S) — Усны хамгаалалттай, тав тухтай өндөр түрийт ажлын гутал Parade брэндийн Racing цувралын энэхүү загвар нь гадаа боло...",
     "specs": [
       "Ангилал: Хөл хамгаалах гутал",
       "Брэнд: Parade Protection",
       "Үлдэгдэл: Бэлэн (20 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -3863,12 +3675,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/eab6719d-897c-4602-b41e-2e45614673e9.jpg",
       "https://cdn.zochil.shop/77e076f4-9953-4d3d-8072-5f46a07389b7.jpg"
     ],
-    "shortDescription": "Parade Salum (S1P) — Хэт уян хатан, хөнгөн хөдөлмөрийн пүүз Гүйлтийн гуталнаас санаа авсан энэхүү загвар нь тав тух, орчин үеийн хэв маяг, дээд зэргийн хамгаалалтыг нэг дор шийд...",
+    "shortDescription": "Parade Salum (S1P) — Хэт уян хатан, хөнгөн хөдөлмөрийн пүүз Гүйлтийн гуталнаас санаа авсан энэхүү загвар нь тав тух, орчин үеийн хэв маяг...",
     "specs": [
       "Ангилал: Хөл хамгаалах гутал",
       "Брэнд: Parade Protection",
       "Үлдэгдэл: Бэлэн (10 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -3889,12 +3701,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/ebfc5836-ef3e-495f-8920-dbbecd1f5e0b.jpg",
       "https://cdn.zochil.shop/e1bbeeb7-94a0-4f6b-8a5f-166879a53d34.jpg"
     ],
-    "shortDescription": "АНУ-ын Хөдөлмөрийн аюулгүй байдал, эрүүл ахуйн үндэсний хүрээлэнгийн (NIOSH) N95 стандартаар албан ёсоор баталгаажсан, агаарт дэгдэх нарийн ширхэгт тоос, тоосонцроос амьсгалын з...",
+    "shortDescription": "АНУ-ын Хөдөлмөрийн аюулгүй байдал, эрүүл ахуйн үндэсний хүрээлэнгийн (NIOSH) N95 стандартаар албан ёсоор баталгаажсан, агаарт дэгдэх нари...",
     "specs": [
       "Ангилал: Амьсгал хамгаалах хэрэгсэл",
       "Брэнд: BENEHAL",
       "Үлдэгдэл: Бэлэн (10000 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -3911,12 +3723,12 @@ export const PRODUCTS: Product[] = [
     "galleryUrls": [
       "https://ai-image.zochil.dev/11782/8218077013164_684b4bd8-c0af-4f81-a319-1fb598375e5e.png"
     ],
-    "shortDescription": "Хөх өнгийн ус нэвтрүүлдэггүй борооны цув. Материал: полиэстер даавуун дээр PU/ПВХ ус хамгаалалтын бүрээс; Өнгө:Хөх Цацруулагчтай Загвар: малгайтай (утас татагч), урд талын хавчи...",
+    "shortDescription": "Хөх өнгийн ус нэвтрүүлдэггүй борооны цув. Материал: полиэстер даавуун дээр PU/ПВХ ус хамгаалалтын бүрээс; Өнгө:Хөх Цацруулагчтай Загвар:...",
     "specs": [
       "Ангилал: Бусад хослол",
       "Брэнд: Delta Plus",
       "Үлдэгдэл: Бэлэн (20 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -3934,12 +3746,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/4432789f-a29d-4e30-b0ed-34e2fb35103a.jpg",
       "https://cdn.zochil.shop/04889045-fedf-4f01-846a-98d238d4ea53.png"
     ],
-    "shortDescription": "Зүүхэд тухтай хамгаалалтын битүү нүдний шил (Goggles) Нүдийг тал бүрээс нь бүрэн хамгаалах зориулалттай, зүүхэд тухтай битүү нүдний шил. Линзийг тойрсон хамгаалалтын битүүмж жий...",
+    "shortDescription": "Зүүхэд тухтай хамгаалалтын битүү нүдний шил (Goggles) Нүдийг тал бүрээс нь бүрэн хамгаалах зориулалттай, зүүхэд тухтай битүү нүдний шил....",
     "specs": [
       "Ангилал: Нүд хамгаалах хэрэгсэл",
       "Брэнд: SAFETY JOGGER",
       "Үлдэгдэл: Бэлэн (10 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -3958,12 +3770,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/0b866b29-44f7-41d6-acce-fd3d222ce151.png",
       "https://cdn.zochil.shop/ae5834ea-a75c-47c5-8abc-b6da79a59e78.jpg"
     ],
-    "shortDescription": "TSAVO хамгаалалтын нүдний шил Салдаг хөөсөн жийргэвчтэй хамгаалалтын нүдний шил Илүү хүнд, шаардлага өндөртэй нөхцөлд ашиглахад зориулагдсан, бат бөх хэрнээ зүүхэд тухтай хамгаа...",
+    "shortDescription": "TSAVO хамгаалалтын нүдний шил Салдаг хөөсөн жийргэвчтэй хамгаалалтын нүдний шил Илүү хүнд, шаардлага өндөртэй нөхцөлд ашиглахад зориулагд...",
     "specs": [
       "Ангилал: Нүд хамгаалах хэрэгсэл",
       "Брэнд: SAFETY JOGGER",
       "Үлдэгдэл: Бэлэн (10 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -3983,12 +3795,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/9cda7331-b1ab-4c74-8e18-b2dbfe8846e8.png",
       "https://cdn.zochil.shop/dd6bacbb-878d-4d5f-a0cf-da0aea9ff18e.jpg"
     ],
-    "shortDescription": "Цэвэр тунгалаг поликарбонат линзтэй аюулгүйн нүдний шил. Линз материал: поликарбонат (хүчтэй нөлөөлөлд тэсвэртэй), Бүрхүүл: цантахаас хамгаалсан бүрхүүлтэй Нарны хамгаалалт: UV4...",
+    "shortDescription": "Цэвэр тунгалаг поликарбонат линзтэй аюулгүйн нүдний шил. Линз материал: поликарбонат (хүчтэй нөлөөлөлд тэсвэртэй), Бүрхүүл: цантахаас хам...",
     "specs": [
       "Ангилал: Нүд хамгаалах хэрэгсэл",
       "Брэнд: SAFETY JOGGER",
       "Үлдэгдэл: Бэлэн (10 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -4010,56 +3822,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/458757f6-c407-46f3-bae6-4d0c598ce43b.png",
       "https://cdn.zochil.shop/a1500ed2-b378-4180-8202-3c0da1c603aa.png"
     ],
-    "shortDescription": "Амьсгалдаг S1PS веган хөдөлмөр хамгааллын гутал Удаан хугацааны тав тухыг мэдрээрэй. MODULO бол хөдөлмөр хамгааллын гутлаасаа үргэлж хамгийн сайныг шаарддаг эрэгтэй, эмэгтэй хүм...",
+    "shortDescription": "Амьсгалдаг S1PS веган хөдөлмөр хамгааллын гутал Удаан хугацааны тав тухыг мэдрээрэй. MODULO бол хөдөлмөр хамгааллын гутлаасаа үргэлж хамг...",
     "specs": [
       "Ангилал: Хөл хамгаалах гутал",
       "Брэнд: SAFETY JOGGER",
       "Үлдэгдэл: Бэлэн (10 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
-    ]
-  },
-  {
-    "id": "sm-356973",
-    "sku": "SM-356973",
-    "name": "Саван түгээгч",
-    "brand": "SAFETYMALL",
-    "series": "Арчих, цэвэрлэх хэрэгсэл",
-    "categoryId": "tools-storage",
-    "priceMnt": 60500,
-    "badge": "Арчих,",
-    "featured": false,
-    "imageUrl": "https://cdn.zochil.shop/bcbfdeb4-699a-4bb2-8961-a6a47d14af85.png",
-    "galleryUrls": [
-      "https://cdn.zochil.shop/bcbfdeb4-699a-4bb2-8961-a6a47d14af85.png"
-    ],
-    "shortDescription": "Арчих, цэвэрлэх хэрэгсэл — SAFETYMALL албан ёсны хөдөлмөр хамгааллын бүтээгдэхүүн.",
-    "specs": [
-      "Ангилал: Арчих, цэвэрлэх хэрэгсэл",
-      "Брэнд: SAFETYMALL",
-      "Үлдэгдэл: Бэлэн (2 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
-    ]
-  },
-  {
-    "id": "sm-356972",
-    "sku": "SM-356972",
-    "name": "Үйлдвэрийн бохирдол арилгах нойтон салфетка",
-    "brand": "SAFETYMALL",
-    "series": "Арчих, цэвэрлэх хэрэгсэл",
-    "categoryId": "tools-storage",
-    "priceMnt": 198000,
-    "badge": "Арчих,",
-    "featured": false,
-    "imageUrl": "https://cdn.zochil.shop/abff4c87-c2da-4bf8-9432-9bd7b793d5bf.png",
-    "galleryUrls": [
-      "https://cdn.zochil.shop/abff4c87-c2da-4bf8-9432-9bd7b793d5bf.png"
-    ],
-    "shortDescription": "Арчих, цэвэрлэх хэрэгсэл — SAFETYMALL албан ёсны хөдөлмөр хамгааллын бүтээгдэхүүн.",
-    "specs": [
-      "Ангилал: Арчих, цэвэрлэх хэрэгсэл",
-      "Брэнд: SAFETYMALL",
-      "Үлдэгдэл: Бэлэн (4 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -4076,12 +3844,12 @@ export const PRODUCTS: Product[] = [
     "galleryUrls": [
       "https://cdn.zochil.shop/24ed8a8b-a9c6-43c3-b19f-c91d0e60fc97.jpg"
     ],
-    "shortDescription": "Цүнх, агуулах сав, хайрцаг — SAFETYMALL албан ёсны хөдөлмөр хамгааллын бүтээгдэхүүн.",
+    "shortDescription": "Цүнх, агуулах сав, хайрцаг — SAFETYMALL хөдөлмөр хамгааллын бүтээгдэхүүн.",
     "specs": [
       "Ангилал: Цүнх, агуулах сав, хайрцаг",
       "Брэнд: SAFETYMALL",
       "Үлдэгдэл: Бэлэн (1 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -4098,12 +3866,12 @@ export const PRODUCTS: Product[] = [
     "galleryUrls": [
       "https://cdn.zochil.shop/f177966c-17ec-4a5a-ab5c-71596817302f.jpg"
     ],
-    "shortDescription": "Амьсгал хамгаалах хэрэгсэл — 3M албан ёсны хөдөлмөр хамгааллын бүтээгдэхүүн.",
+    "shortDescription": "Амьсгал хамгаалах хэрэгсэл — 3M хөдөлмөр хамгааллын бүтээгдэхүүн.",
     "specs": [
       "Ангилал: Амьсгал хамгаалах хэрэгсэл",
       "Брэнд: 3M",
       "Үлдэгдэл: Бэлэн (5 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -4120,12 +3888,12 @@ export const PRODUCTS: Product[] = [
     "galleryUrls": [
       "https://cdn.zochil.shop/8d18d15d-7f7b-4b94-8215-6818086b9199.png"
     ],
-    "shortDescription": "Сонсгол хамгаалах хэрэгсэл — HONEYWELL албан ёсны хөдөлмөр хамгааллын бүтээгдэхүүн.",
+    "shortDescription": "Сонсгол хамгаалах хэрэгсэл — HONEYWELL хөдөлмөр хамгааллын бүтээгдэхүүн.",
     "specs": [
       "Ангилал: Сонсгол хамгаалах хэрэгсэл",
       "Брэнд: HONEYWELL",
       "Үлдэгдэл: Бэлэн (20 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -4142,12 +3910,12 @@ export const PRODUCTS: Product[] = [
     "galleryUrls": [
       "https://cdn.zochil.shop/3e519fc5-6e84-4bd5-9506-17de967d6bf1.png"
     ],
-    "shortDescription": "Өндрөөс хамгаалах хэрэгсэл — 3M албан ёсны хөдөлмөр хамгааллын бүтээгдэхүүн.",
+    "shortDescription": "Өндрөөс хамгаалах хэрэгсэл — 3M хөдөлмөр хамгааллын бүтээгдэхүүн.",
     "specs": [
       "Ангилал: Өндрөөс хамгаалах хэрэгсэл",
       "Брэнд: 3M",
       "Үлдэгдэл: Бэлэн (2 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -4164,12 +3932,12 @@ export const PRODUCTS: Product[] = [
     "galleryUrls": [
       "https://cdn.zochil.shop/ecb7a737-84b5-41e2-aa94-98d2c604805e.png"
     ],
-    "shortDescription": "Сонсгол хамгаалах хэрэгсэл — 3M албан ёсны хөдөлмөр хамгааллын бүтээгдэхүүн.",
+    "shortDescription": "Сонсгол хамгаалах хэрэгсэл — 3M хөдөлмөр хамгааллын бүтээгдэхүүн.",
     "specs": [
       "Ангилал: Сонсгол хамгаалах хэрэгсэл",
       "Брэнд: 3M",
       "Үлдэгдэл: Бэлэн (6 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -4186,12 +3954,12 @@ export const PRODUCTS: Product[] = [
     "galleryUrls": [
       "https://cdn.zochil.shop/cf34778b-61a6-429a-86d3-4137a27fb739.png"
     ],
-    "shortDescription": "Сонсгол хамгаалах хэрэгсэл — 3M албан ёсны хөдөлмөр хамгааллын бүтээгдэхүүн.",
+    "shortDescription": "Сонсгол хамгаалах хэрэгсэл — 3M хөдөлмөр хамгааллын бүтээгдэхүүн.",
     "specs": [
       "Ангилал: Сонсгол хамгаалах хэрэгсэл",
       "Брэнд: 3M",
       "Үлдэгдэл: Бэлэн (8 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -4208,12 +3976,12 @@ export const PRODUCTS: Product[] = [
     "galleryUrls": [
       "https://cdn.zochil.shop/9a994ee5-e648-40b1-9db2-ce90f8c10b41.png"
     ],
-    "shortDescription": "Амьсгал хамгаалах хэрэгсэл — 3M албан ёсны хөдөлмөр хамгааллын бүтээгдэхүүн.",
+    "shortDescription": "Амьсгал хамгаалах хэрэгсэл — 3M хөдөлмөр хамгааллын бүтээгдэхүүн.",
     "specs": [
       "Ангилал: Амьсгал хамгаалах хэрэгсэл",
       "Брэнд: 3M",
       "Үлдэгдэл: Бэлэн (4 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -4230,12 +3998,12 @@ export const PRODUCTS: Product[] = [
     "galleryUrls": [
       "https://cdn.zochil.shop/854bd125-8c8a-425b-8a4b-3672358b7971.png"
     ],
-    "shortDescription": "Өвлийн ажлын хослол — SAFETYMALL албан ёсны хөдөлмөр хамгааллын бүтээгдэхүүн.",
+    "shortDescription": "Өвлийн ажлын хослол — SAFETYMALL хөдөлмөр хамгааллын бүтээгдэхүүн.",
     "specs": [
       "Ангилал: Өвлийн ажлын хослол",
       "Брэнд: SAFETYMALL",
       "Үлдэгдэл: Бэлэн (69 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -4252,12 +4020,12 @@ export const PRODUCTS: Product[] = [
     "galleryUrls": [
       "https://cdn.zochil.shop/32f66ee6-ec6f-410d-923d-c904f66b5593.png"
     ],
-    "shortDescription": "Өвлийн ажлын хослол — SAFETYMALL албан ёсны хөдөлмөр хамгааллын бүтээгдэхүүн.",
+    "shortDescription": "Өвлийн ажлын хослол — SAFETYMALL хөдөлмөр хамгааллын бүтээгдэхүүн.",
     "specs": [
       "Ангилал: Өвлийн ажлын хослол",
       "Брэнд: SAFETYMALL",
       "Үлдэгдэл: Бэлэн (56 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -4274,12 +4042,12 @@ export const PRODUCTS: Product[] = [
     "galleryUrls": [
       "https://cdn.zochil.shop/d13b4bb7-ddde-4930-ac7e-2bfb879cd63a.png"
     ],
-    "shortDescription": "Өвлийн ажлын хослол — SAFETYMALL албан ёсны хөдөлмөр хамгааллын бүтээгдэхүүн.",
+    "shortDescription": "Өвлийн ажлын хослол — SAFETYMALL хөдөлмөр хамгааллын бүтээгдэхүүн.",
     "specs": [
       "Ангилал: Өвлийн ажлын хослол",
       "Брэнд: SAFETYMALL",
       "Үлдэгдэл: Бэлэн (70 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -4297,12 +4065,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/cf72b77d-c450-4936-be6a-d284d6cdf27e.jpg",
       "https://cdn.zochil.shop/6ef77470-6817-46f0-b9c8-2a7b6a9a1a8b.jpg"
     ],
-    "shortDescription": "Хөл хамгаалах гутал — SAFETYMALL албан ёсны хөдөлмөр хамгааллын бүтээгдэхүүн.",
+    "shortDescription": "Хөл хамгаалах гутал — SAFETYMALL хөдөлмөр хамгааллын бүтээгдэхүүн.",
     "specs": [
       "Ангилал: Хөл хамгаалах гутал",
       "Брэнд: SAFETYMALL",
       "Үлдэгдэл: Бэлэн (16 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -4322,12 +4090,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/8ef828d4-b676-429c-81e4-ab7318eea594.webp",
       "https://cdn.zochil.shop/5587eae4-5a0d-45f0-8cfb-14c25540b459.webp"
     ],
-    "shortDescription": "ROCKROOSTER брэндийн ган хоншоортой, усанд тэсвэртэй ажлын гутал Ган хоншоор: Америкийн ASTM F2413 стандартаар баталгаажсан ба ажлын үед таны хөлийн хуруу хэсгийг аюулгүй байлга...",
+    "shortDescription": "ROCKROOSTER брэндийн ган хоншоортой, усанд тэсвэртэй ажлын гутал Ган хоншоор: Америкийн ASTM F2413 стандартаар баталгаажсан ба ажлын үед...",
     "specs": [
       "Ангилал: Хөл хамгаалах гутал",
       "Брэнд: SAFETYMALL",
       "Үлдэгдэл: Бэлэн (22 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -4346,61 +4114,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/58088b15-238d-4b3c-9b00-c7b715cf8ced.jpg",
       "https://cdn.zochil.shop/329598a8-9e96-4d26-be0b-154cfbeecf38.jpg"
     ],
-    "shortDescription": "Амьсгал хамгаалах хэрэгсэл — SAFETYMALL албан ёсны хөдөлмөр хамгааллын бүтээгдэхүүн.",
+    "shortDescription": "Амьсгал хамгаалах хэрэгсэл — SAFETYMALL хөдөлмөр хамгааллын бүтээгдэхүүн.",
     "specs": [
       "Ангилал: Амьсгал хамгаалах хэрэгсэл",
       "Брэнд: SAFETYMALL",
       "Үлдэгдэл: Бэлэн (2 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
-    ]
-  },
-  {
-    "id": "sm-239491",
-    "sku": "SM-239491",
-    "name": "3М - МАСК",
-    "brand": "SAFETYMALL",
-    "series": "Амьсгал хамгаалах хэрэгсэл",
-    "categoryId": "respiratory-welding",
-    "priceMnt": 36200,
-    "badge": "Амьсгал",
-    "featured": false,
-    "imageUrl": "https://cdn.zochil.shop/9ebff447-548d-48d8-a94b-c9898a08e9e3.jpg",
-    "galleryUrls": [
-      "https://cdn.zochil.shop/9ebff447-548d-48d8-a94b-c9898a08e9e3.jpg",
-      "https://cdn.zochil.shop/7745c145-afb1-4ac3-93ac-ae242b1bab40.jpg",
-      "https://cdn.zochil.shop/7286527e-9965-44ef-bea9-a0a775caa4a1.jpg"
-    ],
-    "shortDescription": "Амьсгал хамгаалах хэрэгсэл — SAFETYMALL албан ёсны хөдөлмөр хамгааллын бүтээгдэхүүн.",
-    "specs": [
-      "Ангилал: Амьсгал хамгаалах хэрэгсэл",
-      "Брэнд: SAFETYMALL",
-      "Захиалгаар нийлүүлнэ",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
-    ]
-  },
-  {
-    "id": "sm-239490",
-    "sku": "SM-239490",
-    "name": "3М - МАСКНЫ ФИЛТЕР",
-    "brand": "SAFETYMALL",
-    "series": "Амьсгал хамгаалах хэрэгсэл",
-    "categoryId": "respiratory-welding",
-    "priceMnt": 15000,
-    "badge": "Амьсгал",
-    "featured": false,
-    "imageUrl": "https://cdn.zochil.shop/c5c5518c-a34f-4d17-bc9e-4f012a04712a.jpg",
-    "galleryUrls": [
-      "https://cdn.zochil.shop/c5c5518c-a34f-4d17-bc9e-4f012a04712a.jpg",
-      "https://cdn.zochil.shop/c89a6b44-043e-4c57-86bb-4ba1b053c879.jpg",
-      "https://cdn.zochil.shop/af99d807-0d9a-4969-921e-7036b0c33206.jpg",
-      "https://cdn.zochil.shop/de84025f-951d-4aad-b299-bfc4416c1c4e.jpg"
-    ],
-    "shortDescription": "Амьсгал хамгаалах хэрэгсэл — SAFETYMALL албан ёсны хөдөлмөр хамгааллын бүтээгдэхүүн.",
-    "specs": [
-      "Ангилал: Амьсгал хамгаалах хэрэгсэл",
-      "Брэнд: SAFETYMALL",
-      "Захиалгаар нийлүүлнэ",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -4417,12 +4136,12 @@ export const PRODUCTS: Product[] = [
     "galleryUrls": [
       "https://cdn.zochil.shop/5b306c72-b59b-4e99-b849-7778c7a3dfac.png"
     ],
-    "shortDescription": "Үхрийн арьсаар хийсэн ажлын хослол. Өнгө: шаргал Урьд талд товчтой хаалт, шулуун тайралттай өмд; доторлогоо нь нимгэн даавуугаар бүрсэн. Материал нь зуух, гагнуур зэрэг өндөр те...",
+    "shortDescription": "Үхрийн арьсаар хийсэн ажлын хослол. Өнгө: шаргал Урьд талд товчтой хаалт, шулуун тайралттай өмд; доторлогоо нь нимгэн даавуугаар бүрсэн....",
     "specs": [
       "Ангилал: Гагнуурын хэрэгсэл",
       "Брэнд: SAFETY MALL",
       "Үлдэгдэл: Бэлэн (5 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -4439,12 +4158,12 @@ export const PRODUCTS: Product[] = [
     "galleryUrls": [
       "https://cdn.zochil.shop/4b8bef42-90fe-4807-9ad6-08eee55cb7aa.jpg"
     ],
-    "shortDescription": "Гагнуурын хэрэгсэл — SAFETYMALL албан ёсны хөдөлмөр хамгааллын бүтээгдэхүүн.",
+    "shortDescription": "Гагнуурын хэрэгсэл — SAFETYMALL хөдөлмөр хамгааллын бүтээгдэхүүн.",
     "specs": [
       "Ангилал: Гагнуурын хэрэгсэл",
       "Брэнд: SAFETYMALL",
       "Үлдэгдэл: Бэлэн (10 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -4463,35 +4182,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/7c381cd0-a613-4fe6-bc35-c319f9ee4801.jpg",
       "https://cdn.zochil.shop/99c18e6b-e16e-49e6-87f2-7ef339ec8ab8.jpg"
     ],
-    "shortDescription": "Хөл хамгаалах гутал — SAFETYMALL албан ёсны хөдөлмөр хамгааллын бүтээгдэхүүн.",
+    "shortDescription": "Хөл хамгаалах гутал — SAFETYMALL хөдөлмөр хамгааллын бүтээгдэхүүн.",
     "specs": [
       "Ангилал: Хөл хамгаалах гутал",
       "Брэнд: SAFETYMALL",
       "Үлдэгдэл: Бэлэн (200 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
-    ]
-  },
-  {
-    "id": "sm-219392",
-    "sku": "SM-219392",
-    "name": "НЭГ УДААГИЙН МАСК - SOYOMBOT ORGIL",
-    "brand": "SAFETYMALL",
-    "series": "Амьсгал хамгаалах хэрэгсэл",
-    "categoryId": "respiratory-welding",
-    "priceMnt": 2640,
-    "badge": "Амьсгал",
-    "featured": false,
-    "imageUrl": "https://cdn.zochil.shop/0b061c2a-bb97-4543-9c4c-025fa5afff91.jpg",
-    "galleryUrls": [
-      "https://cdn.zochil.shop/0b061c2a-bb97-4543-9c4c-025fa5afff91.jpg",
-      "https://cdn.zochil.shop/9ee8fab7-b979-41e8-9e3b-22ba8ef797b6.jpg"
-    ],
-    "shortDescription": "Амьсгал хамгаалах хэрэгсэл — SAFETYMALL албан ёсны хөдөлмөр хамгааллын бүтээгдэхүүн.",
-    "specs": [
-      "Ангилал: Амьсгал хамгаалах хэрэгсэл",
-      "Брэнд: SAFETYMALL",
-      "Захиалгаар нийлүүлнэ",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   },
   {
@@ -4510,251 +4206,12 @@ export const PRODUCTS: Product[] = [
       "https://cdn.zochil.shop/133a9765-8d7a-4045-bde6-393f3babdaee.jpg",
       "https://cdn.zochil.shop/5390bcce-80a7-4fb5-9d1e-bba49f8f5be9.jpg"
     ],
-    "shortDescription": "Ажлын хантааз — SAFETY MALL албан ёсны хөдөлмөр хамгааллын бүтээгдэхүүн.",
+    "shortDescription": "Ажлын хантааз — SAFETY MALL хөдөлмөр хамгааллын бүтээгдэхүүн.",
     "specs": [
       "Ангилал: Ажлын хантааз",
       "Брэнд: SAFETY MALL",
       "Үлдэгдэл: Бэлэн (20 ш)",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
-    ]
-  },
-  {
-    "id": "sm-208910",
-    "sku": "SM-208910",
-    "name": "НИМГЭН ХАНТААЗ",
-    "brand": "SAFETYMALL",
-    "series": "Ажлын хантааз",
-    "categoryId": "workwear",
-    "priceMnt": 35000,
-    "badge": "Ажлын",
-    "featured": false,
-    "imageUrl": "https://cdn.zochil.shop/3e8ed5f8-409c-443f-9b37-33572cde0b8a.jpg",
-    "galleryUrls": [
-      "https://cdn.zochil.shop/3e8ed5f8-409c-443f-9b37-33572cde0b8a.jpg",
-      "https://cdn.zochil.shop/a0163683-fb9d-464a-beee-732913c4f0a5.jpg",
-      "https://cdn.zochil.shop/0c3ffe8a-a804-48bb-81b5-613a3308d8f1.jpg"
-    ],
-    "shortDescription": "Ажлын хантааз — SAFETYMALL албан ёсны хөдөлмөр хамгааллын бүтээгдэхүүн.",
-    "specs": [
-      "Ангилал: Ажлын хантааз",
-      "Брэнд: SAFETYMALL",
-      "Захиалгаар нийлүүлнэ",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
-    ]
-  },
-  {
-    "id": "sm-208908",
-    "sku": "SM-208908",
-    "name": "АЖЛЫН СРОЧКОН ЦАМЦ",
-    "brand": "SAFETYMALL",
-    "series": "Ажлын цамц",
-    "categoryId": "workwear",
-    "priceMnt": 45000,
-    "badge": "Ажлын",
-    "featured": false,
-    "imageUrl": "https://cdn.zochil.shop/207e2d34-e6a1-4228-b793-b87a4a6532eb.jpg",
-    "galleryUrls": [
-      "https://cdn.zochil.shop/207e2d34-e6a1-4228-b793-b87a4a6532eb.jpg",
-      "https://cdn.zochil.shop/57ab320b-2690-44e6-a9db-37081cc54118.jpg",
-      "https://cdn.zochil.shop/fdc59565-bad3-4432-9a10-6206e734adda.jpg"
-    ],
-    "shortDescription": "Ажлын цамц — SAFETYMALL албан ёсны хөдөлмөр хамгааллын бүтээгдэхүүн.",
-    "specs": [
-      "Ангилал: Ажлын цамц",
-      "Брэнд: SAFETYMALL",
-      "Захиалгаар нийлүүлнэ",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
-    ]
-  },
-  {
-    "id": "sm-207248",
-    "sku": "SM-207248",
-    "name": "АЖЛЫН БЭЭЛИЙ",
-    "brand": "SAFETYMALL",
-    "series": "Гар хамгаалах хэрэгсэл",
-    "categoryId": "hand-foot-fall",
-    "priceMnt": 1050,
-    "badge": "Гар",
-    "featured": false,
-    "imageUrl": "https://cdn.zochil.shop/a7416f04-42a0-48d5-99fa-46e88ce4c5c8.jpg",
-    "galleryUrls": [
-      "https://cdn.zochil.shop/a7416f04-42a0-48d5-99fa-46e88ce4c5c8.jpg",
-      "https://cdn.zochil.shop/6bc562ac-ae77-4dcb-9815-ed8c1c743f04.jpg"
-    ],
-    "shortDescription": "Гар хамгаалах хэрэгсэл — SAFETYMALL албан ёсны хөдөлмөр хамгааллын бүтээгдэхүүн.",
-    "specs": [
-      "Ангилал: Гар хамгаалах хэрэгсэл",
-      "Брэнд: SAFETYMALL",
-      "Захиалгаар нийлүүлнэ",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
-    ]
-  },
-  {
-    "id": "sm-205883",
-    "sku": "SM-205883",
-    "name": "ПОЛО ПОДВОЛКА",
-    "brand": "SAFETYMALL",
-    "series": "Подволка",
-    "categoryId": "workwear",
-    "priceMnt": 35000,
-    "badge": "Подволка",
-    "featured": false,
-    "imageUrl": "https://cdn.zochil.shop/abe0fc2a-c64b-4ccd-9dc1-ae65ccbe9bda.jpg",
-    "galleryUrls": [
-      "https://cdn.zochil.shop/abe0fc2a-c64b-4ccd-9dc1-ae65ccbe9bda.jpg",
-      "https://cdn.zochil.shop/2500522a-29ae-4b4d-acb0-d241c88c5ee5.jpg",
-      "https://cdn.zochil.shop/c7f4b4e7-5040-4284-8f0d-c2f5e4304085.jpg"
-    ],
-    "shortDescription": "Подволка — SAFETYMALL албан ёсны хөдөлмөр хамгааллын бүтээгдэхүүн.",
-    "specs": [
-      "Ангилал: Подволка",
-      "Брэнд: SAFETYMALL",
-      "Захиалгаар нийлүүлнэ",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
-    ]
-  },
-  {
-    "id": "sm-205878",
-    "sku": "SM-205878",
-    "name": "ЗУЗААН - ПОЛО ЦАМЦ",
-    "brand": "SAFETYMALL",
-    "series": "Ажлын хувцас",
-    "categoryId": "workwear",
-    "priceMnt": 55000,
-    "badge": "Ажлын",
-    "featured": false,
-    "imageUrl": "https://cdn.zochil.shop/95afb1d0-4a66-4362-9916-c902418f2840.jpg",
-    "galleryUrls": [
-      "https://cdn.zochil.shop/95afb1d0-4a66-4362-9916-c902418f2840.jpg",
-      "https://cdn.zochil.shop/da65334b-2e5f-40ba-91b0-f2a359e91da2.jpg",
-      "https://cdn.zochil.shop/9ed7bd3c-9214-43e7-9597-cdf4a0a7ba5c.jpg",
-      "https://cdn.zochil.shop/76ebd44e-ab01-4333-a786-3833308cfeec.jpg"
-    ],
-    "shortDescription": "Ажлын хувцас — SAFETYMALL албан ёсны хөдөлмөр хамгааллын бүтээгдэхүүн.",
-    "specs": [
-      "Ангилал: Ажлын хувцас",
-      "Брэнд: SAFETYMALL",
-      "Захиалгаар нийлүүлнэ",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
-    ]
-  },
-  {
-    "id": "sm-205877",
-    "sku": "SM-205877",
-    "name": "НИМГЭН ХАНТААЗ",
-    "brand": "SAFETYMALL",
-    "series": "Ажлын хантааз",
-    "categoryId": "workwear",
-    "priceMnt": 40000,
-    "badge": "Ажлын",
-    "featured": false,
-    "imageUrl": "https://cdn.zochil.shop/92fdfdbb-31a0-48b8-938e-e608cf64ebe7.jpg",
-    "galleryUrls": [
-      "https://cdn.zochil.shop/92fdfdbb-31a0-48b8-938e-e608cf64ebe7.jpg"
-    ],
-    "shortDescription": "Ажлын хантааз — SAFETYMALL албан ёсны хөдөлмөр хамгааллын бүтээгдэхүүн.",
-    "specs": [
-      "Ангилал: Ажлын хантааз",
-      "Брэнд: SAFETYMALL",
-      "Захиалгаар нийлүүлнэ",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
-    ]
-  },
-  {
-    "id": "sm-205871",
-    "sku": "SM-205871",
-    "name": "АЖЛЫН СРОЧКОН ЦАМЦ",
-    "brand": "SAFETYMALL",
-    "series": "Ажлын цамц",
-    "categoryId": "workwear",
-    "priceMnt": 58000,
-    "badge": "Ажлын",
-    "featured": false,
-    "imageUrl": "https://cdn.zochil.shop/dd1d416b-537b-4d83-b85b-03341135f191.jpg",
-    "galleryUrls": [
-      "https://cdn.zochil.shop/dd1d416b-537b-4d83-b85b-03341135f191.jpg",
-      "https://cdn.zochil.shop/c32d0842-dc30-42be-962e-4d19f7a445da.jpg",
-      "https://cdn.zochil.shop/4d19ac3e-a2a6-47c7-a81a-489899b3c3a5.jpg",
-      "https://cdn.zochil.shop/06731a86-2a68-4348-8143-554f0ce46b1b.jpg"
-    ],
-    "shortDescription": "Ажлын цамц — SAFETYMALL албан ёсны хөдөлмөр хамгааллын бүтээгдэхүүн.",
-    "specs": [
-      "Ангилал: Ажлын цамц",
-      "Брэнд: SAFETYMALL",
-      "Захиалгаар нийлүүлнэ",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
-    ]
-  },
-  {
-    "id": "sm-205869",
-    "sku": "SM-205869",
-    "name": "АЖЛЫН СРОЧКОН ЦАМЦ",
-    "brand": "SAFETYMALL",
-    "series": "Ажлын цамц",
-    "categoryId": "workwear",
-    "priceMnt": 58000,
-    "badge": "Ажлын",
-    "featured": false,
-    "imageUrl": "https://cdn.zochil.shop/d1dc6490-353a-4232-be55-3d3454ee2741.jpg",
-    "galleryUrls": [
-      "https://cdn.zochil.shop/d1dc6490-353a-4232-be55-3d3454ee2741.jpg",
-      "https://cdn.zochil.shop/ed079ea8-be75-4ae2-9787-88f0174f7b19.jpg",
-      "https://cdn.zochil.shop/c2d3d6e5-378d-43b0-916e-67fa7bdbaf31.jpg"
-    ],
-    "shortDescription": "Ажлын цамц — SAFETYMALL албан ёсны хөдөлмөр хамгааллын бүтээгдэхүүн.",
-    "specs": [
-      "Ангилал: Ажлын цамц",
-      "Брэнд: SAFETYMALL",
-      "Захиалгаар нийлүүлнэ",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
-    ]
-  },
-  {
-    "id": "sm-205865",
-    "sku": "SM-205865",
-    "name": "ЗУНЫ ХОСЛОЛ - ГАН",
-    "brand": "SAFETYMALL",
-    "series": "Зуны ажлын хослол",
-    "categoryId": "workwear",
-    "priceMnt": 165000,
-    "badge": "Зуны",
-    "featured": false,
-    "imageUrl": "https://cdn.zochil.shop/975659c6-72aa-42ec-9f30-266b8d6c342d.jpg",
-    "galleryUrls": [
-      "https://cdn.zochil.shop/975659c6-72aa-42ec-9f30-266b8d6c342d.jpg",
-      "https://cdn.zochil.shop/96a1b028-a62a-4172-9a3d-9e8001b67d5b.jpg",
-      "https://cdn.zochil.shop/731f8f94-b0d3-477a-9e80-36a14d9c2991.jpg"
-    ],
-    "shortDescription": "Зуны ажлын хослол — SAFETYMALL албан ёсны хөдөлмөр хамгааллын бүтээгдэхүүн.",
-    "specs": [
-      "Ангилал: Зуны ажлын хослол",
-      "Брэнд: SAFETYMALL",
-      "Захиалгаар нийлүүлнэ",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
-    ]
-  },
-  {
-    "id": "sm-205840",
-    "sku": "SM-205840",
-    "name": "ЗУНЫ ХОСЛОЛ - ХҮЧ",
-    "brand": "SAFETYMALL",
-    "series": "Зуны ажлын хослол",
-    "categoryId": "workwear",
-    "priceMnt": 189000,
-    "badge": "Зуны",
-    "featured": false,
-    "imageUrl": "https://cdn.zochil.shop/0881a260-4eab-42b0-9e53-09c07d1b6e94.jpg",
-    "galleryUrls": [
-      "https://cdn.zochil.shop/0881a260-4eab-42b0-9e53-09c07d1b6e94.jpg",
-      "https://cdn.zochil.shop/7502c6c2-0a4e-4aeb-bd52-2657b28a5583.jpg",
-      "https://cdn.zochil.shop/9989fe56-b6e0-47f2-a31f-4c93f041d231.jpg"
-    ],
-    "shortDescription": "Зуны ажлын хослол — SAFETYMALL албан ёсны хөдөлмөр хамгааллын бүтээгдэхүүн.",
-    "specs": [
-      "Ангилал: Зуны ажлын хослол",
-      "Брэнд: SAFETYMALL",
-      "Захиалгаар нийлүүлнэ",
-      "Албан ёсны чанарын баталгаа · eBarimt олгогдоно"
+      "Албан ёсны чанарын баталгаа · eBarimt"
     ]
   }
 ];
